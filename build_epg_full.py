@@ -19,6 +19,7 @@ M3U_LOCAL = os.path.join(BASE, "NEWSWORLDNOVOS.m3u")
 OUTPUT = os.path.join(BASE, "EPGFULL.xml.gz")
 
 EPG_SOURCES = [
+    "https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz",
