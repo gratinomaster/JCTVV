@@ -36,6 +36,7 @@ EPG_SOURCES = [
     "https://iptv-epg.org/files/epg-ve.xml.gz",
     "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml",
     "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
+    "https://iptv-epg.org/files/epg-us.xml.gz",
 ]
 
 # IDs de origem equivalentes a um tvg-id da lista quando o id exato nao existe.
