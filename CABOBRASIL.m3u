@@ -65,6 +65,8 @@ http://186.219.52.187/tv_justica/index.m3u8
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" tvg-logo="https://iptv-epg.org/images/Oiw2RJ2VWDRZtSvtBkPTZdFKiLxPJYjRvtsM7hgz0GQa1xv7g3g2pqOyHRrluPaftjGYqj3iTrR_9lGCDt8hz8ZZzuSuvCYbSNdBgz8xu-cHsk0" group-title="TV ABERTA",TV Ra Tim Bum
 http://186.219.52.187/ratimbum/index.m3u8
+#EXTINF:-1 tvg-id="ZooMoo.br" tvg-name="ZooMoo" tvg-logo="https://iptv-epg.org/images/EwG7ahwdLl6nk1Po1PHl8JQ44doOXkojDzcr8PM0n-z1fT5lZa9bfx0tQN6uSqdx92nbvLWbzw4N3U9RqlHPIcMjfQEvhkkHBtuqY87maA" group-title="INFANTIL",ZooMoo
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPN.br" tvg-name="ESPN" tvg-logo="https://iptv-epg.org/images/FY__tMZrZ2iFOm4YiN4vdfTywNY5fqjtldNMFvKRujd4sojfqEsUUfFKso6OYjzPf1QBDVWzoG-Q9l5U_S8--xsSxKZ21l-jrmQIj2Y" group-title="ESPORTES",ESPN
 http://181.78.197.59:8000/play/a07z/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.br" tvg-name="ESPN 2" tvg-logo="https://iptv-epg.org/images/lzjOrRO6rOWzNDoYKklH3QHS2vDDrtbtgRdDEtq8nJ8wrk2-S_xzA0Xsa7gU7ywmZEdGALoIBb4qZj-KxmZDW05VCG6qXBYsgXdIN2VK" group-title="ESPORTES",ESPN 2
