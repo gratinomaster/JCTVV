@@ -51,7 +51,7 @@ REGRAS = [
     (r"^ge$|^ge hd$|^gehd$", "ge-tv"),
     (r"^cbn\b", None),
     (r"^globo (sao paulo|sp)$", "GLOBO SP"),
-    (r"^g1\b", "globonews"),
+    (r"\bg1\b", "globonews"),
     (r"^globo\b", "tv-globo"),
 ]
 
