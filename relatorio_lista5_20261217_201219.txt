@@ -1,0 +1,21 @@
+Relatorio lista5.m3u - 2026-12-17T20:12:19.081784
+Data alvo EPG: hoje=20261217 amanha=20261218 depois=20261219
+Entradas originais: 36
+Canais unicos: 2
+Mantidos: 1
+Removidos: 1
+
+[MANTIDO] ABC News Live
+  tvg-id: ABC.News.Live.us2
+  url: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+  logo: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  epg: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+  cobertura_dias_alvo: ['20261217', '20261218', '20261219']
+
+[REMOVIDO] cbs news 24/7 - sem stream funcional / falhou testes
+
+== Validacoes ==
+Estrutura: OK
+Logos: OK
+Header x-tvg-url: OK
+tvg-id: OK
