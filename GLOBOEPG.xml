@@ -4,91 +4,6 @@
     <display-name>Globo São Paulo</display-name>
     <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
   </channel>
-  <programme channel="globo_sp" start="20261217T040000 -0300" end="20261217T050000 -0300">
-    <title lang="pt-BR">Hora 1</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T050000 -0300" end="20261217T070000 -0300">
-    <title lang="pt-BR">Bom Dia Local</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T070000 -0300" end="20261217T090000 -0300">
-    <title lang="pt-BR">Bom Dia Brasil</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T090000 -0300" end="20261217T100000 -0300">
-    <title lang="pt-BR">Mais Você</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T100000 -0300" end="20261217T110000 -0300">
-    <title lang="pt-BR">Encontro</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T110000 -0300" end="20261217T120000 -0300">
-    <title lang="pt-BR">Jornal Local 1</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T120000 -0300" end="20261217T130000 -0300">
-    <title lang="pt-BR">Globo Esporte</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T130000 -0300" end="20261217T140000 -0300">
-    <title lang="pt-BR">Jornal Hoje</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T140000 -0300" end="20261217T150000 -0300">
-    <title lang="pt-BR">Novela I</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T150000 -0300" end="20261217T170000 -0300">
-    <title lang="pt-BR">Sessão da Tarde</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T170000 -0300" end="20261217T180000 -0300">
-    <title lang="pt-BR">Vale a Pena Ver de Novo</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T180000 -0300" end="20261217T190000 -0300">
-    <title lang="pt-BR">Novela II</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T190000 -0300" end="20261217T200000 -0300">
-    <title lang="pt-BR">Jornal Nacional</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T200000 -0300" end="20261217T210000 -0300">
-    <title lang="pt-BR">Novela III</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T210000 -0300" end="20261217T220000 -0300">
-    <title lang="pt-BR">Big Brother Brasil</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T220000 -0300" end="20261217T230000 -0300">
-    <title lang="pt-BR">Jornal da Globo</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="globo_sp" start="20261217T230000 -0300" end="20261218T040000 -0300">
-    <title lang="pt-BR">Filme / Série</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
   <programme channel="globo_sp" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -429,95 +344,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_rj">
-    <display-name>Globo Rio de Janeiro</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_rj" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_sp" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_sp" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_sp" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_sp" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_sp" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_sp" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_sp" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_sp" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_sp" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_sp" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_sp" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_sp" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_sp" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_sp" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_sp" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_sp" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rj" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_sp" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_rj">
+    <display-name>Globo Rio de Janeiro</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_rj" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -858,95 +773,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_df">
-    <display-name>Globo Distrito Federal</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_df" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_rj" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_rj" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_rj" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_rj" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_rj" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_rj" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_rj" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_rj" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_rj" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_rj" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_rj" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_rj" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_rj" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_rj" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_rj" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_rj" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_df" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_rj" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_df">
+    <display-name>Globo Distrito Federal</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_df" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -1287,95 +1202,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_bh">
-    <display-name>Globo Belo Horizonte</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_bh" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_df" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_df" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_df" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_df" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_df" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_df" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_df" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_df" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_df" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_df" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_df" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_df" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_df" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_df" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_df" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_df" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_bh" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_df" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_bh">
+    <display-name>Globo Belo Horizonte</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_bh" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -1716,95 +1631,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_pr">
-    <display-name>Globo Paraná</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_pr" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_bh" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_bh" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_bh" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_bh" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_bh" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_bh" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_bh" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_bh" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_bh" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_bh" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_bh" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_bh" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_bh" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_bh" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_bh" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_bh" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pr" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_bh" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_pr">
+    <display-name>Globo Paraná</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_pr" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -2145,95 +2060,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_pe">
-    <display-name>Globo Pernambuco</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_pe" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_pr" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_pr" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_pr" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_pr" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_pr" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_pr" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_pr" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_pr" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_pr" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_pr" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_pr" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_pr" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_pr" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_pr" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_pr" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_pr" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pe" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_pr" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_pe">
+    <display-name>Globo Pernambuco</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_pe" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -2574,95 +2489,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_ba">
-    <display-name>Globo Bahia</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_ba" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_pe" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_pe" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_pe" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_pe" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_pe" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_pe" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_pe" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_pe" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_pe" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_pe" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_pe" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_pe" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_pe" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_pe" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_pe" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_pe" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ba" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_pe" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_ba">
+    <display-name>Globo Bahia</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_ba" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -3003,95 +2918,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_pb">
-    <display-name>Globo Paraíba</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_pb" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_ba" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_ba" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_ba" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_ba" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_ba" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_ba" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_ba" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_ba" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_ba" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_ba" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_ba" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_ba" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_ba" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_ba" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_ba" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_ba" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pb" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_ba" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_pb">
+    <display-name>Globo Paraíba</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_pb" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -3432,95 +3347,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_es">
-    <display-name>Globo Espírito Santo</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_es" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_pb" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_pb" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_pb" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_pb" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_pb" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_pb" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_pb" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_pb" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_pb" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_pb" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_pb" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_pb" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_pb" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_pb" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_pb" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_pb" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_es" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_pb" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_es">
+    <display-name>Globo Espírito Santo</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_es" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -3861,95 +3776,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_ce">
-    <display-name>Globo Ceará</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_ce" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_es" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_es" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_es" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_es" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_es" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_es" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_es" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_es" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_es" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_es" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_es" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_es" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_es" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_es" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_es" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_es" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ce" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_es" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_ce">
+    <display-name>Globo Ceará</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_ce" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -4290,95 +4205,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_ms">
-    <display-name>Globo Mato Grosso do Sul</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_ms" start="20261217T040000 -0400" end="20261217T050000 -0400">
+  <programme channel="globo_ce" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T050000 -0400" end="20261217T070000 -0400">
+  <programme channel="globo_ce" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T070000 -0400" end="20261217T090000 -0400">
+  <programme channel="globo_ce" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T090000 -0400" end="20261217T100000 -0400">
+  <programme channel="globo_ce" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T100000 -0400" end="20261217T110000 -0400">
+  <programme channel="globo_ce" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T110000 -0400" end="20261217T120000 -0400">
+  <programme channel="globo_ce" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T120000 -0400" end="20261217T130000 -0400">
+  <programme channel="globo_ce" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T130000 -0400" end="20261217T140000 -0400">
+  <programme channel="globo_ce" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T140000 -0400" end="20261217T150000 -0400">
+  <programme channel="globo_ce" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T150000 -0400" end="20261217T170000 -0400">
+  <programme channel="globo_ce" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T170000 -0400" end="20261217T180000 -0400">
+  <programme channel="globo_ce" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T180000 -0400" end="20261217T190000 -0400">
+  <programme channel="globo_ce" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T190000 -0400" end="20261217T200000 -0400">
+  <programme channel="globo_ce" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T200000 -0400" end="20261217T210000 -0400">
+  <programme channel="globo_ce" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T210000 -0400" end="20261217T220000 -0400">
+  <programme channel="globo_ce" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T220000 -0400" end="20261217T230000 -0400">
+  <programme channel="globo_ce" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_ms" start="20261217T230000 -0400" end="20261218T040000 -0400">
+  <programme channel="globo_ce" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_ms">
+    <display-name>Globo Mato Grosso do Sul</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_ms" start="20261218T040000 -0400" end="20261218T050000 -0400">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -4719,95 +4634,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_mt">
-    <display-name>Globo Mato Grosso</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_mt" start="20261217T040000 -0400" end="20261217T050000 -0400">
+  <programme channel="globo_ms" start="20261222T040000 -0400" end="20261222T050000 -0400">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T050000 -0400" end="20261217T070000 -0400">
+  <programme channel="globo_ms" start="20261222T050000 -0400" end="20261222T070000 -0400">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T070000 -0400" end="20261217T090000 -0400">
+  <programme channel="globo_ms" start="20261222T070000 -0400" end="20261222T090000 -0400">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T090000 -0400" end="20261217T100000 -0400">
+  <programme channel="globo_ms" start="20261222T090000 -0400" end="20261222T100000 -0400">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T100000 -0400" end="20261217T110000 -0400">
+  <programme channel="globo_ms" start="20261222T100000 -0400" end="20261222T110000 -0400">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T110000 -0400" end="20261217T120000 -0400">
+  <programme channel="globo_ms" start="20261222T110000 -0400" end="20261222T120000 -0400">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T120000 -0400" end="20261217T130000 -0400">
+  <programme channel="globo_ms" start="20261222T120000 -0400" end="20261222T130000 -0400">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T130000 -0400" end="20261217T140000 -0400">
+  <programme channel="globo_ms" start="20261222T130000 -0400" end="20261222T140000 -0400">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T140000 -0400" end="20261217T150000 -0400">
+  <programme channel="globo_ms" start="20261222T140000 -0400" end="20261222T150000 -0400">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T150000 -0400" end="20261217T170000 -0400">
+  <programme channel="globo_ms" start="20261222T150000 -0400" end="20261222T170000 -0400">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T170000 -0400" end="20261217T180000 -0400">
+  <programme channel="globo_ms" start="20261222T170000 -0400" end="20261222T180000 -0400">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T180000 -0400" end="20261217T190000 -0400">
+  <programme channel="globo_ms" start="20261222T180000 -0400" end="20261222T190000 -0400">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T190000 -0400" end="20261217T200000 -0400">
+  <programme channel="globo_ms" start="20261222T190000 -0400" end="20261222T200000 -0400">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T200000 -0400" end="20261217T210000 -0400">
+  <programme channel="globo_ms" start="20261222T200000 -0400" end="20261222T210000 -0400">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T210000 -0400" end="20261217T220000 -0400">
+  <programme channel="globo_ms" start="20261222T210000 -0400" end="20261222T220000 -0400">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T220000 -0400" end="20261217T230000 -0400">
+  <programme channel="globo_ms" start="20261222T220000 -0400" end="20261222T230000 -0400">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_mt" start="20261217T230000 -0400" end="20261218T040000 -0400">
+  <programme channel="globo_ms" start="20261222T230000 -0400" end="20261223T040000 -0400">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_mt">
+    <display-name>Globo Mato Grosso</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_mt" start="20261218T040000 -0400" end="20261218T050000 -0400">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -5148,95 +5063,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_sc">
-    <display-name>Globo Santa Catarina</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_sc" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_mt" start="20261222T040000 -0400" end="20261222T050000 -0400">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_mt" start="20261222T050000 -0400" end="20261222T070000 -0400">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_mt" start="20261222T070000 -0400" end="20261222T090000 -0400">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_mt" start="20261222T090000 -0400" end="20261222T100000 -0400">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_mt" start="20261222T100000 -0400" end="20261222T110000 -0400">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_mt" start="20261222T110000 -0400" end="20261222T120000 -0400">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_mt" start="20261222T120000 -0400" end="20261222T130000 -0400">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_mt" start="20261222T130000 -0400" end="20261222T140000 -0400">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_mt" start="20261222T140000 -0400" end="20261222T150000 -0400">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_mt" start="20261222T150000 -0400" end="20261222T170000 -0400">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_mt" start="20261222T170000 -0400" end="20261222T180000 -0400">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_mt" start="20261222T180000 -0400" end="20261222T190000 -0400">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_mt" start="20261222T190000 -0400" end="20261222T200000 -0400">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_mt" start="20261222T200000 -0400" end="20261222T210000 -0400">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_mt" start="20261222T210000 -0400" end="20261222T220000 -0400">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_mt" start="20261222T220000 -0400" end="20261222T230000 -0400">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_sc" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_mt" start="20261222T230000 -0400" end="20261223T040000 -0400">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_sc">
+    <display-name>Globo Santa Catarina</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_sc" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -5577,95 +5492,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_rs">
-    <display-name>Globo Rio Grande do Sul</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_rs" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_sc" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_sc" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_sc" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_sc" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_sc" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_sc" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_sc" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_sc" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_sc" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_sc" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_sc" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_sc" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_sc" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_sc" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_sc" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_sc" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_rs" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_sc" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_rs">
+    <display-name>Globo Rio Grande do Sul</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_rs" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -6006,95 +5921,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_pa">
-    <display-name>Globo Pará</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_pa" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_rs" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_rs" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_rs" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_rs" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_rs" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_rs" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_rs" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_rs" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_rs" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_rs" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_rs" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_rs" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_rs" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_rs" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_rs" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_rs" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_pa" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_rs" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_pa">
+    <display-name>Globo Pará</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_pa" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -6435,95 +6350,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_am">
-    <display-name>Globo Amazonas</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_am" start="20261217T040000 -0400" end="20261217T050000 -0400">
+  <programme channel="globo_pa" start="20261222T040000 -0300" end="20261222T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T050000 -0400" end="20261217T070000 -0400">
+  <programme channel="globo_pa" start="20261222T050000 -0300" end="20261222T070000 -0300">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T070000 -0400" end="20261217T090000 -0400">
+  <programme channel="globo_pa" start="20261222T070000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T090000 -0400" end="20261217T100000 -0400">
+  <programme channel="globo_pa" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T100000 -0400" end="20261217T110000 -0400">
+  <programme channel="globo_pa" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T110000 -0400" end="20261217T120000 -0400">
+  <programme channel="globo_pa" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T120000 -0400" end="20261217T130000 -0400">
+  <programme channel="globo_pa" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T130000 -0400" end="20261217T140000 -0400">
+  <programme channel="globo_pa" start="20261222T130000 -0300" end="20261222T140000 -0300">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T140000 -0400" end="20261217T150000 -0400">
+  <programme channel="globo_pa" start="20261222T140000 -0300" end="20261222T150000 -0300">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T150000 -0400" end="20261217T170000 -0400">
+  <programme channel="globo_pa" start="20261222T150000 -0300" end="20261222T170000 -0300">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T170000 -0400" end="20261217T180000 -0400">
+  <programme channel="globo_pa" start="20261222T170000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T180000 -0400" end="20261217T190000 -0400">
+  <programme channel="globo_pa" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T190000 -0400" end="20261217T200000 -0400">
+  <programme channel="globo_pa" start="20261222T190000 -0300" end="20261222T200000 -0300">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T200000 -0400" end="20261217T210000 -0400">
+  <programme channel="globo_pa" start="20261222T200000 -0300" end="20261222T210000 -0300">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T210000 -0400" end="20261217T220000 -0400">
+  <programme channel="globo_pa" start="20261222T210000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T220000 -0400" end="20261217T230000 -0400">
+  <programme channel="globo_pa" start="20261222T220000 -0300" end="20261222T230000 -0300">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_am" start="20261217T230000 -0400" end="20261218T040000 -0400">
+  <programme channel="globo_pa" start="20261222T230000 -0300" end="20261223T040000 -0300">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_am">
+    <display-name>Globo Amazonas</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_am" start="20261218T040000 -0400" end="20261218T050000 -0400">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -6864,95 +6779,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="globo_al">
-    <display-name>Globo Alagoas</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="globo_al" start="20261217T040000 -0300" end="20261217T050000 -0300">
+  <programme channel="globo_am" start="20261222T040000 -0400" end="20261222T050000 -0400">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T050000 -0300" end="20261217T070000 -0300">
+  <programme channel="globo_am" start="20261222T050000 -0400" end="20261222T070000 -0400">
     <title lang="pt-BR">Bom Dia Local</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T070000 -0300" end="20261217T090000 -0300">
+  <programme channel="globo_am" start="20261222T070000 -0400" end="20261222T090000 -0400">
     <title lang="pt-BR">Bom Dia Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="globo_am" start="20261222T090000 -0400" end="20261222T100000 -0400">
     <title lang="pt-BR">Mais Você</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="globo_am" start="20261222T100000 -0400" end="20261222T110000 -0400">
     <title lang="pt-BR">Encontro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="globo_am" start="20261222T110000 -0400" end="20261222T120000 -0400">
     <title lang="pt-BR">Jornal Local 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="globo_am" start="20261222T120000 -0400" end="20261222T130000 -0400">
     <title lang="pt-BR">Globo Esporte</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T130000 -0300" end="20261217T140000 -0300">
+  <programme channel="globo_am" start="20261222T130000 -0400" end="20261222T140000 -0400">
     <title lang="pt-BR">Jornal Hoje</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T140000 -0300" end="20261217T150000 -0300">
+  <programme channel="globo_am" start="20261222T140000 -0400" end="20261222T150000 -0400">
     <title lang="pt-BR">Novela I</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T150000 -0300" end="20261217T170000 -0300">
+  <programme channel="globo_am" start="20261222T150000 -0400" end="20261222T170000 -0400">
     <title lang="pt-BR">Sessão da Tarde</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T170000 -0300" end="20261217T180000 -0300">
+  <programme channel="globo_am" start="20261222T170000 -0400" end="20261222T180000 -0400">
     <title lang="pt-BR">Vale a Pena Ver de Novo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="globo_am" start="20261222T180000 -0400" end="20261222T190000 -0400">
     <title lang="pt-BR">Novela II</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T190000 -0300" end="20261217T200000 -0300">
+  <programme channel="globo_am" start="20261222T190000 -0400" end="20261222T200000 -0400">
     <title lang="pt-BR">Jornal Nacional</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T200000 -0300" end="20261217T210000 -0300">
+  <programme channel="globo_am" start="20261222T200000 -0400" end="20261222T210000 -0400">
     <title lang="pt-BR">Novela III</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T210000 -0300" end="20261217T220000 -0300">
+  <programme channel="globo_am" start="20261222T210000 -0400" end="20261222T220000 -0400">
     <title lang="pt-BR">Big Brother Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T220000 -0300" end="20261217T230000 -0300">
+  <programme channel="globo_am" start="20261222T220000 -0400" end="20261222T230000 -0400">
     <title lang="pt-BR">Jornal da Globo</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="globo_al" start="20261217T230000 -0300" end="20261218T040000 -0300">
+  <programme channel="globo_am" start="20261222T230000 -0400" end="20261223T040000 -0400">
     <title lang="pt-BR">Filme / Série</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="globo_al">
+    <display-name>Globo Alagoas</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="globo_al" start="20261218T040000 -0300" end="20261218T050000 -0300">
     <title lang="pt-BR">Hora 1</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -7293,65 +7208,95 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <programme channel="globo_al" start="20261222T040000 -0300" end="20261222T050000 -0300">
+    <title lang="pt-BR">Hora 1</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T050000 -0300" end="20261222T070000 -0300">
+    <title lang="pt-BR">Bom Dia Local</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T070000 -0300" end="20261222T090000 -0300">
+    <title lang="pt-BR">Bom Dia Brasil</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T090000 -0300" end="20261222T100000 -0300">
+    <title lang="pt-BR">Mais Você</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T100000 -0300" end="20261222T110000 -0300">
+    <title lang="pt-BR">Encontro</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T110000 -0300" end="20261222T120000 -0300">
+    <title lang="pt-BR">Jornal Local 1</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T120000 -0300" end="20261222T130000 -0300">
+    <title lang="pt-BR">Globo Esporte</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T130000 -0300" end="20261222T140000 -0300">
+    <title lang="pt-BR">Jornal Hoje</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T140000 -0300" end="20261222T150000 -0300">
+    <title lang="pt-BR">Novela I</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T150000 -0300" end="20261222T170000 -0300">
+    <title lang="pt-BR">Sessão da Tarde</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T170000 -0300" end="20261222T180000 -0300">
+    <title lang="pt-BR">Vale a Pena Ver de Novo</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T180000 -0300" end="20261222T190000 -0300">
+    <title lang="pt-BR">Novela II</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T190000 -0300" end="20261222T200000 -0300">
+    <title lang="pt-BR">Jornal Nacional</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T200000 -0300" end="20261222T210000 -0300">
+    <title lang="pt-BR">Novela III</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T210000 -0300" end="20261222T220000 -0300">
+    <title lang="pt-BR">Big Brother Brasil</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T220000 -0300" end="20261222T230000 -0300">
+    <title lang="pt-BR">Jornal da Globo</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="globo_al" start="20261222T230000 -0300" end="20261223T040000 -0300">
+    <title lang="pt-BR">Filme / Série</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
   <channel id="sportv">
     <display-name>Globo SporTV</display-name>
     <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
   </channel>
-  <programme channel="sportv" start="20261217T050000 -0300" end="20261217T060000 -0300">
-    <title lang="pt-BR">sportv News</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T060000 -0300" end="20261217T080000 -0300">
-    <title lang="pt-BR">Redação sportv</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T080000 -0300" end="20261217T100000 -0300">
-    <title lang="pt-BR">Tá na Área</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T100000 -0300" end="20261217T120000 -0300">
-    <title lang="pt-BR">Troca de Passes</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T120000 -0300" end="20261217T140000 -0300">
-    <title lang="pt-BR">sportv News</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T140000 -0300" end="20261217T160000 -0300">
-    <title lang="pt-BR">Redação sportv</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T160000 -0300" end="20261217T180000 -0300">
-    <title lang="pt-BR">Tá na Área</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T180000 -0300" end="20261217T200000 -0300">
-    <title lang="pt-BR">sportv News</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T200000 -0300" end="20261217T220000 -0300">
-    <title lang="pt-BR">Seleção sportv</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T220000 -0300" end="20261218T000000 -0300">
-    <title lang="pt-BR">Tá na Área</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="sportv" start="20261217T000000 -0300" end="20261217T050000 -0300">
-    <title lang="pt-BR">sportv News</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
   <programme channel="sportv" start="20261218T050000 -0300" end="20261218T060000 -0300">
     <title lang="pt-BR">sportv News</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -7572,65 +7517,65 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <programme channel="sportv" start="20261222T050000 -0300" end="20261222T060000 -0300">
+    <title lang="pt-BR">sportv News</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T060000 -0300" end="20261222T080000 -0300">
+    <title lang="pt-BR">Redação sportv</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T080000 -0300" end="20261222T100000 -0300">
+    <title lang="pt-BR">Tá na Área</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T100000 -0300" end="20261222T120000 -0300">
+    <title lang="pt-BR">Troca de Passes</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T120000 -0300" end="20261222T140000 -0300">
+    <title lang="pt-BR">sportv News</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T140000 -0300" end="20261222T160000 -0300">
+    <title lang="pt-BR">Redação sportv</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T160000 -0300" end="20261222T180000 -0300">
+    <title lang="pt-BR">Tá na Área</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T180000 -0300" end="20261222T200000 -0300">
+    <title lang="pt-BR">sportv News</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T200000 -0300" end="20261222T220000 -0300">
+    <title lang="pt-BR">Seleção sportv</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T220000 -0300" end="20261223T000000 -0300">
+    <title lang="pt-BR">Tá na Área</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="sportv" start="20261222T000000 -0300" end="20261222T050000 -0300">
+    <title lang="pt-BR">sportv News</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
   <channel id="cbn_sp">
     <display-name>Globo CBN São Paulo</display-name>
     <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
   </channel>
-  <programme channel="cbn_sp" start="20261217T050000 -0300" end="20261217T080000 -0300">
-    <title lang="pt-BR">CBN no Ar</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T080000 -0300" end="20261217T090000 -0300">
-    <title lang="pt-BR">CBN Entrevista</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T090000 -0300" end="20261217T100000 -0300">
-    <title lang="pt-BR">CBN Dinheiro</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T100000 -0300" end="20261217T110000 -0300">
-    <title lang="pt-BR">CBN Tecnologia</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T110000 -0300" end="20261217T120000 -0300">
-    <title lang="pt-BR">CBN No Caminho</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T120000 -0300" end="20261217T130000 -0300">
-    <title lang="pt-BR">CBN Esportes</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T130000 -0300" end="20261217T160000 -0300">
-    <title lang="pt-BR">CBN No Ar</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T160000 -0300" end="20261217T180000 -0300">
-    <title lang="pt-BR">CBN Dinheiro</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T180000 -0300" end="20261217T190000 -0300">
-    <title lang="pt-BR">CBN Brasil</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T190000 -0300" end="20261217T220000 -0300">
-    <title lang="pt-BR">CBN No Ar</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
-  <programme channel="cbn_sp" start="20261217T220000 -0300" end="20261218T050000 -0300">
-    <title lang="pt-BR">CBN Late Night</title>
-    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
-    <category lang="pt-BR">program</category>
-  </programme>
   <programme channel="cbn_sp" start="20261218T050000 -0300" end="20261218T080000 -0300">
     <title lang="pt-BR">CBN no Ar</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -7851,65 +7796,65 @@
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <channel id="cbn_rj">
-    <display-name>Globo CBN Rio de Janeiro</display-name>
-    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
-  </channel>
-  <programme channel="cbn_rj" start="20261217T050000 -0300" end="20261217T080000 -0300">
+  <programme channel="cbn_sp" start="20261222T050000 -0300" end="20261222T080000 -0300">
     <title lang="pt-BR">CBN no Ar</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T080000 -0300" end="20261217T090000 -0300">
+  <programme channel="cbn_sp" start="20261222T080000 -0300" end="20261222T090000 -0300">
     <title lang="pt-BR">CBN Entrevista</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T090000 -0300" end="20261217T100000 -0300">
+  <programme channel="cbn_sp" start="20261222T090000 -0300" end="20261222T100000 -0300">
     <title lang="pt-BR">CBN Dinheiro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T100000 -0300" end="20261217T110000 -0300">
+  <programme channel="cbn_sp" start="20261222T100000 -0300" end="20261222T110000 -0300">
     <title lang="pt-BR">CBN Tecnologia</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T110000 -0300" end="20261217T120000 -0300">
+  <programme channel="cbn_sp" start="20261222T110000 -0300" end="20261222T120000 -0300">
     <title lang="pt-BR">CBN No Caminho</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T120000 -0300" end="20261217T130000 -0300">
+  <programme channel="cbn_sp" start="20261222T120000 -0300" end="20261222T130000 -0300">
     <title lang="pt-BR">CBN Esportes</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T130000 -0300" end="20261217T160000 -0300">
+  <programme channel="cbn_sp" start="20261222T130000 -0300" end="20261222T160000 -0300">
     <title lang="pt-BR">CBN No Ar</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T160000 -0300" end="20261217T180000 -0300">
+  <programme channel="cbn_sp" start="20261222T160000 -0300" end="20261222T180000 -0300">
     <title lang="pt-BR">CBN Dinheiro</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T180000 -0300" end="20261217T190000 -0300">
+  <programme channel="cbn_sp" start="20261222T180000 -0300" end="20261222T190000 -0300">
     <title lang="pt-BR">CBN Brasil</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T190000 -0300" end="20261217T220000 -0300">
+  <programme channel="cbn_sp" start="20261222T190000 -0300" end="20261222T220000 -0300">
     <title lang="pt-BR">CBN No Ar</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
-  <programme channel="cbn_rj" start="20261217T220000 -0300" end="20261218T050000 -0300">
+  <programme channel="cbn_sp" start="20261222T220000 -0300" end="20261223T050000 -0300">
     <title lang="pt-BR">CBN Late Night</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
   </programme>
+  <channel id="cbn_rj">
+    <display-name>Globo CBN Rio de Janeiro</display-name>
+    <icon src="https://s.glbimg.com/og/rg/static/img/redeglobo/logo-60x60.png"/>
+  </channel>
   <programme channel="cbn_rj" start="20261218T050000 -0300" end="20261218T080000 -0300">
     <title lang="pt-BR">CBN no Ar</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
@@ -8126,6 +8071,61 @@
     <category lang="pt-BR">program</category>
   </programme>
   <programme channel="cbn_rj" start="20261221T220000 -0300" end="20261222T050000 -0300">
+    <title lang="pt-BR">CBN Late Night</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T050000 -0300" end="20261222T080000 -0300">
+    <title lang="pt-BR">CBN no Ar</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T080000 -0300" end="20261222T090000 -0300">
+    <title lang="pt-BR">CBN Entrevista</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T090000 -0300" end="20261222T100000 -0300">
+    <title lang="pt-BR">CBN Dinheiro</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T100000 -0300" end="20261222T110000 -0300">
+    <title lang="pt-BR">CBN Tecnologia</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T110000 -0300" end="20261222T120000 -0300">
+    <title lang="pt-BR">CBN No Caminho</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T120000 -0300" end="20261222T130000 -0300">
+    <title lang="pt-BR">CBN Esportes</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T130000 -0300" end="20261222T160000 -0300">
+    <title lang="pt-BR">CBN No Ar</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T160000 -0300" end="20261222T180000 -0300">
+    <title lang="pt-BR">CBN Dinheiro</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T180000 -0300" end="20261222T190000 -0300">
+    <title lang="pt-BR">CBN Brasil</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T190000 -0300" end="20261222T220000 -0300">
+    <title lang="pt-BR">CBN No Ar</title>
+    <desc lang="pt-BR">Programação local da Rede Globo.</desc>
+    <category lang="pt-BR">program</category>
+  </programme>
+  <programme channel="cbn_rj" start="20261222T220000 -0300" end="20261223T050000 -0300">
     <title lang="pt-BR">CBN Late Night</title>
     <desc lang="pt-BR">Programação local da Rede Globo.</desc>
     <category lang="pt-BR">program</category>
