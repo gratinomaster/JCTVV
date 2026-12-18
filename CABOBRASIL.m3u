@@ -81,6 +81,8 @@ http://181.78.197.59:8000/play/a07n/index.m3u8
 https://media.cdntvms.com.br/sportv_sat/index.m3u8
 #EXTINF:-1 tvg-id="SporTV2.br" tvg-name="SporTV 2" tvg-logo="https://iptv-epg.org/images/O0vl3DDlxIW_ZYHRAQeQEA0UFAy8D4HoqkbHNhEFb5df_9Vojx3LID2PS8fDtLdTforfr384Oej4hCMQ9H2Az0UkPHWJPMQg1nbLu7cNnmQ" group-title="ESPORTES",SporTV 2
 http://38.68.134.81:14041
+#EXTINF:-1 tvg-id="BandSports.br" tvg-name="BandSports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/band-sports-br.png" group-title="ESPORTES",BandSports
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-id="TVNovoTempo.br" tvg-name="TV Novo Tempo" tvg-logo="https://iptv-epg.org/images/Db0khn-OpkT3tWsIL1T9GXjCIEcCByS-nPY3Ava7gXLD2cEUMLxNdtPVtcb-a2GahLcAEjjk0raey3bsYvxmYMxELx-uqU4suMjw8BwGulPEHd0w" group-title="TV ABERTA",TV Novo Tempo
 http://186.219.52.187/novo_tempo/index.m3u8
 #EXTINF:-1 tvg-id="RITtv.br" tvg-name="RIT TV" tvg-logo="https://i.imgur.com/Unjs1wi.png" group-title="TV ABERTA",RIT TV
