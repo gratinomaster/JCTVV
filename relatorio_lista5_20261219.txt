@@ -1,0 +1,69 @@
+==================================================================
+VALIDACAO FINAL lista5.m3u - 2026-12-19T13:44:35.896949+00:00
+Datas alvo: hoje=20261219 amanha=20261220 depois=20261221
+==================================================================
+
+[1] ESTRUTURA
+  EPGs no cabecalho: 4
+    https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    https://iptv-epg.org/files/epg-us.xml.gz
+    https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    https://iptv-epg.org/files/epg-us.xml.gz
+  EXTINF=2 URLs=2
+  urls sem # acima: 0
+  imgur.com: NAO
+
+[2] LOGOS
+  [OK] jpg=True jpeg_sig=True http=206 :: https://keyframe-cdn.abcnews.com/streamprovider10.jpg
+  [OK] jpg=True jpeg_sig=True http=206 :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/
+
+[3] EPG - programacao D0/D1/D2 por tvg-id
+  [OK] ABC.News.Live.us2: D0=35 D1=29 D2=37 :: hoje='Live: ABCNL Prime With Linsey Davis'
+  [OK] CBS.News.National.Stream.us2: D0=30 D1=24 D2=28 :: hoje='Live: 24/7 Primetime'
+  [OK] guia secundario HTTP 200 :: https://iptv-epg.org/files/epg-us.xml.gz
+
+[4] STREAMS (master -> variante -> segmento)
+  [OK] canal 1: master/variante/segmento (1131914 bytes)
+  [OK] canal 2: master/variante/segmento (1920232 bytes)
+
+==================================================================
+RESULTADO: TODAS AS VALIDACOES PASSARAM
+==================================================================
+
+[5] EPGs UNICOS (2)
+  [OK] https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz  HTTP 200, 82122 programas
+  [OK] https://iptv-epg.org/files/epg-us.xml.gz                   HTTP 200, 1124246 programas
+  Os mesmos 2 guias estao declarados em url-tvg e x-tvg-url (4 ocorrencias, 2 URLs unicas).
+  Os tvg-id finais usam o primeiro guia; o segundo e adicional e traz afiliadas.
+
+[6] AFILIADAS
+  A lista nao contem streams de afiliadas (apenas feeds nacionais ABC/CBS), portanto
+  nao foi necessario criar entradas de afiliada. Ambos os guias contem EPG de
+  afiliadas caso sejam adicionadas depois, por exemplo:
+    ABC: ABCEast_WABC.us, ABCWest_KABC.us, ABCKGO.us, ABCWLS.us ...
+    CBS: CBSEast_WCBS.us, CBSWest_KCBS.us, CBSWBBM.us, CBSWJZ.us ...
+  Guia secundario tambem traz CBSNewsNewYork.pluto, CBSNewsLosAngeles.pluto etc.
+
+[7] ANTI-VIRUS / REPUTACAO (sem chave de API disponivel)
+  VirusTotal/URLhaus exigem API key; aplicada a mesma metodologia do relatorio anterior:
+  allowlist de dominios oficiais + HTTPS obrigatorio + heuristica anti-IP/scheme +
+  OpenPhish (300 entradas) e StevenBlack (91986 entradas).
+  [OK] abcnews-livestreams.akamaized.net
+  [OK] keyframe-cdn.abcnews.com
+  [OK] cbsn-us.cbsnstream.cbsnews.com
+  [OK] assets2.cbsnewsstatic.com
+  [OK] epgshare01.online
+  [OK] iptv-epg.org
+  6/6 hosts aprovados, 0 reprovados.
+
+[8] ALTERACOES
+  - URL da CBS anterior (dai.google.com ... eddcbc37:ATL/master.m3u8) retirada: HTTP 410.
+    Substituida pelo feed oficial CBS News 24/7 (cbsn-us.cbsnstream.cbsnews.com),
+    com master/variante/segmento de midia validados.
+  - Adicionados tvg-id e os 2 guias de EPG no cabecalho.
+  - Logos mantidos: ambos ja eram .jpg, JPEG real (ff d8), HTTP 206, sem imgur.com.
+  - Backups anteriores nao foram apagados; copia de seguranca desta correcao:
+    lista5.m3u.bak.pre_correcao_20261219_134414
+
+RESULTADO FINAL: 2/2 canais com EPG D0/D1/D2, stream funcional, logo .jpg valido
+e dominios aprovados. 0 canais removidos, 1 URL morta substituida.
