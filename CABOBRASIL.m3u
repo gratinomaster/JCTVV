@@ -85,5 +85,7 @@ http://38.68.134.81:14041
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-id="TVNovoTempo.br" tvg-name="TV Novo Tempo" tvg-logo="https://iptv-epg.org/images/Db0khn-OpkT3tWsIL1T9GXjCIEcCByS-nPY3Ava7gXLD2cEUMLxNdtPVtcb-a2GahLcAEjjk0raey3bsYvxmYMxELx-uqU4suMjw8BwGulPEHd0w" group-title="TV ABERTA",TV Novo Tempo
 http://186.219.52.187/novo_tempo/index.m3u8
+#EXTINF:-1 tvg-id="SaborandArte.br" tvg-name="Sabor & Arte" tvg-logo="https://cdn.mitvstatic.com/channels/br_sabor-arte_m.png" group-title="TV ABERTA",Sabor & Arte
+https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 #EXTINF:-1 tvg-id="RITtv.br" tvg-name="RIT TV" tvg-logo="https://i.imgur.com/Unjs1wi.png" group-title="TV ABERTA",RIT TV
 https://acesso.ecast.site:3648/live/ritlive.m3u8
