@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""Gera EPGFULL.xml.gz somente com os canais do NEWSWORLDNOVOS.m3u remoto.
+
+Fontes (a lista .m3u publicada e a propria fonte de EPG sao as referencias):
+  - M3U: https://github.com/gratinomaster/JCTV/raw/refs/heads/main/NEWSWORLDNOVOS.m3u
+  - EPGFULL publicado (programacao dos canais *.us)
+  - epgshare01 US2 (programacao detalhada dos canais *.us2)
+
+A janela fica limitada a hoje e amanha (UTC), o arquivo final e sobrescrito de
+forma atomica e a validacao final confere canal por canal as duas datas.
+"""
+import gzip
+import html
+import os
+import re
+import sys
+import tempfile
+import urllib.request
+import xml.etree.ElementTree as ET
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+
+M3U_URL = "https://github.com/gratinomaster/JCTV/raw/refs/heads/main/NEWSWORLDNOVOS.m3u"
+EPG_GH_URL = "https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz"
+EPG_US2_URL = "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
+OUTPUT = "EPGFULL.xml.gz"
+
+
+def baixar(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=120) as resp:
+        return resp.read()
+
+
+def abrir(dados):
+    if dados[:2] == b"\x1f\x8b":
+        return gzip.GzipFile(fileobj=__import__("io").BytesIO(dados), mode="rb")
+    return __import__("io").BytesIO(dados)
+
+
+def esc(s):
+    return (html.escape(s or "", quote=True))
+
+
+def stamp_utc(valor):
+    """Converte YYYYMMDDHHMMSS +/-HHMM para UTC no formato do XMLTV."""
+    m = re.match(r"^(\d{14})\s*([+-])(\d{2})(\d{2})$", (valor or "").strip())
+    if not m:
+        return ""
+    base, sinal, hh, mm = m.groups()
+    dt = datetime.strptime(base, "%Y%m%d%H%M%S")
+    delta = timedelta(hours=int(hh), minutes=int(mm))
+    dt = dt - delta if sinal == "+" else dt + delta
+    return dt.strftime("%Y%m%d%H%M%S") + " +0000"
+
+
+def secs(stamp):
+    return datetime.strptime(stamp[:14], "%Y%m%d%H%M%S")
+
+
+# ---------------------------------------------------------------- 1. M3U
+print("=" * 70)
+print("1. Canais do M3U publicado")
+print("=" * 70)
+m3u = baixar(M3U_URL).decode("utf-8", errors="replace")
+canais = {}
+for linha in m3u.splitlines():
+    if not linha.startswith("#EXTINF"):
+        continue
+    m = re.search(r'tvg-id="([^"]+)"', linha)
+    if not m:
+        continue
+    cid = m.group(1).strip()
+    if not cid or cid in ("0", "(no tvg-id)") or cid in canais:
+        continue
+    nome = linha.split(",")[-1].strip()
+    logo = re.search(r'tvg-logo="([^"]*)"', linha)
+    canais[cid] = {"nome": nome, "logo": logo.group(1).strip() if logo else ""}
+print(f"  {len(canais)} canais: {', '.join(canais)}")
+if not canais:
+    sys.exit("ERRO: nenhum tvg-id no M3U")
+
+# ---------------------------------------------------------------- 2. Janela
+agora = datetime.now(timezone.utc).replace(tzinfo=None, microsecond=0)
+hoje = agora.strftime("%Y%m%d")
+amanha = (agora + timedelta(days=1)).strftime("%Y%m%d")
+ini = datetime.strptime(hoje + "000000", "%Y%m%d%H%M%S")
+fim = ini + timedelta(days=2)          # hoje + amanha; inclui programas ate 00:00 de T+2
+print(f"  hoje={hoje} amanha={amanha} janela=[{ini:%Y-%m-%d} 00:00, {fim:%Y-%m-%d} 00:00) UTC")
+
+# ---------------------------------------------------------------- 3. Fontes
+print("=" * 70)
+print("2. Fontes de programacao")
+print("=" * 70)
+fontes = []
+for prioridade, rotulo, url in (
+    (1, "EPGFULL (GitHub)", EPG_GH_URL),
+    (0, "epgshare01 US2", EPG_US2_URL),
+):
+    try:
+        dados = baixar(url)
+        fontes.append((prioridade, rotulo, dados))
+        print(f"  {rotulo}: {len(dados):,} bytes")
+    except Exception as exc:
+        print(f"  {rotulo}: FALHOU ({exc})")
+if not fontes:
+    sys.exit("ERRO: nenhuma fonte de EPG disponivel")
+
+# ---------------------------------------------------------------- 4. Filtragem
+print("=" * 70)
+print("3. Filtragem e montagem da grade")
+print("=" * 70)
+# (canal, inicio) -> (prioridade da fonte, XML do programa). Menor prioridade vence.
+melhor = {}
+for prioridade, rotulo, dados in sorted(fontes):
+    aceitos = 0
+    with abrir(dados) as f:
+        for _ev, el in ET.iterparse(f, events=("end",)):
+            if el.tag == "channel":
+                el.clear()
+            elif el.tag == "programme":
+                cid = el.get("channel", "").strip()
+                if cid not in canais:
+                    el.clear()
+                    continue
+                st = stamp_utc(el.get("start", ""))
+                sp = stamp_utc(el.get("stop", ""))
+                if st and sp and ini <= secs(st) < fim and secs(sp) > secs(st):
+                    key = (cid, st)
+                    atual = melhor.get(key)
+                    if atual is None or prioridade < atual[0]:
+                        el.set("start", st)
+                        el.set("stop", sp)
+                        melhor[key] = (prioridade, ET.tostring(el, encoding="unicode"))
+                        aceitos += 1
+                el.clear()
+    print(f"  {rotulo:<18} {aceitos:>5} programas do M3U na janela")
+
+# Ordena e remove sobreposicoes: um programa termina quando o proximo comeca.
+por_canal = defaultdict(list)
+for (cid, st), (_prio, xml) in melhor.items():
+    por_canal[cid].append((st, xml))
+
+grade = {}
+ajustados = 0
+for cid, itens in por_canal.items():
+    itens.sort(key=lambda item: item[0])
+    anterior = None
+    for st, xml in itens:
+        if anterior is not None:
+            st_ant, sp_ant, xml_ant = anterior
+            if secs(st) < secs(sp_ant):
+                # Encurtar o programa anterior para nao sobrepor o seguinte.
+                xml_ant = re.sub(
+                    r'(stop=")\d{14}( \+0000")',
+                    lambda m: m.group(1) + st[:14] + m.group(2),
+                    xml_ant, count=1,
+                )
+                sp_ant = st
+                ajustados += 1
+            grade[(cid, st_ant)] = (sp_ant, xml_ant)
+        anterior = (st, re.search(r'stop="([^"]+)"', xml).group(1), xml)
+    if anterior is not None:
+        grade[(cid, anterior[0])] = (anterior[1], anterior[2])
+
+# A logica acima guarda cada programa sob a chave do seu inicio; normaliza a
+# estrutura final para (canal, inicio) -> xml, ja com os stops ajustados.
+programas = {key: valor[1] for key, valor in grade.items()}
+print(f"  ajustes de sobreposicao: {ajustados}; programas finais: {len(programas):,}")
+
+# ---------------------------------------------------------------- 5. Saida
+print("=" * 70)
+print("4. Gravando", OUTPUT)
+print("=" * 70)
+linhas = ["<?xml version=\"1.0\" encoding=\"utf-8\"?>", "<tv>"]
+for cid, info in canais.items():
+    linhas.append(f'  <channel id="{esc(cid)}">')
+    linhas.append(f'    <display-name lang="pt">{esc(info["nome"] or cid)}</display-name>')
+    if info["logo"]:
+        linhas.append(f'    <icon src="{esc(info["logo"])}" />')
+    linhas.append("  </channel>")
+for (cid, st), xml in sorted(programas.items(), key=lambda kv: (list(canais).index(kv[0][0]), kv[0][1])):
+    linhas.append("  " + xml.replace("\n", "\n  "))
+linhas.append("</tv>")
+texto = "\n".join(linhas) + "\n"
+
+tmp = tempfile.NamedTemporaryFile(mode="wb", suffix=".xml.gz", dir=".", delete=False)
+try:
+    with gzip.GzipFile(fileobj=tmp, mode="wb", compresslevel=9, mtime=0) as gz:
+        gz.write(texto.encode("utf-8"))
+    tmp.close()
+    os.chmod(tmp.name, 0o644)
+    os.replace(tmp.name, OUTPUT)
+except Exception:
+    tmp.close()
+    if os.path.exists(tmp.name):
+        os.unlink(tmp.name)
+    raise
+print(f"  {OUTPUT}: {os.path.getsize(OUTPUT):,} bytes gzip / {len(texto.encode('utf-8')):,} bytes XML")
+
+# ---------------------------------------------------------------- 6. Teste
+print("=" * 70)
+print("5. Teste do EPG gerado")
+print("=" * 70)
+root = ET.parse(gzip.open(OUTPUT, "rt", encoding="utf-8")).getroot()
+ids_epg = [c.get("id") for c in root.findall("channel")]
+progs = root.findall("programme")
+assert set(ids_epg) == set(canais), f"canais divergentes: {set(ids_epg) ^ set(canais)}"
+assert len(ids_epg) == len(canais), "canais duplicados no EPG"
+print(f"  XML valido; {len(ids_epg)} canais (exatamente os do M3U); {len(progs):,} programas")
+
+ok = True
+for cid in canais:
+    itens = [p for p in progs if p.get("channel") == cid]
+    n_h = sum(1 for p in itens if p.get("start", "")[:8] == hoje)
+    n_a = sum(1 for p in itens if p.get("start", "")[:8] == amanha)
+    titulo_h = next((p.findtext("title", "") for p in itens if p.get("start", "")[:8] == hoje), "-")
+    titulo_a = next((p.findtext("title", "") for p in itens if p.get("start", "")[:8] == amanha), "-")
+    falha = "OK" if n_h and n_a else "FALTAM DADOS"
+    if not (n_h and n_a):
+        ok = False
+    print(f"  {cid:<34} hoje={n_h:>3} amanha={n_a:>3}  [{falha}]")
+    print(f"      hoje: {titulo_h[:60]}")
+    print(f"      amanha: {titulo_a[:60]}")
+
+# Teste pragmatico: para cada canal, existe programa cobrindo as 20h de hoje
+# e as 20h de amanha (consulta tipica de player).
+for alvo in (hoje + "200000", amanha + "200000"):
+    t = datetime.strptime(alvo, "%Y%m%d%H%M%S")
+    cobertos = 0
+    for cid in canais:
+        for p in progs:
+            if p.get("channel") != cid:
+                continue
+            st = datetime.strptime(p.get("start", "")[:14], "%Y%m%d%H%M%S")
+            sp = datetime.strptime(p.get("stop", "")[:14], "%Y%m%d%H%M%S")
+            if st <= t <= sp:
+                cobertos += 1
+                break
+    print(f"  cobertura as 20h de {alvo[:8]}: {cobertos}/{len(canais)} canais")
+    if cobertos != len(canais):
+        ok = False
+
+if ok:
+    print("RESULTADO: EPG funcionando, com programacao de hoje e amanha para todos os canais.")
+    sys.exit(0)
+print("RESULTADO: EPG incompleto.")
+sys.exit(1)
