@@ -1,0 +1,34 @@
+============================================================
+TESTE E LIMPEZA lista5.m3u - 2026-12-20T20:59:19.318277+00:00
+============================================================
+
+Entradas testadas: 19
+Funcionando (mantidas): 19
+Falhando (removidas): 0
+
+Metodo: HTTP GET no manifesto + #EXTM3U + variante + segmento
+        (Range GET 0-4095, exigindo >=100 bytes de midia).
+Token hdnea propagado para variantes absolutas do mesmo host.
+
+[01] MANTIDO  linha  3 | ABC News Live - ABC News                      | OK
+[02] MANTIDO  linha  5 | ABC News Live - ABC News                      | OK
+[03] MANTIDO  linha  7 | ABC News Live - ABC News                      | OK
+[04] MANTIDO  linha  9 | ABC News Live - ABC News                      | OK
+[05] MANTIDO  linha 11 | ABC News Live - ABC News                      | OK
+[06] MANTIDO  linha 13 | ABC News Live - ABC News                      | OK
+[07] MANTIDO  linha 15 | ABC News Live - ABC News                      | OK
+[08] MANTIDO  linha 17 | ABC News Live - ABC News                      | OK
+[09] MANTIDO  linha 19 | ABC News Live - ABC News                      | OK
+[10] MANTIDO  linha 21 | ABC News Live - ABC News                      | OK
+[11] MANTIDO  linha 23 | ABC News Live - ABC News                      | OK
+[12] MANTIDO  linha 25 | ABC News Live - ABC News                      | OK
+[13] MANTIDO  linha 27 | ABC News Live - ABC News                      | OK
+[14] MANTIDO  linha 29 | ABC News Live - ABC News                      | OK
+[15] MANTIDO  linha 31 | ABC News Live - ABC News                      | OK
+[16] MANTIDO  linha 33 | ABC News Live - ABC News                      | OK
+[17] MANTIDO  linha 35 | ABC News Live - ABC News                      | OK
+[18] MANTIDO  linha 37 | Watch Fox News Channel Online | Stream Fox Ne | OK
+[19] MANTIDO  linha 39 | Fox Business Go | Fox News Video              | OK
+
+Backup: /home/runner/work/JCTVV/JCTVV/lista5.m3u.bak.pre_tarefa_20261220_205919
+Resultado: nenhum canal removido (todos os 19 estao funcionais).
