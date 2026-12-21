@@ -1,4 +1,4 @@
-lista1.m3u - correcao de url-tvg e tvg-ids (20261218_220101)
+lista1.m3u - correcao de url-tvg e tvg-ids (20261221_134206)
 Fontes: https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml
 
 Estado do header: OK
@@ -6,24 +6,22 @@ Estado do header: OK
   3 fontes XMLTV separadas por espaco, sem x-tvg-url obsoleto.
 
 Validacao de tvg-id (ids existentes nas 3 fontes EPG):
-G1 Rio de Janeiro | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-G1 ao vivo | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-G1 Caruaru | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-G1 Ceará | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-G1 Espírito Santo | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-G1 Triângulo Mineiro | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-G1 Triângulo Mineiro - Uberaba | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-Assistir G1 MS - Final da Liga Terrão: Juvelendas FC e Vó Maria FC disputam o título online | Globoplay | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-G1 Amapá | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-G1 Pará | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
-ge HD | ge-tv -> ge-tv | ok (globo) | programas hoje=16 amanha=4 depois=8
-ge | ge-tv -> ge-tv | ok (globo) | programas hoje=16 amanha=4 depois=8
-G1 Rio Grande do Sul | globonews -> globonews | ok (globo) | programas hoje=14 amanha=22 depois=22
+G1 Rio de Janeiro | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
+G1 ao vivo | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
+G1 Ceará | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
+G1 Triângulo Mineiro | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
+G1 Triângulo Mineiro - Uberaba | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
+Assistir G1 MS - Final da Liga Terrão: Juvelendas FC e Vó Maria FC disputam o título online | Globoplay | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
+G1 Amapá | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
+G1 Pará | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
+ge HD | ge-tv -> ge-tv | ok (globo) | programas hoje=0 amanha=0 depois=0
+ge | ge-tv -> ge-tv | ok (globo) | programas hoje=0 amanha=0 depois=0
+G1 Rio Grande do Sul | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
 CBN São Paulo | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 
-Resultado: 15/15 canais com tvg-id valido ou corretamente sem id.
-Programacao presente hoje ou amanha: 13/13 canais com tvg-id.
+Resultado: 11/13 canais com tvg-id valido ou corretamente sem id.
+Programacao presente hoje ou amanha: 0/11 canais com tvg-id.
 
 Notas:
 - id CBN inexistente nas 3 fontes (grep 'cbn' = 0 ocorrencias).
@@ -31,7 +29,6 @@ Notas:
   programacao da TV Globo, que nao e a do CBN. Mantido sem tvg-id.
 - G1 regionais: nao ha id regional nas 3 fontes; usam globonews (globo.xml),
   que e a grade de noticias compativel com os G1, em vez da grade geral de tv-globo.
-  O canal novo G1 Caruaru segue a mesma regra e foi validado.
 - Globo Sao Paulo usa 'GLOBO SP' (claro.xml), que traz a grade da afiliada;
   as demais afiliadas sem id proprio usam tv-globo (globo.xml).
-- Contagem de programas conferida nas 3 fontes em 2026-12-18 (hoje/amanha/depois).
+- Contagem de programas conferida nas 3 fontes em 2026-12-21 (hoje/amanha/depois).
