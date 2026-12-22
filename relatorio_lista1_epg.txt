@@ -1,4 +1,4 @@
-lista1.m3u - correcao de url-tvg e tvg-ids (20261221_134206)
+lista1.m3u - correcao de url-tvg e tvg-ids (20261222_130510)
 Fontes: https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml
 
 Estado do header: OK
@@ -9,6 +9,7 @@ Validacao de tvg-id (ids existentes nas 3 fontes EPG):
 G1 Rio de Janeiro | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
 G1 ao vivo | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
 G1 Ceará | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
+G1 Espírito Santo | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
 G1 Triângulo Mineiro | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
 G1 Triângulo Mineiro - Uberaba | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
 Assistir G1 MS - Final da Liga Terrão: Juvelendas FC e Vó Maria FC disputam o título online | Globoplay | (sem id) -> globonews | ok (globo) | programas hoje=0 amanha=0 depois=0
@@ -20,8 +21,8 @@ G1 Rio Grande do Sul | (sem id) -> globonews | ok (globo) | programas hoje=0 ama
 CBN São Paulo | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 
-Resultado: 11/13 canais com tvg-id valido ou corretamente sem id.
-Programacao presente hoje ou amanha: 0/11 canais com tvg-id.
+Resultado: 12/14 canais com tvg-id valido ou corretamente sem id.
+Programacao presente hoje ou amanha: 0/12 canais com tvg-id.
 
 Notas:
 - id CBN inexistente nas 3 fontes (grep 'cbn' = 0 ocorrencias).
@@ -31,4 +32,4 @@ Notas:
   que e a grade de noticias compativel com os G1, em vez da grade geral de tv-globo.
 - Globo Sao Paulo usa 'GLOBO SP' (claro.xml), que traz a grade da afiliada;
   as demais afiliadas sem id proprio usam tv-globo (globo.xml).
-- Contagem de programas conferida nas 3 fontes em 2026-12-21 (hoje/amanha/depois).
+- Contagem de programas conferida nas 3 fontes em 2026-12-22 (hoje/amanha/depois).
