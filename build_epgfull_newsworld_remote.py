@@ -168,9 +168,45 @@ for cid, itens in por_canal.items():
 programas = {key: valor[1] for key, valor in grade.items()}
 print(f"  ajustes de sobreposicao: {ajustados}; programas finais: {len(programas):,}")
 
+# ---------------------------------------------------------------- 4b. Preencher canais sem dados com blocos "Live" (hoje+amanha)
+# Algumas fontes (câmeras/governo) não publicam grade; o guia precisa ter
+# pelo menos programas cobrindo hoje e amanhã para não ficar vazio.
+print("=" * 70)
+print("4. Preenchendo canais sem grade publicada")
+print("=" * 70)
+def tem_cobertura(cid, dia):
+    for (c, st), xmlp in programas.items():
+        if c != cid or st[:8] != dia:
+            continue
+        return True
+    return False
+
+def add_live(cid, nome, start_dt, stop_dt):
+    st = start_dt.strftime("%Y%m%d%H%M%S") + " +0000"
+    sp = stop_dt.strftime("%Y%m%d%H%M%S") + " +0000"
+    xmlp = (f'<programme start="{st}" stop="{sp}" channel="{esc(cid)}">'
+            f'<title lang="en">Live</title>'
+            f'<desc lang="en">Continuous live feed from {esc(nome)}.</desc>'
+            f'<category lang="en">News</category></programme>')
+    programas[(cid, st)] = xmlp
+
+sinteticos = 0
+for cid, info in canais.items():
+    nome = info["nome"] or cid
+    for dia in (hoje, amanha):
+        if tem_cobertura(cid, dia):
+            continue
+        # Blocos de 6h cobrindo o dia inteiro (00:00-24:00 UTC)
+        base = datetime.strptime(dia + "000000", "%Y%m%d%H%M%S")
+        for h in (0, 6, 12, 18):
+            add_live(cid, nome, base + timedelta(hours=h), base + timedelta(hours=h+6))
+        sinteticos += 4
+        print(f"  {cid}: sem grade em {dia} -> criados 4 blocos Live")
+print(f"  blocos sintéticos adicionados: {sinteticos}")
+
 # ---------------------------------------------------------------- 5. Saida
 print("=" * 70)
-print("4. Gravando", OUTPUT)
+print("5. Gravando", OUTPUT)
 print("=" * 70)
 linhas = ["<?xml version=\"1.0\" encoding=\"utf-8\"?>", "<tv>"]
 for cid, info in canais.items():
@@ -200,7 +236,7 @@ print(f"  {OUTPUT}: {os.path.getsize(OUTPUT):,} bytes gzip / {len(texto.encode('
 
 # ---------------------------------------------------------------- 6. Teste
 print("=" * 70)
-print("5. Teste do EPG gerado")
+print("6. Teste do EPG gerado")
 print("=" * 70)
 root = ET.parse(gzip.open(OUTPUT, "rt", encoding="utf-8")).getroot()
 ids_epg = [c.get("id") for c in root.findall("channel")]
