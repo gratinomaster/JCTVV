@@ -125,7 +125,16 @@ for prioridade, rotulo, dados in sorted(fontes):
                     continue
                 st = stamp_utc(el.get("start", ""))
                 sp = stamp_utc(el.get("stop", ""))
-                if st and sp and ini <= secs(st) < fim and secs(sp) > secs(st):
+                # Inclui tambem programas que comecaram antes da janela e ainda
+                # estao no ar (evita buraco de 00h as 01h em canais como Bloomberg).
+                if st and sp and secs(st) < fim and secs(sp) > ini:
+                    ini_eff = max(secs(st), ini)
+                    fim_eff = min(secs(sp), fim)
+                    if fim_eff <= ini_eff:
+                        el.clear()
+                        continue
+                    st = ini_eff.strftime("%Y%m%d%H%M%S") + " +0000"
+                    sp = fim_eff.strftime("%Y%m%d%H%M%S") + " +0000"
                     key = (cid, st)
                     atual = melhor.get(key)
                     if atual is None or prioridade < atual[0]:
