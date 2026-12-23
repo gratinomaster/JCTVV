@@ -1,0 +1,56 @@
+==============================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2026-12-23T15:24:44.511383+00:00
+Datas alvo: hoje=20261223 amanha=20261224 depois=20261225
+==============================================================================================
+
+[1] ARQUIVO ORIGINAL
+  #EXTINF/URL: 6 | URLs sem # acima: 0 | #EXTINF sem URL: 0
+  Backup: lista5.m3u.bak.pre_correcao_20261223_152444
+
+[2] ANTI-VIRUS / REPUTACAO (blocklists: 300 URLs, 92516 hosts; DNSBL Spamhaus DBL + SURBL; assinatura de payload; ClamAV: nao instalado)
+
+  STREAMS (reputacao + master -> variante -> segmento + magic):
+    [PASS] ABC News Live      abcnews-livestreams.akamaized.net                    master=200 seg=206/4096 magic=000008d06d6f6f6600000010
+    [PASS] ABC News Live      abcnews-livestreams.akamaized.net                    master=200 seg=206/4096 magic=000008d06d6f6f6600000010
+    [PASS] Fox News Channel   247preview.foxnews.com                               master=200 seg=206/4096 magic=474000110000b00d0001c100
+    [PASS] Fox Business       247preview.foxbusiness.com                           master=200 seg=206/4096 magic=474000170000b00d0001c100
+    [PASS] CBS News 24/7      cbsn-us.cbsnstream.cbsnews.com                       master=200 seg=206/4096 magic=474000100000b00d0001c100
+    [PASS] CBS News 24/7      news20e7hhcb.airspace-cdn.cbsivideo.com              master=200 seg=206/4096 magic=47400039a600ffffffffffff
+
+  LOGOS (.jpg, assinatura JPEG, sem imgur.com):
+    [PASS] HTTP 200 sig=ffd8ffe0 :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg?ve=1&tl=1
+    [PASS] HTTP 200 sig=ffd8ffe0 :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg?ve=1&tl=1
+    [PASS] HTTP 200 sig=ffd8ffe0 :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg
+    [PASS] HTTP 200 sig=ffd8ffe0 :: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+
+[3] EPG - programacao D0/D1/D2
+  [PASS] epgshare US2 (primario) :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+        CBS.News.National.Stream.us2        20261223= 30 20261224= 28 20261225= 27 hoje='48 Hours'
+        Fox.News.Channel.HD.us2             20261223= 20 20261224= 20 20261225= 18 hoje='Live: The Ingraham Angle'
+        ABC.News.Live.us2                   20261223= 40 20261224= 40 20261225= 34 hoje='Live: ABCNL Prime With Linsey Davis'
+        Fox.Business.HD.us2                 20261223= 22 20261224= 26 20261225= 36 hoje="Kelsey Grammer's Historic Battles for America"
+  [PASS] iptv-epg US (secundario + afiliadas) :: https://iptv-epg.org/files/epg-us.xml.gz
+        CBSWCBS.us                          20261223= 38 20261224= 38 20261225= 36 hoje='Inside Edition'
+        ABCWPVI.us                          20261223= 30 20261224= 30 20261225= 22 hoje='Jeopardy!'
+        FOXWNYW.us                          20261223= 35 20261224= 37 20261225= 36 hoje='Extra'
+        FOXWFOX.us                          20261223= 41 20261224= 41 20261225= 41 hoje="America's Funniest Home Videos"
+        CBSNews.us                          20261223= 30 20261224= 28 20261225= 27 hoje='48 Hours'
+        ABCNewsLive.us                      20261223= 40 20261224= 40 20261225= 34 hoje='ABCNL Prime With Linsey Davis'
+        FoxNewsChannel.us                   20261223= 20 20261224= 20 20261225= 18 hoje='The Ingraham Angle'
+        FoxBusiness.us                      20261223= 22 20261224= 26 20261225= 36 hoje="Kelsey Grammer's Historic Battles for America"
+        afiliadas (12 IDs): D0/D1/D2 completos = True
+
+[4] AFILIADAS
+  lista5.m3u nao contem sinais de afiliadas locais (apenas 4 feeds nacionais ABC/Fox/CBS).
+  O guia secundario (iptv-epg.org/files/epg-us.xml.gz) inclui EPG para afiliadas ABC/CBS/FOX,
+  todos com programacao em D0/D1/D2, ex.:
+    ABC: ABCKABC.us, ABCWABC.us, ABCWPVI.us | CBS: CBSWCBS.us, CBSKCBS.us, CBSWBBM.us, CBSWJZ.us, CBSKDKA.us
+    FOX: FOXWNYW.us, FOXWFLD.us, FOXWTXF.us, FOXWFOX.us
+
+[5] RESULTADO FINAL
+  Canais/comentrios gravados: 6 | URLs orfaas: 0 | EXTINF sem URL: 0
+  Estrutura OK: True | sem imgur.com: True | logos .jpg validos: True
+  Streams aprovados no anti-virus: 6/6
+  EPG D0/D1/D2 para todos os tvg-ids: True
+  STATUS: TODAS AS VALIDACOES PASSARAM
+==============================================================================================
