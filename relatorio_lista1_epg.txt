@@ -1,4 +1,4 @@
-lista1.m3u - correcao de url-tvg e tvg-ids (20261224_093548)
+lista1.m3u - correcao de url-tvg e tvg-ids (20261224_180007)
 Fontes: https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml
 
 Estado do header: OK
@@ -6,17 +6,17 @@ Estado do header: OK
   3 fontes XMLTV separadas por espaco, sem x-tvg-url obsoleto.
 
 Validacao de tvg-id (ids existentes nas 3 fontes EPG):
-G1 Rio de Janeiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
-G1 ao vivo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
-G1 Ceará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
-G1 Espírito Santo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
-G1 Triângulo Mineiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
-G1 Triângulo Mineiro - Uberaba | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
-G1 Amapá | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
-G1 Pará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
-ge HD | GE TV HD -> GE TV HD | ok (claro) | programas hoje=16 amanha=17 depois=9
-ge | GE TV HD -> GE TV HD | ok (claro) | programas hoje=16 amanha=17 depois=9
-G1 Rio Grande do Sul | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+G1 Rio de Janeiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=17 depois=21
+G1 ao vivo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=17 depois=21
+G1 Ceará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=17 depois=21
+G1 Espírito Santo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=17 depois=21
+G1 Triângulo Mineiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=17 depois=21
+G1 Triângulo Mineiro - Uberaba | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=17 depois=21
+G1 Amapá | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=17 depois=21
+G1 Pará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=17 depois=21
+ge HD | GE TV HD -> GE TV HD | ok (claro) | programas hoje=14 amanha=11 depois=13
+ge | GE TV HD -> GE TV HD | ok (claro) | programas hoje=14 amanha=11 depois=13
+G1 Rio Grande do Sul | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=17 depois=21
 CBN São Paulo | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 
