@@ -1,0 +1,73 @@
+==========================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2026-12-24T21:02:15
+Datas alvo: 20261224 / 20261225 / 20261226
+==========================================================================================
+
+[1] ESTRUTURA
+  #EXTINF/URL: 4 | URLs sem # acima: 0 | #EXTINF sem URL: 0
+  EPGs no cabecalho: 2 unicos
+  imgur.com: NAO
+    https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    https://iptv-epg.org/files/epg-us.xml.gz
+
+[2] ANTI-VIRUS / REPUTACAO (blocklists: 300 URLs, 92492 hosts; DNSBL Spamhaus DBL + SURBL; assinatura de payload; ClamAV: nao instalado)
+  fontes: OpenPhish (300 URLs); StevenBlack (92492 hosts)
+  [PASS] https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-
+  [PASS] https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+  [PASS] https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+  [PASS] https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+  [PASS] https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3b
+  [PASS] https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b
+  [PASS] https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumb
+  [PASS] https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+  [PASS] https://iptv-epg.org/files/epg-us.xml.gz
+
+[3] STREAMS (master -> variante -> segmento + magic)
+  [PASS] ABC News Live      abcnews-livestreams.akamaized.net                       master=200 seg=206/4096 magic=000008d06d6f6f6600000010 (fMP4)
+  [PASS] Fox News Channel   247preview.foxnews.com                                  master=200 seg=206/4096 magic=4740001c0000b00d0001c100 (MPEG-TS)
+  [PASS] Fox Business       247preview.foxbusiness.com                              master=200 seg=206/4096 magic=474000190000b00d0001c100 (MPEG-TS)
+  [PASS] CBS News 24/7      cbsn-us.cbsnstream.cbsnews.com                          master=200 seg=206/4096 magic=474000100000b00d0001c100 (MPEG-TS)
+
+[4] LOGOS (.jpg, assinatura JPEG, sem imgur.com)
+  [PASS] HTTP 200 JPEG=True sig=ffd8ffe0 74435B :: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] HTTP 200 JPEG=True sig=ffd8ffe0 21298B :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg
+  [PASS] HTTP 200 JPEG=True sig=ffd8ffe0 17992B :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg
+  [PASS] HTTP 200 JPEG=True sig=ffd8ffe0 91408B :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg
+
+[5] EPG - programacao D0/D1/D2 por tvg-id
+  [ fonte] epgshare US2 (primario) :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    [PASS] ABC.News.Live.us2                  20261224= 40 20261225= 36 20261226= 29  hoje='Live: ABCNL Prime With Linsey Davis'
+    [PASS] CBS.News.National.Stream.us2       20261224= 28 20261225= 27 20261226= 30  hoje='48 Hours'
+    [PASS] Fox.Business.HD.us2                20261224= 26 20261225= 36 20261226= 34  hoje='Legends & Lies: The Patriots'
+    [PASS] Fox.News.Channel.HD.us2            20261224= 20 20261225= 18 20261226= 14  hoje='Live: The Ingraham Angle'
+  [ fonte] iptv-epg US (secundario + afiliadas) :: https://iptv-epg.org/files/epg-us.xml.gz
+    [PASS] ABCKABC.us                         20261224= 29 20261225= 21 20261226= 19  hoje='Eyewitness News 4PM'
+    [PASS] ABCNewsLive.us                     20261224= 40 20261225= 36 20261226= 29  hoje='ABCNL Prime With Linsey Davis'
+    [PASS] ABCWABC.us                         20261224= 27 20261225= 20 20261226= 20  hoje='Jeopardy!'
+    [PASS] ABCWPVI.us                         20261224= 30 20261225= 22 20261226= 21  hoje='Jeopardy!'
+    [PASS] CBSKCBS.us                         20261224= 35 20261225= 35 20261226= 33  hoje='CBS LA at 4pm'
+    [PASS] CBSKDKA.us                         20261224= 34 20261225= 31 20261226= 32  hoje='CBS Evening News'
+    [PASS] CBSNews.us                         20261224= 28 20261225= 27 20261226= 30  hoje='48 Hours'
+    [PASS] CBSWBBM.us                         20261224= 35 20261225= 34 20261226= 34  hoje='CBS News Chicago 6:00pm'
+    [PASS] CBSWCBS.us                         20261224= 38 20261225= 36 20261226= 34  hoje='Inside Edition'
+    [PASS] CBSWJZ.us                          20261224= 35 20261225= 34 20261226= 32  hoje='WJZ News at 7PM'
+    [PASS] FOXWFLD.us                         20261224= 21 20261225= 17 20261226= 34  hoje='Family Feud'
+    [PASS] FOXWFOX.us                         20261224= 41 20261225= 40 20261226= 35  hoje='Jags Wired'
+    [PASS] FOXWNYW.us                         20261224= 37 20261225= 36 20261226= 38  hoje='Extra'
+    [PASS] FOXWTXF.us                         20261224= 34 20261225= 29 20261226= 36  hoje='Kelly Drives'
+    [PASS] FoxBusiness.us                     20261224= 26 20261225= 36 20261226= 34  hoje='Legends & Lies: The Patriots'
+    [PASS] FoxNewsChannel.us                  20261224= 20 20261225= 18 20261226= 14  hoje='The Ingraham Angle'
+
+[6] AFILIADAS
+  lista5.m3u nao contem sinais de afiliadas locais (apenas 4 feeds nacionais ABC/Fox/CBS).
+  O guia secundario (iptv-epg.org/files/epg-us.xml.gz) foi incluido no cabecalho e
+  cobre programacao D0/D1/D2 das afiliadas ABC/CBS/FOX (12 IDs verificados acima).
+
+[7] RESULTADO FINAL
+  Canais gravados: 4 | URLs orfaas: 0 | EXTINF sem URL: 0
+  Estrutura OK: True | sem imgur.com: True | logos .jpg validos: True
+  Streams aprovados no anti-virus: 4/4
+  EPG D0/D1/D2 para todos os tvg-ids: True
+  STATUS: TODAS AS VALIDACOES PASSARAM
+==========================================================================================
