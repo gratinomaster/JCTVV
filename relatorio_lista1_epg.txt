@@ -1,32 +1,34 @@
-lista1.m3u - correcao de url-tvg e tvg-ids (20261223_182143)
+lista1.m3u - correcao de url-tvg e tvg-ids (20261224_093548)
 Fontes: https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml
 
 Estado do header: OK
   #EXTM3U url-tvg="https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml"
   3 fontes XMLTV separadas por espaco, sem x-tvg-url obsoleto.
 
-Validacao de tvg-id (ids existentes nas fontes XMLTV e com programacao em 23/12):
-G1 Rio de Janeiro | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-G1 ao vivo | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-G1 Ceará | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-G1 Espírito Santo | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-G1 Triângulo Mineiro | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-G1 Triângulo Mineiro - Uberaba | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-Assistir G1 MS - Final da Liga Terrão: Juvelendas FC e Vó Maria FC disputam o título online | Globoplay | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-G1 Amapá | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-G1 Pará | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-ge HD | ge-tv -> GE TV HD | ok (claro.xml, 10 programas hoje)
-ge | ge-tv -> GE TV HD | ok (claro.xml, 10 programas hoje)
-G1 Rio Grande do Sul | (sem id) -> GLOBONEWS | ok (claro.xml, 14 programas hoje)
-CBN São Paulo | (sem id) -> (sem id) | sem id (CBN nao existe nas 3 fontes)
-CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (CBN nao existe nas 3 fontes)
+Validacao de tvg-id (ids existentes nas 3 fontes EPG):
+G1 Rio de Janeiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+G1 ao vivo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+G1 Ceará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+G1 Espírito Santo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+G1 Triângulo Mineiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+G1 Triângulo Mineiro - Uberaba | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+G1 Amapá | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+G1 Pará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+ge HD | GE TV HD -> GE TV HD | ok (claro) | programas hoje=16 amanha=17 depois=9
+ge | GE TV HD -> GE TV HD | ok (claro) | programas hoje=16 amanha=17 depois=9
+G1 Rio Grande do Sul | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=13 amanha=14 depois=19
+CBN São Paulo | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
+CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 
-Resultado: 12/14 canais com tvg-id valido e com programacao atual; 2/14 (CBN) corretamente sem id.
-URLs, tvg-names, logos e group-titles preservados.
+Resultado: 11/13 canais com tvg-id valido ou corretamente sem id.
+Programacao presente hoje ou amanha: 11/11 canais com tvg-id.
 
 Notas:
-- As fontes XMLTV consultadas em 23/12/2026: globo.xml (programacao 16-21/12, desatualizada),
-  claro.xml (21-26/12) e vivoplay.xml (19-25/12). Por isso os ids com programacao vigente
-  foram escolhidos em claro.xml: GLOBONEWS para os canais G1 e GE TV HD para ge/ge HD.
-- Nao ha ids de G1 regional nem de CBN em nenhuma das 3 fontes; os canais G1 usam a grade
-  nacional GloboNews e os CBN permanecem sem tvg-id para nao receber grade incorreta.
+- id CBN inexistente nas 3 fontes (grep 'cbn' = 0 ocorrencias).
+  O CBN e radio e nao tem grade nas fontes; atribuir tv-globo mostraria a
+  programacao da TV Globo, que nao e a do CBN. Mantido sem tvg-id.
+- G1 regionais: nao ha id regional nas 3 fontes; usam globonews (globo.xml),
+  que e a grade de noticias compativel com os G1, em vez da grade geral de tv-globo.
+- Globo Sao Paulo usa 'GLOBO SP' (claro.xml), que traz a grade da afiliada;
+  as demais afiliadas sem id proprio usam tv-globo (globo.xml).
+- Contagem de programas conferida nas 3 fontes em 2026-12-24 (hoje/amanha/depois).
