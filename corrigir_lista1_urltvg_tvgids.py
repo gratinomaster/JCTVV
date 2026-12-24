@@ -40,19 +40,21 @@ HEADER = '#EXTM3U url-tvg="%s"' % URL_TVG
 
 # Ordem importa: a primeira regra que casar define o tvg-id.
 # Todos os ids abaixo foram conferidos nas 3 fontes XMLTV.
-#   sportv    -> globo.xml / vivoplay.xml
-#   ge-tv     -> globo.xml
-#   GLOBO SP  -> claro.xml (grade da afiliada de Sao Paulo)
-#   globonews -> globo.xml (G1 regionais sao canais de noticias)
-#   tv-globo  -> globo.xml (grade nacional, usada pelas afiliadas)
+#   sportv     -> globo.xml / vivoplay.xml
+#   GE TV HD   -> claro.xml (grade atual) / GE em vivoplay / ge-tv em globo.xml
+#   GLOBO SP   -> claro.xml (grade da afiliada de Sao Paulo)
+#   GLOBONEWS  -> claro.xml (grade atual) / Globo News HD em vivoplay / globonews em globo.xml
+#   tv-globo   -> globo.xml (grade nacional, usada pelas afiliadas)
 # CBN nao existe em nenhuma das 3 fontes -> fica sem id.
+# Para IDs que existem com grafias diferentes entre fontes, o resolvedor
+# escolhe a variante com programacao na janela atual (hoje/amanha/depois).
 REGRAS = [
-    (r"^spor ?tv$|^sportv$", "sportv"),
-    (r"^ge$|^ge hd$|^gehd$", "ge-tv"),
+    (r"^spor ?tv$|^sportv$", ["sportv", "SPORTV"]),
+    (r"^ge$|^ge hd$|^gehd$", ["GE TV HD", "GE", "ge-tv"]),
     (r"^cbn\b", None),
-    (r"^globo (sao paulo|sp)$", "GLOBO SP"),
-    (r"\bg1\b", "globonews"),
-    (r"^globo\b", "tv-globo"),
+    (r"^globo (sao paulo|sp)$", ["GLOBO SP"]),
+    (r"\bg1\b", ["GLOBONEWS", "Globo News HD", "globonews"]),
+    (r"^globo\b", ["tv-globo"]),
 ]
 
 EXTINF_RE = re.compile(r'^#EXTINF:(?P<dur>-?[\d.]+)\s*(?P<attrs>.*?),(?P<name>.*)$')
@@ -114,20 +116,44 @@ def download_epg_sources():
 
 
 def resolve_tvg_id(name, per_source, atual=None):
-    """Descobre o tvg-id correto a partir do nome do canal, ou None."""
+    """Descobre o tvg-id correto a partir do nome do canal, ou None.
+
+    Quando a regra lista varios candidatos (mesmo canal com grafias
+    diferentes entre fontes), escolhe o que tiver mais programacao na
+    janela atual (hoje/amanha/depois). Assim a correção segue o EPG que
+    está vigente, não apenas um id que existe.
+    """
     available = set()
     for fonte in per_source.values():
         available |= fonte["ids"]
     alvo = normaliza(name)
+    hoje = datetime.date.today()
+    janela = [(hoje + datetime.timedelta(days=d)).strftime("%Y%m%d") for d in range(3)]
+
     for pattern, forced in REGRAS:
         if not re.search(pattern, alvo):
             continue
         if forced is None:
             return None
-        if forced in available:
-            return forced
-        print("  ! id '%s' (regra %s) ausente nas fontes XMLTV" % (forced, pattern))
-        return None
+        candidatos = forced if isinstance(forced, (list, tuple)) else [forced]
+        existentes = [c for c in candidatos if c in available]
+        if not existentes:
+            print("  ! ids %s (regra %s) ausentes nas fontes XMLTV" % (candidatos, pattern))
+            return None
+        melhor = None
+        melhor_score = -1
+        for cid in existentes:
+            score = 0
+            for fonte in per_source.values():
+                cont = fonte["dias"].get(cid, {})
+                for dia in janela:
+                    score += cont.get(dia, 0)
+            if score > melhor_score:
+                melhor_score = score
+                melhor = cid
+        # se nenhum tem programacao na janela, mantem o primeiro existente
+        return melhor if melhor else existentes[0]
+
     # sem regra: mantem o id atual somente se ele existir nas 3 fontes
     if atual and atual in available:
         return atual
