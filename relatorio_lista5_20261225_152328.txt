@@ -1,0 +1,62 @@
+==========================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2026-12-25T15:23:28+00:00
+Datas alvo: hoje=20261225 amanha=20261226 depois-de-amanha=20261227
+==========================================================================================
+
+[1] ARQUIVO ORIGINAL / ESTRUTURA
+  #EXTINF/URL: 15 | URLs orfaas (sem # acima): 0
+  Backup: lista5.m3u.bak.pre_correcao_20261225_152328
+
+[2] ANTI-VIRUS / REPUTACAO (blocklists: 297 URLs, 91980 hosts;
+    DNSBL Spamhaus DBL + SURBL; assinatura de payload; ClamAV: nao instalado)
+  [PASS] EPG HTTP 200 ct=application/octet-stream last-modified=Fri, 25 Dec 2026 11:38:53 GMT av=limpo :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+  [PASS] EPG HTTP 200 ct=application/gzip last-modified=Fri, 25 Dec 2026 14:27:21 GMT av=limpo :: https://iptv-epg.org/files/epg-us.xml.gz
+
+[3] STREAMS (master -> variante -> segmento + magic + anti-virus)
+  [PASS] ABC News Live        abcnews-livestreams.akamaized.net                master=200 seg=206/754 magic=fMP4 av=limpo
+  [PASS] Fox News Channel     247preview.foxnews.com                           master=200 seg=206/4096 magic=MPEG-TS av=limpo
+  [PASS] Fox Business         247preview.foxbusiness.com                       master=200 seg=206/4096 magic=MPEG-TS av=limpo
+  [PASS] CBS News 24/7        cbsn-us.cbsnstream.cbsnews.com                   master=200 seg=206/4096 magic=MPEG-TS av=limpo
+
+[4] LOGOS (.jpg, assinatura JPEG, sem imgur.com, anti-virus)
+  [PASS] HTTP 200 JPEG=True sig=40035B av=limpo :: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] HTTP 200 JPEG=True sig=21298B av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg
+  [PASS] HTTP 200 JPEG=True sig=17992B av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg
+  [PASS] HTTP 200 JPEG=True sig=91408B av=limpo :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg
+
+[5] EPG - programacao D0/D1/D2 por tvg-id (fontes baixadas hoje)
+  [ fonte] epgshare01 US2 (primario) :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    [PASS] ABC.News.Live.us2                ABC News Live      20261225=36 20261226=30 20261227=30  hoje='Live: ABCNL Prime With Linsey Davis'
+    [PASS] Fox.News.Channel.HD.us2          Fox News Channel   20261225=18 20261226=14 20261227=17  hoje='West Point Holiday Show'
+    [PASS] Fox.Business.HD.us2              Fox Business       20261225=36 20261226=34 20261227=41  hoje='American Built'
+    [PASS] CBS.News.National.Stream.us2     CBS News 24/7      20261225=27 20261226=30 20261227=28  hoje='60 Minutes'
+  [ fonte] iptv-epg US (secundario + afiliadas) :: https://iptv-epg.org/files/epg-us.xml.gz
+    [PASS] ABCNewsLive.us                   ABC News Live      20261225=36 20261226=30 20261227=30  hoje='ABCNL Prime With Linsey Davis'
+    [PASS] FoxNewsChannel.us                Fox News Channel   20261225=18 20261226=14 20261227=17  hoje='West Point Holiday Show'
+    [PASS] FoxBusiness.us                   Fox Business       20261225=36 20261226=34 20261227=41  hoje='American Built'
+    [PASS] CBSNews.us                       CBS News 24/7      20261225=27 20261226=30 20261227=28  hoje='60 Minutes'
+    [PASS] ABCKABC.us               20261225=21 20261226=19 20261227=25  US - ABC KABC Los Angeles CA
+    [PASS] ABCWABC.us               20261225=20 20261226=20 20261227=22  US - ABC WABC NYC NY
+    [PASS] ABCWPVI.us               20261225=22 20261226=21 20261227=24  US - ABC WPVI Philadelphia PA
+    [PASS] CBSKCBS.us               20261225=35 20261226=33 20261227=25  US - CBS KCBS Los Angeles CA
+    [PASS] CBSKDKA.us               20261225=31 20261226=32 20261227=24  US - CBS KDKA Pittsburgh PA
+    [PASS] CBSWBBM.us               20261225=34 20261226=34 20261227=23  US - CBS WBBM Chicago IL
+    [PASS] CBSWCBS.us               20261225=36 20261226=34 20261227=24  US - CBS WCBS NYC NY
+    [PASS] CBSWJZ.us                20261225=34 20261226=32 20261227=26  US - CBS WJZ Baltimore MD
+    [PASS] FOXWFLD.us               20261225=17 20261226=34 20261227=28  US - FOX WFLD Chicago IL
+    [PASS] FOXWFOX.us               20261225=40 20261226=35 20261227=27  US - FOX WFOX Jacksonville FL
+    [PASS] FOXWNYW.us               20261225=36 20261226=38 20261227=31  US - FOX WNYW NYC NY
+    [PASS] FOXWTXF.us               20261225=29 20261226=36 20261227=33  US - FOX WTXF Philadelphia PA
+
+[6] AFILIADAS
+  lista5.m3u nao contem sinais de afiliadas locais (apenas 4 feeds nacionais ABC/Fox/CBS).
+  Guia secundario com afiliadas ABC/CBS/FOX verificado em D0/D1/D2: True (12 IDs).
+
+[7] RESULTADO FINAL
+  Canais gravados: 4 | URLs orfaas: 0 | EXTINF sem URL: 0
+  EPGs no cabecalho: 2 unicos (url-tvg + x-tvg-url)
+  Estrutura OK: True | sem imgur.com: True | logos .jpg validos: True
+  Streams aprovados no anti-virus: 4/4
+  EPG D0/D1/D2 para todos os tvg-ids: True | afiliadas: True
+  STATUS: TODAS AS VALIDACOES PASSARAM
+==========================================================================================
