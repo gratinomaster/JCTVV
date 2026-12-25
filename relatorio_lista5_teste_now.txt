@@ -1,31 +1,30 @@
 RELATORIO DE TESTE - lista5.m3u
-data: 2026-12-24 02:06:55
+data: 2026-12-25 08:38:42
 ======================================================================
-canais no arquivo original : 40
-urls duplicadas            : 24
-urls testadas              : 16
-funcionando                : 16
-removidos (fora do ar)     : 0
+canais no arquivo original : 32
+urls duplicadas             : 17
+urls testadas               : 15
+funcionando                 : 15
+removidos                   : 0
 ======================================================================
 
 FUNCIONANDO
 ----------------------------------------------------------------------
-  OK   ABC News Live - ABC News                 OK (master -> 128_slide.m3u8)
-  OK   ABC News Live - ABC News                 OK (media playlist, 181 segmentos)
-  OK   ABC News Live - ABC News                 OK (media playlist, 181 segmentos)
-  OK   ABC News Live - ABC News                 OK (master -> 128_slide.m3u8)
-  OK   ABC News Live - ABC News                 OK (media playlist, 181 segmentos)
-  OK   ABC News Live - ABC News                 OK (media playlist, 181 segmentos)
-  OK   ABC News Live - ABC News                 OK (media playlist, 181 segmentos)
-  OK   ABC News Live - ABC News                 OK (media playlist, 181 segmentos)
-  OK   ABC News Live - ABC News                 OK (master -> abcn-live-10-index_1.m3u8)
-  OK   ABC News Live - ABC News                 OK (media playlist, 10 segmentos)
-  OK   ABC News Live - ABC News                 OK (media playlist, 10 segmentos)
-  OK   Watch Fox News Channel Online | Stream F OK (master -> primary_2692.m3u8)
-  OK   Fox Business Go | Fox News Video         OK (master -> primary_2692.m3u8)
-  OK   Watch CBS News 24/7, our free live news  OK (master -> 441000.m3u8)
-  OK   Watch CBS News 24/7, our free live news  OK (media playlist, 25 segmentos)
-  OK   Watch CBS News 24/7, our free live news  OK (media playlist, 25 segmentos)
+  OK   ABC News Live - ABC News                 OK (master, 1 variante(s) ok)
+  OK   ABC News Live - ABC News                 OK (media playlist)
+  OK   ABC News Live - ABC News                 OK (media playlist)
+  OK   ABC News Live - ABC News                 OK (master, 1 variante(s) ok)
+  OK   ABC News Live - ABC News                 OK (media playlist)
+  OK   ABC News Live - ABC News                 OK (media playlist)
+  OK   ABC News Live - ABC News                 OK (master, 1 variante(s) ok)
+  OK   ABC News Live - ABC News                 OK (media playlist)
+  OK   ABC News Live - ABC News                 OK (media playlist)
+  OK   Watch Fox News Channel Online | Stream F OK (master, 1 variante(s) ok)
+  OK   Fox Business Go | Fox News Video         OK (master, 1 variante(s) ok)
+  OK   Watch CBS News 24/7, our free live news  OK (master, 1 variante(s) ok)
+  OK   Watch CBS News 24/7, our free live news  OK (media playlist)
+  OK   Watch CBS News 24/7, our free live news  OK (media playlist)
+  OK   Watch CBS News 24/7, our free live news  OK (media playlist)
 
 REMOVIDOS
 ----------------------------------------------------------------------
