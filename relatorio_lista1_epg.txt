@@ -1,4 +1,4 @@
-lista1.m3u - correcao de url-tvg e tvg-ids (20261225_124654)
+lista1.m3u - correcao de url-tvg e tvg-ids (20261225_184824)
 Fontes: https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml
 
 Estado do header: OK
@@ -6,19 +6,19 @@ Estado do header: OK
   3 fontes XMLTV separadas por espaco, sem x-tvg-url obsoleto.
 
 Validacao de tvg-id (ids existentes nas 3 fontes EPG):
-G1 Rio de Janeiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
-G1 ao vivo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
-G1 Ceará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
-G1 Espírito Santo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
-G1 Triângulo Mineiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
-G1 Triângulo Mineiro - Uberaba | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
-G1 Amapá | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
-G1 Pará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
-ge HD | GE TV HD -> GE TV HD | ok (claro) | programas hoje=12 amanha=13 depois=15
-ge | GE TV HD -> GE TV HD | ok (claro) | programas hoje=12 amanha=13 depois=15
-G1 Rio Grande do Sul | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
-CBN São Paulo | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
+G1 Rio de Janeiro | globonews -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
+G1 ao vivo | globonews -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
+G1 Ceará | globonews -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
+G1 Espírito Santo | globonews -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
+G1 Triângulo Mineiro | globonews -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
+G1 Triângulo Mineiro - Uberaba | globonews -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
+G1 Amapá | globonews -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
+G1 Pará | globonews -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
+ge HD | ge-tv -> GE TV HD | ok (claro) | programas hoje=12 amanha=13 depois=15
+ge | ge-tv -> GE TV HD | ok (claro) | programas hoje=12 amanha=13 depois=15
+G1 Rio Grande do Sul | globonews -> GLOBONEWS | ok (claro) | programas hoje=17 amanha=21 depois=22
 CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
+CBN São Paulo | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 
 Resultado: 11/13 canais com tvg-id valido ou corretamente sem id.
 Programacao presente hoje ou amanha: 11/11 canais com tvg-id.
