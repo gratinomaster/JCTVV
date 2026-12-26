@@ -1,4 +1,4 @@
-lista1.m3u - correcao de url-tvg e tvg-ids (20261226_091235)
+lista1.m3u - correcao de url-tvg e tvg-ids (20261226_170328)
 Fontes: https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml
 
 Estado do header: OK
@@ -15,10 +15,10 @@ G1 Triângulo Mineiro - Uberaba | (sem id) -> GLOBONEWS | ok (claro) | programas
 G1 Amapá | (sem id) -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
 G1 Pará | (sem id) -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
 ge HD | GE TV HD -> GE TV HD | ok (claro) | programas hoje=13 amanha=15 depois=11
-ge | GE TV HD -> GE TV HD | ok (claro) | programas hoje=13 amanha=15 depois=11
+ge | GE -> GE TV HD | ok (claro) | programas hoje=13 amanha=15 depois=11
 G1 Rio Grande do Sul | (sem id) -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
-CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 CBN São Paulo | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
+CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 
 Resultado: 11/13 canais com tvg-id valido ou corretamente sem id.
 Programacao presente hoje ou amanha: 11/11 canais com tvg-id.
