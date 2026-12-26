@@ -1,0 +1,63 @@
+==========================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2026-12-26T14:35:10.164242+00:00
+Datas alvo: hoje=20261226 amanha=20261227 depois-de-amanha=20261228
+==========================================================================================
+
+[1] ESTRUTURA
+  #EXTINF/URL: 4 | URLs sem # acima: 0 | #EXTINF sem URL: 0
+  URLs duplicadas: 0 | EPGs no cabecalho: 2 unicos (url-tvg + x-tvg-url)
+  imgur.com: NAO
+    https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    https://iptv-epg.org/files/epg-us.xml.gz
+
+[2] ANTI-VIRUS / REPUTACAO (blocklists: 300 URLs, 91978 hosts;
+    DNSBL Spamhaus DBL + SURBL; assinatura de payload; ClamAV: nao instalado)
+    fontes: OpenPhish; StevenBlack
+  [PASS] 200  application/x-mpegURL     None                           av=limpo :: ABC News Live :: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+  [PASS] 200  application/x-mpegURL     Thu, 08 Oct 2026 13:10:53 GMT  av=limpo :: Fox Business :: https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+  [PASS] 200  application/x-mpegURL     Fri, 23 Oct 2026 21:19:47 GMT  av=limpo :: Fox News Channel :: https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+  [PASS] 200  application/x-mpegURL     None                           av=limpo :: CBS News 24/7 :: https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+  [PASS] 200  image/jpeg                Sat, 26 Dec 2026 14:33:56 GMT  av=limpo :: logo ABC News Live :: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] 200  image/jpeg                None                           av=limpo :: logo Fox Business :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg
+  [PASS] 200  image/jpeg                None                           av=limpo :: logo Fox News Channel :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg
+  [PASS] 200  image/jpeg                None                           av=limpo :: logo CBS News 24/7 :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg
+  [PASS] 200  application/octet-stream  None                           av=limpo :: EPG epgshare01 US2 :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+  [PASS] 200  application/gzip          None                           av=limpo :: EPG iptv-epg US :: https://iptv-epg.org/files/epg-us.xml.gz
+
+[3] STREAMS (master -> variante -> segmento + magic)
+  [PASS] ABC News Live          abcnews-livestreams.akamaized.net             master=200 seg=200/65536 magic=000008d06d6f6f6600000010 (other) av=limpo
+  [PASS] Fox Business HD        247preview.foxbusiness.com                    master=200 seg=200/65536 magic=4740001d0000b00d0001c100 (MPEG-TS) av=limpo
+  [PASS] Fox News Channel HD    247preview.foxnews.com                        master=200 seg=200/65536 magic=4740001a0000b00d0001c100 (MPEG-TS) av=limpo
+  [PASS] CBS News National Stream cbsn-us.cbsnstream.cbsnews.com                master=200 seg=200/65536 magic=474000100000b00d0001c100 (MPEG-TS) av=limpo
+
+[4] LOGOS (.jpg, assinatura JPEG, sem imgur.com, anti-virus)
+  [PASS] HTTP 200 JPEG=True ext=.jpg=True 66885B av=limpo :: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] HTTP 200 JPEG=True ext=.jpg=True 17992B av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg
+  [PASS] HTTP 200 JPEG=True ext=.jpg=True 21298B av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg
+  [PASS] HTTP 200 JPEG=True ext=.jpg=True 91408B av=limpo :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg
+
+[5] EPG - programacao D0/D1/D2 por tvg-id (fontes baixadas hoje)
+  [ fonte] epgshare01 US2 (primario) :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    [PASS] ABC.News.Live.us2              ABC News Live          20261226= 30 20261227= 30 20261228= 32  hoje='Live: ABCNL Prime With Linsey Davis'
+    [PASS] Fox.Business.HD.us2            Fox Business HD        20261226= 34 20261227= 41 20261228= 29  hoje='Miracles Among Us'
+    [PASS] Fox.News.Channel.HD.us2        Fox News Channel HD    20261226= 14 20261227= 17 20261228= 19  hoje='The Great Christmas Showdown 2026'
+    [PASS] CBS.News.National.Stream.us2   CBS News National Stream 20261226= 30 20261227= 28 20261228= 28  hoje='60 Minutes'
+  [ fonte] iptv-epg US (secundario + afiliadas) :: https://iptv-epg.org/files/epg-us.xml.gz
+    [INFO] ABCNewsLive.us                 ABC News Live          20261226= 30 20261227= 30 20261228= 32
+    [INFO] FoxBusiness.us                 Fox Business HD        20261226= 34 20261227= 41 20261228= 29
+    [INFO] FoxNewsChannel.us              Fox News Channel HD    20261226= 14 20261227= 17 20261228= 19
+    [INFO] CBSNews.us                     CBS News National Stream 20261226= 30 20261227= 28 20261228= 28
+    [PASS] afiliadas ABC/CBS/FOX verificadas em D0/D1/D2: 12 IDs (ABCKABC.us, ABCWABC.us, ABCWPVI.us, CBSKCBS.us, CBSKDKA.us, CBSWBBM.us, CBSWCBS.us, CBSWJZ.us, FOXWFLD.us, FOXWFOX.us, FOXWNYW.us, FOXWTXF.us)
+
+[6] AFILIADAS
+  lista5.m3u nao contem sinais de afiliadas locais (apenas 4 feeds nacionais ABC/Fox/CBS).
+  Guia secundario (iptv-epg.org/files/epg-us.xml.gz) incluido no cabecalho e verificado
+  em hoje/amanha/depois-de-amanha para 12 afiliadas ABC/CBS/FOX.
+
+[7] RESULTADO FINAL
+  Canais gravados: 4 | URLs orfaas: 0 | EXTINF sem URL: 0
+  Estrutura OK: True | sem imgur.com: True | logos .jpg validos: True
+  Streams aprovados no anti-virus: 4/4
+  EPG D0/D1/D2 para todos os tvg-ids: True | afiliadas: True
+  STATUS: TODAS AS VALIDACOES PASSARAM
+==========================================================================================
