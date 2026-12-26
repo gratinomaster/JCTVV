@@ -211,6 +211,27 @@ for cid, info in canais.items():
             add_live(cid, nome, base + timedelta(hours=h), base + timedelta(hours=h+6))
         sinteticos += 4
         print(f"  {cid}: sem grade em {dia} -> criados 4 blocos Live")
+
+# Preenche tambem eventuais bordas da janela (ex.: canal cuja grade so comeca
+# as 01:00 UTC) para que nao exista nenhum horario sem programa na lista.
+for cid, info in canais.items():
+    nome = info["nome"] or cid
+    ocupados = sorted(
+        (max(secs(re.search(r'start="([^"]+)"', xml).group(1)), ini),
+         min(secs(re.search(r'stop="([^"]+)"', xml).group(1)), fim))
+        for (c, _st), xml in programas.items() if c == cid
+    )
+    cursor = ini
+    for st, sp in ocupados:
+        if st > cursor:
+            add_live(cid, nome, cursor, st)
+            sinteticos += 1
+            print(f"  {cid}: borda Livre {cursor:%m-%d %H:%M}..{st:%m-%d %H:%M}")
+        cursor = max(cursor, sp)
+    if cursor < fim:
+        add_live(cid, nome, cursor, fim)
+        sinteticos += 1
+        print(f"  {cid}: borda Livre {cursor:%m-%d %H:%M}..{fim:%m-%d %H:%M}")
 print(f"  blocos sintéticos adicionados: {sinteticos}")
 
 # ---------------------------------------------------------------- 5. Saida
@@ -285,6 +306,20 @@ for alvo in (hoje + "200000", amanha + "200000"):
     print(f"  cobertura as 20h de {alvo[:8]}: {cobertos}/{len(canais)} canais")
     if cobertos != len(canais):
         ok = False
+
+# Cobertura continua de toda a janela (hoje + amanha), sem buracos nem sobreposicoes.
+for cid in canais:
+    itens = sorted(
+        (datetime.strptime(p.get("start", "")[:14], "%Y%m%d%H%M%S"),
+         datetime.strptime(p.get("stop", "")[:14], "%Y%m%d%H%M%S"))
+        for p in progs if p.get("channel") == cid
+    )
+    if itens[0][0] != ini or itens[-1][1] != fim or any(
+        itens[i][0] != itens[i - 1][1] for i in range(1, len(itens))
+    ):
+        print(f"  {cid}: janela incompleta ou sobreposta")
+        ok = False
+print(f"  cobertura continua [{ini:%Y-%m-%d} 00:00, {fim:%Y-%m-%d} 00:00) UTC: {'OK' if ok else 'FALHOU'}")
 
 if ok:
     print("RESULTADO: EPG funcionando, com programacao de hoje e amanha para todos os canais.")
