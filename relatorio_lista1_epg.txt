@@ -1,34 +1,23 @@
-lista1.m3u - correcao de url-tvg e tvg-ids (20261226_174652)
+lista1.m3u - validacao de url-tvg e tvg-ids (20261226_211146)
 Fontes: https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml
 
 Estado do header: OK
   #EXTM3U url-tvg="https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml"
-  3 fontes XMLTV separadas por espaco, sem x-tvg-url obsoleto.
+  3 fontes XMLTV separadas por espaco.
 
-Validacao de tvg-id (ids existentes nas 3 fontes EPG):
-G1 Rio de Janeiro | globonews -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
-G1 ao vivo | globonews -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
-G1 Ceará | globonews -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
-G1 Espírito Santo | globonews -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
-G1 Triângulo Mineiro | globonews -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
-G1 Triângulo Mineiro - Uberaba | globonews -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
-G1 Pará | globonews -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
-ge HD | ge-tv -> GE TV HD | ok (claro) | programas hoje=13 amanha=15 depois=11
-ge | ge-tv -> GE TV HD | ok (claro) | programas hoje=13 amanha=15 depois=11
-G1 Rio Grande do Sul | globonews -> GLOBONEWS | ok (claro) | programas hoje=21 amanha=22 depois=14
-CBN São Paulo | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
-CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
+Validacao de tvg-id contra XMLTV atualizado:
+G1 Rio de Janeiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=35 amanha=32 depois=16
+G1 ao vivo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=35 amanha=32 depois=16
+G1 Ceará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=35 amanha=32 depois=16
+G1 Espírito Santo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=35 amanha=32 depois=16
+G1 Triângulo Mineiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=35 amanha=32 depois=16
+G1 Triângulo Mineiro - Uberaba | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=35 amanha=32 depois=16
+G1 Pará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=35 amanha=32 depois=16
+ge HD | GE TV HD -> GE TV HD | ok (claro) | programas hoje=13 amanha=15 depois=12
+ge | GE TV HD -> GE TV HD | ok (claro) | programas hoje=13 amanha=15 depois=12
+G1 Rio Grande do Sul | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=35 amanha=32 depois=16
+CBN São Paulo | (sem id) -> (sem id) | sem id (CBN nao existe nas 3 fontes)
+CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (CBN nao existe nas 3 fontes)
 
-Resultado: 10/12 canais com tvg-id valido ou corretamente sem id.
-Programacao presente hoje ou amanha: 10/10 canais com tvg-id.
-
-Notas:
-- id CBN inexistente nas 3 fontes (grep 'cbn' = 0 ocorrencias).
-  O CBN e radio e nao tem grade nas fontes; atribuir tv-globo mostraria a
-  programacao da TV Globo, que nao e a do CBN. Mantido sem tvg-id.
-- G1 regionais: nao ha id regional nas 3 fontes; usam GLOBONEWS (claro.xml),
-  a variante com programacao vigente da grade de noticias (equivalente a
-  globonews em globo.xml e Globo News HD em vivoplay.xml).
-- Globo Sao Paulo usa 'GLOBO SP' (claro.xml), que traz a grade da afiliada;
-  as demais afiliadas sem id proprio usam tv-globo (globo.xml).
-- Contagem de programas conferida nas 3 fontes em 2026-12-26 (hoje/amanha/depois).
+Resultado: 10/12 canais com tvg-id valido e com programacao vigente; 2 sem id (CBN).
+Canais preservados: 12; URLs, logos e grupos inalterados.
