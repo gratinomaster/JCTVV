@@ -1,16 +1,18 @@
 RELATORIO DE TESTE - lista5.m3u
-data: 2026-12-25 08:38:42
+data: 2026-12-27 16:32:25
 ======================================================================
-canais no arquivo original : 32
-urls duplicadas             : 17
-urls testadas               : 15
-funcionando                 : 15
+canais no arquivo original : 36
+urls duplicadas             : 19
+urls testadas               : 17
+funcionando                 : 17
 removidos                   : 0
 ======================================================================
 
 FUNCIONANDO
 ----------------------------------------------------------------------
   OK   ABC News Live - ABC News                 OK (master, 1 variante(s) ok)
+  OK   ABC News Live - ABC News                 OK (media playlist)
+  OK   ABC News Live - ABC News                 OK (media playlist)
   OK   ABC News Live - ABC News                 OK (media playlist)
   OK   ABC News Live - ABC News                 OK (media playlist)
   OK   ABC News Live - ABC News                 OK (master, 1 variante(s) ok)
