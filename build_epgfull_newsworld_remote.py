@@ -62,7 +62,23 @@ def secs(stamp):
 print("=" * 70)
 print("1. Canais do M3U publicado")
 print("=" * 70)
-m3u = baixar(M3U_URL).decode("utf-8", errors="replace")
+m3u = None
+# Permite usar copia local (evita 503 do raw.githubusercontent.com em runners)
+for local in (os.environ.get("M3U_LOCAL"), "/tmp/opencode/nw_remote.m3u", "NEWSWORLDNOVOS_REMOTE.m3u"):
+    if local and os.path.exists(local):
+        m3u = open(local, "r", encoding="utf-8", errors="replace").read()
+        print(f"  fonte M3U: local ({local})")
+        break
+if m3u is None:
+    try:
+        m3u = baixar(M3U_URL).decode("utf-8", errors="replace")
+        print(f"  fonte M3U: {M3U_URL}")
+    except Exception as e:
+        # fallback: tenta raw.githubusercontent.com direto
+        alt = "https://raw.githubusercontent.com/gratinomaster/JCTV/main/NEWSWORLDNOVOS.m3u"
+        print(f"  aviso: {M3U_URL} falhou ({e}); tentando {alt}")
+        m3u = baixar(alt).decode("utf-8", errors="replace")
+        print(f"  fonte M3U: {alt}")
 canais = {}
 for linha in m3u.splitlines():
     if not linha.startswith("#EXTINF"):
