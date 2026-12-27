@@ -1,0 +1,97 @@
+==========================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2026-12-27T14:59:28.862389+00:00
+Datas alvo: hoje=20261227 amanha=20261228 depois-de-amanha=20261229
+==========================================================================================
+
+[1] ARQUIVO ORIGINAL / ESTRUTURA
+  #EXTINF/URL: 43 | URLs orfaas (sem # acima): 0 | #EXTINF sem URL: 0
+  URLs duplicadas: 23 | imgur.com: NAO
+  tvg-id presentes: 0 | url-tvg no cabecalho: False
+  Backup: lista5.m3u.bak.pre_correcao_20261227_145928
+  Familias detectadas: ABC News Live (18), Fox News Channel (1), Fox Business (1), CBS News 24/7 (23)
+
+[2] ANTI-VIRUS / REPUTACAO
+  feeds: OpenPhish: 273; StevenBlack: 86050; URLhaus: 0; Phishing.Database: indisponivel (HTTP nao-dados)
+  blocklists: 273 URLs, 86269 hosts | DNSBL Spamhaus DBL + SURBL; assinatura de payload; ClamAV: nao instalado
+  controles negativos: imgur reprovado=True | PNG como logo reprovado=True
+
+[3] TESTE DOS LINKS ORIGINAIS (todos)
+  HTTP dos 43 links: 200=18, 403=2, 405=22, 410=1
+  [REMOVIDO] HTTP 403 av=limpo :: 247.foxnews.com :: nea=exp=1798366617~acl=/*~hmac=ae72aa0943e28016ed4b6d065c3c36c1b1e0bb79865c0b918822a88a2349b83f
+  [REMOVIDO] HTTP 403 av=limpo :: 247.foxbusiness.com :: nea=exp=1798366617~acl=/*~hmac=ae72aa0943e28016ed4b6d065c3c36c1b1e0bb79865c0b918822a88a2349b83f
+  [REMOVIDO] HTTP 410 av=limpo :: dai.google.com :: ls/pa/event/Sid4xiTQTkCT1SLu6rjUSQ/stream/72c3cae5-e260-42b1-a0a2-37c613f8dc33:MRN2/master.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: e260-42b1-a0a2-37c613f8dc33:MRN2/variant/93c2acc6479504ccd49e3f4d21db1bec/bandwidth/441000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: e260-42b1-a0a2-37c613f8dc33:MRN2/variant/93c2acc6479504ccd49e3f4d21db1bec/bandwidth/441000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: e260-42b1-a0a2-37c613f8dc33:MRN2/variant/746103095c4cba0bf336a095edd0798c/bandwidth/733000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/d97af4c27467beea3da650488b681b9e/bandwidth/1083000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/df15b3d87264e51b4858655d95765b18/bandwidth/1549000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+  [REMOVIDO] HTTP 405 av=limpo :: dai.google.com :: 260-42b1-a0a2-37c613f8dc33:MRN2/variant/9b9c3d2ac5aa8733095eb4ff47cef5d8/bandwidth/2249000.m3u8
+
+[4] STREAMS (master -> variante -> segmento + magic + anti-virus)
+  --- ABC News Live ---
+    [PASS] 200 1920x1080 fMP4 av=limpo :: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/a
+    [FAIL] nenhuma variante valida 320x180   :: https://abcnews-streams.akamaized.net/hls/live/2023560/abcnews1/master.m3u8
+    [PASS] 200 960x540 fMP4 av=limpo :: https://linear-abcnews-akc-na-west-1.media.dssott.com/dvt3=exp=1798449417~url=%2Flas1%2Fva01%2Fdisneyplus%2Fch
+    [PASS] 200  fMP4 av=limpo :: https://linear-abcnews-akc-na-west-1.media.dssott.com/dvt3=exp=1798449417~url=%2Flas1%2Fva01%2Fdisneyplus%2Fch
+    [PASS] 200  fMP4 av=limpo :: https://linear-abcnews-akc-na-west-1.media.dssott.com/dvt3=exp=1798449417~url=%2Flas1%2Fva01%2Fdisneyplus%2Fch
+    => ESCOLHIDO: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+  --- Fox Business ---
+    [PASS] 200 426x240 MPEG-TS av=limpo :: https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+    => ESCOLHIDO: https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+  --- Fox News Channel ---
+    [PASS] 200 426x240 MPEG-TS av=limpo :: https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+    => ESCOLHIDO: https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+  --- CBS News 24/7 ---
+    [PASS] 200 320x180 MPEG-TS av=limpo :: https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+    => ESCOLHIDO: https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+
+[5] LOGOS (.jpg, assinatura JPEG, sem imgur, anti-virus)
+  [PASS] HTTP 200 JPEG 46016B image/jpeg av=limpo :: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] HTTP 200 JPEG 17992B image/jpeg av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-ea
+  [PASS] HTTP 200 JPEG 21298B image/jpeg av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-70
+  [PASS] HTTP 200 JPEG 91408B image/jpeg av=limpo :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/9
+
+[6] EPG - programacao D0/D1/D2 por tvg-id
+  [PASS] epgshare01 US2 (primario) :: HTTP 200 last-modified= 6813638B av=limpo :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+  [PASS] iptv-epg US (secundario + afiliadas) :: HTTP 200 last-modified= 339599088B av=limpo :: https://iptv-epg.org/files/epg-us.xml.gz
+    epgshare01 US2 (primario): 793 canais 82441 programas
+      [PASS] ABC.News.Live.us2              ABC News Live          20261227=  5 20261228=  5 20261229=  5  hoje='Collapse: The Forgotten Mines Under America'
+      [PASS] Fox.Business.HD.us2            Fox Business           20261227=  5 20261228=  5 20261229=  5  hoje='Mansion Global'
+      [PASS] Fox.News.Channel.HD.us2        Fox News Channel       20261227=  5 20261228=  5 20261229=  5  hoje='Live: Life, Liberty &amp; Levin'
+      [PASS] CBS.News.National.Stream.us2   CBS News 24/7          20261227=  5 20261228=  5 20261229=  5  hoje='48 Hours'
+    iptv-epg US (secundario + afiliadas): 30514 canais 3904566 programas
+      [PASS] ABCNewsLive.us                 ABC News Live          20261227=  5 20261228=  5 20261229=  5  hoje='Collapse: The Forgotten Mines Under America'
+      [PASS] FoxBusiness.us                 Fox Business           20261227=  5 20261228=  5 20261229=  5  hoje='Mansion Global'
+      [PASS] FoxNewsChannel.us              Fox News Channel       20261227=  5 20261228=  5 20261229=  5  hoje='Life, Liberty &amp; Levin'
+      [PASS] CBSNews.us                     CBS News 24/7          20261227=  5 20261228=  5 20261229=  5  hoje='48 Hours'
+    [PASS] afiliadas ABC/CBS/FOX verificadas em D0/D1/D2: 12 IDs (ABCKABC.us, ABCWABC.us, ABCWPVI.us, CBSKCBS.us, CBSKDKA.us, CBSWBBM.us, CBSWCBS.us, CBSWJZ.us, FOXWFLD.us, FOXWFOX.us, FOXWNYW.us, FOXWTXF.us)
+
+[7] AFILIADAS
+  lista5.m3u nao contem sinais de afiliadas locais (apenas 4 feeds nacionais ABC/Fox/CBS).
+  Guia secundario (iptv-epg.org/files/epg-us.xml.gz) incluido no cabecalho e verificado
+  em hoje/amanha/depois-de-amanha para 12 afiliadas ABC/CBS/FOX.
+
+[8] RESULTADO FINAL
+  Canais gravados: 4 | URLs orfaas: 0 | EXTINF sem URL: 0
+  EPGs no cabecalho: 2 unicos (url-tvg + x-tvg-url)
+  Estrutura OK: True | sem imgur.com: True | logos .jpg validos: True
+  Streams aprovados no anti-virus: 4/4
+  EPG D0/D1/D2 para todos os tvg-ids: True | afiliadas: True
+  STATUS: TODAS AS VALIDACOES PASSARAM
+==========================================================================================
