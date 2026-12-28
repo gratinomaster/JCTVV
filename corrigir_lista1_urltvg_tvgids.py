@@ -140,19 +140,20 @@ def resolve_tvg_id(name, per_source, atual=None):
         if not existentes:
             print("  ! ids %s (regra %s) ausentes nas fontes XMLTV" % (candidatos, pattern))
             return None
-        melhor = None
-        melhor_score = -1
+        # Respeita a ordem de preferencia (ID canonico do GLOBO.py) desde que
+        # o id tenha programacao na janela atual; se nenhum tiver, usa o primeiro
+        # existente ou, em ultimo caso, o que tiver mais programas.
+        def score(cid):
+            return sum(
+                fonte["dias"].get(cid, {}).get(dia, 0)
+                for fonte in per_source.values()
+                for dia in janela
+            )
+
         for cid in existentes:
-            score = 0
-            for fonte in per_source.values():
-                cont = fonte["dias"].get(cid, {})
-                for dia in janela:
-                    score += cont.get(dia, 0)
-            if score > melhor_score:
-                melhor_score = score
-                melhor = cid
-        # se nenhum tem programacao na janela, mantem o primeiro existente
-        return melhor if melhor else existentes[0]
+            if score(cid) > 0:
+                return cid
+        return max(existentes, key=score)
 
     # sem regra: mantem o id atual somente se ele existir nas 3 fontes
     if atual and atual in available:
