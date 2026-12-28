@@ -177,10 +177,12 @@ def extract_globoplay_data(url, tentativas=3):
 
 
 EPG_SPORTV = "sportv"
-EPG_GE = "ge-tv"
+# ge-tv/globonews em globo.xml estao sem grade atual; os ids abaixo tem
+# programacao vigente em claro.xml (uma das 3 fontes do url-tvg)
+EPG_GE = "GE TV HD"
 EPG_GLOBO = "tv-globo"
 # G1 (GloboNews) tem grade propria: nao usar a grade geral de TV
-EPG_G1 = "globonews"
+EPG_G1 = "GLOBONEWS"
 # grade da afiliada de Sao Paulo (claro.xml)
 EPG_GLOBO_SP = "GLOBO SP"
 
