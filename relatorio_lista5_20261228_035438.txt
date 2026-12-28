@@ -1,0 +1,112 @@
+==========================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2026-12-28T03:54:38.150972+00:00
+Datas alvo: hoje=20261228 amanha=20261229 depois-de-amanha=20261230
+==========================================================================================
+
+[1] ARQUIVO ORIGINAL / ESTRUTURA
+  Total de linhas: 35 | #EXTINF/URL: 17 | URLs orfaas: 0
+  URLs duplicadas: 0 | imgur.com: NAO
+  tvg-id presentes: 0 | url-tvg no cabecalho: False
+  Backup: lista5.m3u.bak.pre_correcao_20261228_035438
+  Familias detectadas: ABC News Live (11), Fox News Channel (1), Fox Business (1), CBS News 24/7 (4)
+
+[2] ANTI-VIRUS / REPUTACAO
+  feeds: OpenPhish: 235 entradas
+  feeds: StevenBlack: 86051 entradas
+  feeds: URLhaus hostfile: indisponivel (HTTP 410)
+  feeds: URLhaus CSV: indisponivel (HTTP 410)
+  blocklists: 235 URLs, 86241 hosts | DNSBL Spamhaus DBL + SURBL
+  controles negativos: imgur reprovado=True | PNG como logo reprovado=True
+
+[3] TESTE DOS LINKS ORIGINAIS (todos)
+  HTTP dos 17 links: 200=11, 403=2, 410=4
+  [PASS] HTTP 200 HTTP 200 1280x720 seg=206/fMP4 av=limpo :: ABC News Live :: linear-abcnews-akc-na-east-1.media.dssott.com :: ctr-all-hdri-sliding.m3u8?r=720&v=1&hash=6dfba28a66e982bd9f1ccb4543dde
+  [PASS] HTTP 200 HTTP 200  seg=206/fMP4 av=limpo :: ABC News Live :: linear-abcnews-akc-na-east-1.media.dssott.com :: 64_slide.m3u8
+  [PASS] HTTP 200 HTTP 200  seg=206/fMP4 av=limpo :: ABC News Live :: linear-abcnews-akc-na-east-1.media.dssott.com :: 1700_hdri_slide.m3u8
+  [PASS] HTTP 200 HTTP 200 1280x720 seg=206/fMP4 av=limpo :: ABC News Live :: linear-abcnews-akc-na-east-1.media.dssott.com :: ctr-all-hdri-sliding.m3u8?r=720&v=1&hash=6dfba28a66e982bd9f1ccb4543dde
+  [PASS] HTTP 200 HTTP 200  seg=206/fMP4 av=limpo :: ABC News Live :: linear-abcnews-akc-na-east-1.media.dssott.com :: 64_slide.m3u8
+  [PASS] HTTP 200 HTTP 200  seg=206/fMP4 av=limpo :: ABC News Live :: linear-abcnews-akc-na-east-1.media.dssott.com :: 1700_hdri_slide.m3u8
+  [PASS] HTTP 200 HTTP 200  seg=206/fMP4 av=limpo :: ABC News Live :: linear-abcnews-akc-na-east-1.media.dssott.com :: 2400_hdri_slide.m3u8
+  [PASS] HTTP 200 HTTP 200  seg=206/fMP4 av=limpo :: ABC News Live :: linear-abcnews-akc-na-east-1.media.dssott.com :: 128_slide.m3u8
+  [PASS] HTTP 200 HTTP 200 1920x1080 seg=206/fMP4 av=limpo :: ABC News Live :: abcnews-livestreams.akamaized.net :: abcn-live-10-index.m3u8
+  [PASS] HTTP 200 HTTP 200  seg=206/fMP4 av=limpo :: ABC News Live :: abcnews-livestreams.akamaized.net :: abcn-live-10-index_4_0.m3u8
+  [PASS] HTTP 200 HTTP 200  seg=206/fMP4 av=limpo :: ABC News Live :: abcnews-livestreams.akamaized.net :: abcn-live-10-index_3.m3u8
+  [REMOVIDO] HTTP 403 HTTP 403 hls=False av=limpo :: Fox News Channel :: 247.foxnews.com :: *~hmac=e8bf5b682105726c2616708785758e4425dba0059ef5398801b387d2f7593de
+  [REMOVIDO] HTTP 403 HTTP 403 hls=False av=limpo :: Fox Business :: 247.foxbusiness.com :: *~hmac=e8bf5b682105726c2616708785758e4425dba0059ef5398801b387d2f7593de
+  [REMOVIDO] HTTP 410 HTTP 410 hls=False av=limpo :: CBS News 24/7 :: dai.google.com :: master.m3u8
+  [REMOVIDO] HTTP 410 HTTP 410 hls=False av=limpo :: CBS News 24/7 :: dai.google.com :: 441000.m3u8
+  [REMOVIDO] HTTP 410 HTTP 410 hls=False av=limpo :: CBS News 24/7 :: dai.google.com :: 1083000.m3u8
+  [REMOVIDO] HTTP 410 HTTP 410 hls=False av=limpo :: CBS News 24/7 :: dai.google.com :: 2249000.m3u8
+  Links originais aprovados no teste profundo: 11/17
+
+[4] STREAMS (master -> variante -> segmento + assinatura + anti-virus)
+  --- ABC News Live ---
+    [PASS] HTTP 200 1280x720 seg=206/fMP4 av=limpo :: https://linear-abcnews-akc-na-east-1.media.dssott.com/dvt3=exp=1798503918~url=%2Fclt1%2Fva02%2Fdisneyplus%2Fchannel%2F79
+    [PASS] HTTP 200 1280x720 seg=206/fMP4 av=limpo :: https://linear-abcnews-akc-na-east-1.media.dssott.com/dvt3=exp=1798503936~url=%2Fclt1%2Fva02%2Fdisneyplus%2Fchannel%2F79
+    [PASS] HTTP 200 1920x1080 seg=206/fMP4 av=limpo :: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-1
+    [PASS] HTTP 200  seg=206/fMP4 av=limpo :: https://linear-abcnews-akc-na-east-1.media.dssott.com/dvt3=exp=1798503936~url=%2Fclt1%2Fva02%2Fdisneyplus%2Fchannel%2F79
+    [PASS] HTTP 200  seg=206/fMP4 av=limpo :: https://linear-abcnews-akc-na-east-1.media.dssott.com/dvt3=exp=1798503918~url=%2Fclt1%2Fva02%2Fdisneyplus%2Fchannel%2F79
+    [PASS] HTTP 200  seg=206/fMP4 av=limpo :: https://linear-abcnews-akc-na-east-1.media.dssott.com/dvt3=exp=1798503936~url=%2Fclt1%2Fva02%2Fdisneyplus%2Fchannel%2F79
+    [PASS] HTTP 200  seg=206/fMP4 av=limpo :: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-1
+    [PASS] HTTP 200  seg=206/fMP4 av=limpo :: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-1
+    [FAIL] HTTP 200  seg=206/None av=limpo :: https://linear-abcnews-akc-na-east-1.media.dssott.com/dvt3=exp=1798503936~url=%2Fclt1%2Fva02%2Fdisneyplus%2Fchannel%2F79
+    [FAIL] HTTP 200  seg=206/None av=limpo :: https://linear-abcnews-akc-na-east-1.media.dssott.com/dvt3=exp=1798503918~url=%2Fclt1%2Fva02%2Fdisneyplus%2Fchannel%2F79
+    [FAIL] HTTP 200  seg=206/None av=limpo :: https://linear-abcnews-akc-na-east-1.media.dssott.com/dvt3=exp=1798503936~url=%2Fclt1%2Fva02%2Fdisneyplus%2Fchannel%2F79
+    [FAIL] variante HTTP 404 av=limpo :: https://abcnews-streams.akamaized.net/hls/live/2023560/abcnews1/master.m3u8
+    => ESCOLHIDO: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+  --- Fox News Channel ---
+    [PASS] HTTP 200 426x240 seg=206/MPEG-TS av=limpo :: https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+    [FAIL] HTTP 403 hls=False av=limpo :: https://247.foxnews.com/hls/live/2003586/FNCHLSv3/master.m3u8?hdnea=exp=1798421118~acl=/*~hmac=e8bf5b682105726c261670878
+    => ESCOLHIDO: https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+  --- Fox Business ---
+    [PASS] HTTP 200 426x240 seg=206/MPEG-TS av=limpo :: https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+    [FAIL] HTTP 403 hls=False av=limpo :: https://247.foxbusiness.com/hls/live/2003756/FBNHLSv3/master.m3u8?hdnea=exp=1798421118~acl=/*~hmac=e8bf5b682105726c26167
+    => ESCOLHIDO: https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+  --- CBS News 24/7 ---
+    [PASS] HTTP 200 1280x720 seg=206/MPEG-TS av=limpo :: https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+    [FAIL] HTTP 410 hls=False av=limpo :: https://dai.google.com/linear/hls/pa/event/Sid4xiTQTkCT1SLu6rjUSQ/stream/ccaf3ca1-6b94-4979-990a-a639eeabf0d0:DLS/varian
+    [FAIL] HTTP 410 hls=False av=limpo :: https://dai.google.com/linear/hls/pa/event/Sid4xiTQTkCT1SLu6rjUSQ/stream/ccaf3ca1-6b94-4979-990a-a639eeabf0d0:DLS/varian
+    [FAIL] HTTP 410 hls=False av=limpo :: https://dai.google.com/linear/hls/pa/event/Sid4xiTQTkCT1SLu6rjUSQ/stream/ccaf3ca1-6b94-4979-990a-a639eeabf0d0:DLS/varian
+    [FAIL] HTTP 410 hls=False av=limpo :: https://dai.google.com/linear/hls/pa/event/Sid4xiTQTkCT1SLu6rjUSQ/stream/ccaf3ca1-6b94-4979-990a-a639eeabf0d0:DLS/master
+    => ESCOLHIDO: https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+
+[5] LOGOS (.jpg, assinatura JPEG, sem imgur, anti-virus)
+  [PASS] HTTP 200 JPEG 49535B image/jpeg av=limpo :: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] HTTP 200 JPEG 67560B image/jpeg av=limpo :: https://keyframe-cdn.abcnews.com/streamprovider10.jpg
+  [PASS] HTTP 200 JPEG 21298B image/jpeg av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036
+  [PASS] HTTP 200 JPEG 17992B image/jpeg av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944
+  [PASS] HTTP 200 JPEG 91408B image/jpeg av=limpo :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef1
+
+[6] EPG - programacao D0/D1/D2 por tvg-id
+  [PASS] epgshare01 US2 (primario) :: HTTP 200 last-modified=Sun, 27 Dec 2026 23:38:43 GMT 6737728B gzip=valido av=limpo :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+  [PASS] epg.pw US (secundario + afiliadas) :: HTTP 200 last-modified=Mon, 28 Dec 2026 00:07:45 GMT 21724247B gzip=valido av=limpo :: https://epg.pw/xmltv/epg_US.xml.gz
+  [FAIL] iptv-epg US (secundario + afiliadas) :: EOFError: Compressed file ended before the end-of-stream marker was reached :: https://iptv-epg.org/files/epg-us.xml.gz
+    epgshare01 US2 (primario): 793 canais
+      [PASS] ABC.News.Live.us2                ABC News Live      20261228=True 20261229=True 20261230=True hoje='The Playlist'
+      [PASS] Fox.News.Channel.HD.us2          Fox News Channel   20261228=True 20261229=True 20261230=True hoje='Live: Life, Liberty & Levin'
+      [PASS] Fox.Business.HD.us2              Fox Business       20261228=True 20261229=True 20261230=True hoje='Cops'
+      [PASS] CBS.News.National.Stream.us2     CBS News 24/7      20261228=True 20261229=True 20261230=True hoje='60 Minutes Rewind'
+    epg.pw US (secundario + afiliadas): 5548 canais
+      [PASS] 465150                           ABC News Live      20261228=True 20261229=True 20261230=True hoje='ABC News Live Weekends'
+      [PASS] 465372                           Fox News Channel   20261228=True 20261229=True 20261230=True hoje='Live: The Sunday Briefing'
+      [PASS] 464766                           Fox Business       20261228=True 20261229=True 20261230=True hoje='Sunday Morning Futures'
+      [PASS] 464941                           CBS News 24/7      20261228=True 20261229=True 20261230=True hoje='CBS News Sunday Morning'
+      [PASS] afiliadas ABC/CBS/FOX verificadas em D0/D1/D2: 12 IDs (466108/WJZ-DT, 466751/WFLD-DT, 467172/WPVI-DT, 467556/WTXF-DT, 467679/WABC-DT, 468311/WCBS-DT, 468623/KDKA-DT, 468836/WBBM-DT, 468913/WNYW-DT, 469143/WFOX-DT, 469378/KCBS-DT, 470185/KABC-DT)
+
+[7] AFILIADAS
+  lista5.m3u nao contem sinais de afiliadas locais (apenas 4 feeds nacionais ABC/Fox/CBS).
+  Guia epg.pw US (secundario + afiliadas) incluido no cabecalho e verificado em hoje/amanha/depois-de-amanha para 12 afiliadas ABC/CBS/FOX.
+
+[8] RESULTADO FINAL
+  [OK] ABC News Live      tvg-id=ABC.News.Live.us2              stream=abcnews-livestreams.akamaized.net
+  [OK] Fox News Channel   tvg-id=Fox.News.Channel.HD.us2        stream=247preview.foxnews.com
+  [OK] Fox Business       tvg-id=Fox.Business.HD.us2            stream=247preview.foxbusiness.com
+  [OK] CBS News 24/7      tvg-id=CBS.News.National.Stream.us2   stream=cbsn-us.cbsnstream.cbsnews.com
+  Canais gravados: 4 | URLs orfaas: 0 | EXTINF sem URL: 0
+  EPGs no cabecalho: 2 unicos (url-tvg + x-tvg-url)
+    - https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    - https://epg.pw/xmltv/epg_US.xml.gz
+  Estrutura OK: True | sem imgur.com: True | logos .jpg validos: True
+  Streams aprovados no anti-virus: 4/4
+  EPG D0/D1/D2 para todos os tvg-ids: True | afiliadas: True
+  STATUS: TODAS AS VALIDACOES PASSARAM
