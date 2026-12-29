@@ -109,9 +109,14 @@ print("=" * 70)
 print("2. Fontes de programacao")
 print("=" * 70)
 fontes = []
+if os.path.exists(OUTPUT):
+    with open(OUTPUT, "rb") as fh:
+        dados = fh.read()
+    fontes.append((0, "EPGFULL (local)", dados))
+    print(f"  EPGFULL (local): {len(dados):,} bytes")
 for prioridade, rotulo, url in (
     (1, "EPGFULL (GitHub)", EPG_GH_URL),
-    (0, "epgshare01 US2", EPG_US2_URL),
+    (2, "epgshare01 US2", EPG_US2_URL),
 ):
     try:
         dados = baixar(url)
