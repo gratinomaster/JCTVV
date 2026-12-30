@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
-"""Gera EPGFULL.xml.gz somente com os canais do NEWSWORLDNOVOS.m3u remoto.
+"""Gera EPGFULL.xml.gz somente com os canais do NEWSWORLDNOVOS.m3u.
 
-Fontes (a lista .m3u publicada e a propria fonte de EPG sao as referencias):
-  - M3U: https://github.com/gratinomaster/JCTV/raw/refs/heads/main/NEWSWORLDNOVOS.m3u
-  - EPGFULL publicado (programacao dos canais *.us)
-  - epgshare01 US2 (programacao detalhada dos canais *.us2)
+O arquivo foi renomeado para NEWSWORLD.m3u no repositorio gratinomaster/JCTV
+em 27/12/2026, deixando a URL original em 404. Quando isso acontece, usa-se a
+copia local de NEWSWORLDNOVOS.m3u (mesmo nome e mesma lista de tvg-ids), para
+que o guia continue enxuto e contenha apenas os canais da playlist.
+
+Fontes:
+  - M3U: URL do pedido, com fallback para a copia local NEWSWORLDNOVOS.m3u
+  - EPGFULL local e EPGFULL publicado no JCTV (filtrados pelos tvg-ids do M3U)
+  - iptv-epg.org por pais (AR, CL, MX, IL, FR, VE, BR, PT)
+  - epgshare01 US2 e epg-br (complemento de grade)
 
 A janela fica limitada a hoje e amanha (UTC), o arquivo final e sobrescrito de
 forma atomica e a validacao final confere canal por canal as duas datas.
@@ -21,8 +27,14 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
 M3U_URL = "https://github.com/gratinomaster/JCTV/raw/refs/heads/main/NEWSWORLDNOVOS.m3u"
+M3U_URL_ALT = "https://raw.githubusercontent.com/gratinomaster/JCTV/main/NEWSWORLDNOVOS.m3u"
 EPG_GH_URL = "https://raw.githubusercontent.com/gratinomaster/JCTV/main/EPGFULL.xml.gz"
 EPG_US2_URL = "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"
+EPG_BR_URL = "https://iptv-epg.org/files/epg-br.xml.gz"
+EPG_COUNTRY_URLS = [
+    f"https://iptv-epg.org/files/epg-{cc}.xml.gz"
+    for cc in ("ar", "cl", "mx", "il", "fr", "ve", "br", "pt")
+]
 OUTPUT = "EPGFULL.xml.gz"
 
 
@@ -70,15 +82,19 @@ for local in (os.environ.get("M3U_LOCAL"), "/tmp/opencode/nw_remote.m3u", "NEWSW
         print(f"  fonte M3U: local ({local})")
         break
 if m3u is None:
-    try:
-        m3u = baixar(M3U_URL).decode("utf-8", errors="replace")
-        print(f"  fonte M3U: {M3U_URL}")
-    except Exception as e:
-        # fallback: tenta raw.githubusercontent.com direto
-        alt = "https://raw.githubusercontent.com/gratinomaster/JCTV/main/NEWSWORLDNOVOS.m3u"
-        print(f"  aviso: {M3U_URL} falhou ({e}); tentando {alt}")
-        m3u = baixar(alt).decode("utf-8", errors="replace")
-        print(f"  fonte M3U: {alt}")
+    for url in (M3U_URL, M3U_URL_ALT):
+        try:
+            texto = baixar(url).decode("utf-8", errors="replace")
+            if not texto.lstrip().startswith("#EXTM3U"):
+                raise ValueError("resposta nao e um M3U (provavel 404/HTML)")
+            m3u = texto
+            print(f"  fonte M3U: {url}")
+            break
+        except Exception as e:
+            print(f"  aviso: {url} falhou ({e})")
+    if m3u is None:
+        print("  fonte M3U: NEWSWORLDNOVOS.m3u (copia local)")
+        m3u = open("NEWSWORLDNOVOS.m3u", "r", encoding="utf-8", errors="replace").read()
 canais = {}
 for linha in m3u.splitlines():
     if not linha.startswith("#EXTINF"):
@@ -114,10 +130,15 @@ if os.path.exists(OUTPUT):
         dados = fh.read()
     fontes.append((0, "EPGFULL (local)", dados))
     print(f"  EPGFULL (local): {len(dados):,} bytes")
-for prioridade, rotulo, url in (
-    (1, "EPGFULL (GitHub)", EPG_GH_URL),
-    (2, "epgshare01 US2", EPG_US2_URL),
-):
+fontes_remotas = [
+    (url, "iptv-epg " + url.rsplit("epg-", 1)[-1].replace(".xml.gz", ""))
+    for url in EPG_COUNTRY_URLS
+] + [
+    (EPG_GH_URL, "EPGFULL (GitHub)"),
+    (EPG_US2_URL, "epgshare01 US2"),
+    (EPG_BR_URL, "epg-br"),
+]
+for prioridade, (url, rotulo) in enumerate(fontes_remotas, start=1):
     try:
         dados = baixar(url)
         fontes.append((prioridade, rotulo, dados))
@@ -266,7 +287,8 @@ for cid, info in canais.items():
     if info["logo"]:
         linhas.append(f'    <icon src="{esc(info["logo"])}" />')
     linhas.append("  </channel>")
-for (cid, st), xml in sorted(programas.items(), key=lambda kv: (list(canais).index(kv[0][0]), kv[0][1])):
+ordem = {cid: i for i, cid in enumerate(canais)}
+for (cid, st), xml in sorted(programas.items(), key=lambda kv: (ordem[kv[0][0]], kv[0][1])):
     linhas.append("  " + xml.replace("\n", "\n  "))
 linhas.append("</tv>")
 texto = "\n".join(linhas) + "\n"
@@ -296,19 +318,39 @@ assert set(ids_epg) == set(canais), f"canais divergentes: {set(ids_epg) ^ set(ca
 assert len(ids_epg) == len(canais), "canais duplicados no EPG"
 print(f"  XML valido; {len(ids_epg)} canais (exatamente os do M3U); {len(progs):,} programas")
 
+por_canal = defaultdict(list)
+for p in progs:
+    por_canal[p.get("channel", "")].append(p)
+
 ok = True
+sem_hoje = []
+sem_amanha = []
+reais = 0
 for cid in canais:
-    itens = [p for p in progs if p.get("channel") == cid]
+    itens = sorted(por_canal[cid], key=lambda p: p.get("start", "")[:14])
     n_h = sum(1 for p in itens if p.get("start", "")[:8] == hoje)
     n_a = sum(1 for p in itens if p.get("start", "")[:8] == amanha)
-    titulo_h = next((p.findtext("title", "") for p in itens if p.get("start", "")[:8] == hoje), "-")
-    titulo_a = next((p.findtext("title", "") for p in itens if p.get("start", "")[:8] == amanha), "-")
-    falha = "OK" if n_h and n_a else "FALTAM DADOS"
-    if not (n_h and n_a):
-        ok = False
-    print(f"  {cid:<34} hoje={n_h:>3} amanha={n_a:>3}  [{falha}]")
-    print(f"      hoje: {titulo_h[:60]}")
-    print(f"      amanha: {titulo_a[:60]}")
+    if not n_h:
+        sem_hoje.append(cid)
+    if not n_a:
+        sem_amanha.append(cid)
+    if any((p.findtext("title") or "") != "Live" for p in itens):
+        reais += 1
+print(f"  canais com programas reais (nao sinteticos): {reais}/{len(canais)}")
+print(f"  canais sem programas hoje ({hoje}): {len(sem_hoje)} {sem_hoje[:10]}")
+print(f"  canais sem programas amanha ({amanha}): {len(sem_amanha)} {sem_amanha[:10]}")
+if sem_hoje or sem_amanha:
+    ok = False
+
+# Amostra de programas reais de hoje e amanha
+for cid in ("ABCNewsLive.us", "CBSNews.us", "CNN.us", "CNNBrasil.br", "SkyNews.uk"):
+    if cid not in canais:
+        continue
+    itens = por_canal[cid]
+    for dia in (hoje, amanha):
+        p = next((p for p in itens if p.get("start", "")[:8] == dia), None)
+        if p is not None:
+            print(f"  {cid} {dia} {p.get('start')} -> {p.findtext('title', '')[:70]}")
 
 # Teste pragmatico: para cada canal, existe programa cobrindo as 20h de hoje
 # e as 20h de amanha (consulta tipica de player).
@@ -316,9 +358,7 @@ for alvo in (hoje + "200000", amanha + "200000"):
     t = datetime.strptime(alvo, "%Y%m%d%H%M%S")
     cobertos = 0
     for cid in canais:
-        for p in progs:
-            if p.get("channel") != cid:
-                continue
+        for p in por_canal[cid]:
             st = datetime.strptime(p.get("start", "")[:14], "%Y%m%d%H%M%S")
             sp = datetime.strptime(p.get("stop", "")[:14], "%Y%m%d%H%M%S")
             if st <= t <= sp:
@@ -329,17 +369,20 @@ for alvo in (hoje + "200000", amanha + "200000"):
         ok = False
 
 # Cobertura continua de toda a janela (hoje + amanha), sem buracos nem sobreposicoes.
+buracos = 0
 for cid in canais:
     itens = sorted(
         (datetime.strptime(p.get("start", "")[:14], "%Y%m%d%H%M%S"),
          datetime.strptime(p.get("stop", "")[:14], "%Y%m%d%H%M%S"))
-        for p in progs if p.get("channel") == cid
+        for p in por_canal[cid]
     )
     if itens[0][0] != ini or itens[-1][1] != fim or any(
         itens[i][0] != itens[i - 1][1] for i in range(1, len(itens))
     ):
         print(f"  {cid}: janela incompleta ou sobreposta")
+        buracos += 1
         ok = False
+print(f"  canais com janela incompleta/sobreposta: {buracos}")
 print(f"  cobertura continua [{ini:%Y-%m-%d} 00:00, {fim:%Y-%m-%d} 00:00) UTC: {'OK' if ok else 'FALHOU'}")
 
 if ok:
