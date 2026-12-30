@@ -1,0 +1,77 @@
+==========================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2026-12-30T21:46:00+00:00
+Datas alvo: hoje=20261230 amanha=20261231 depois-de-amanha=20270101
+==========================================================================================
+
+[1] ARQUIVO ORIGINAL / ESTRUTURA
+  Total de linhas: 75 | #EXTINF/URL: 37 | URLs orfaas (sem # acima): 0
+  URLs totais: 37 | URLs unicas: 19 | duplicadas: 18
+  tvg-id presentes: 0 | url-tvg no cabecalho: False
+  imgur.com: NAO | tvg-logo fora de .jpg: 0 | tvg-logo ausente: 0 (2 logos com query string removida)
+  Backup do original (fora do repo): /tmp/opencode/l5_20261230/lista5.m3u.bak.pre_correcao
+  Familias detectadas: ABC News Live (19), CBS News 24/7 (16), Fox News Channel (1), Fox Business (1)
+
+[2] ANTI-VIRUS (ClamAV com assinaturas de hoje)
+  ClamAV 1.5.5/28226/Wed Dec 30 06:25:04 2026 (freshclam executado hoje: databases up-to-date)
+  Controle positivo EICAR detectado: True
+  Arquivos escaneados (playlists master/variante, init fMP4, segmentos, logos .jpg e EPGs .xml.gz): 24 | Infectados: 0
+  Status anti-virus dos itens mantidos: LIMPO (PASS)
+
+[3] TESTE DOS LINKS ORIGINAIS (37 entradas testadas individualmente)
+  HTTP dos 37 links: 200=19, 403=2, 410=16
+  - Fox News (247.foxnews.com) e Fox Business (247.foxbusiness.com): HTTP 403 (token hdnea exp=1798659599 expirado).
+  - CBS News 24/7 (dai.google.com): 16 entradas HTTP 410 (evento DAI encerrado), com varias URLs repetidas.
+  - ABC News Live (linear-abcnews-*.media.dssott.com): 14 entradas com token exp=1798742398/1798742414 (muitas variantes de audio),
+    apenas 5 entradas estaveis em abcnews-livestreams.akamaized.net.
+  Nenhuma entrada quebrada/duplicada/expirada foi mantida; cada canal real foi consolidado em 1 stream master estavel.
+
+[4] STREAMS FINAIS (master -> variante -> segmentos + assinatura + ClamAV + ffmpeg -t 4)
+  [PASS] ABC News Live      HTTP=200 variantes=3 melhor=1920x1080 init=fMP4 seg=2/2 av=limpo ffmpeg=0 :: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+  [PASS] Fox News Channel   HTTP=200 variantes=2 seg=3/3 MPEG-TS av=limpo ffmpeg=0 :: https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+  [PASS] Fox Business       HTTP=200 variantes=2 seg=3/3 MPEG-TS av=limpo ffmpeg=0 :: https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+  [PASS] CBS News 24/7      HTTP=200 variantes=6 melhor=1280x720 seg=2/2 MPEG-TS av=limpo ffmpeg=0 :: https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+
+[5] LOGOS (tvg-logo em todos os canais, terminando em .jpg, sem query, sem imgur.com)
+  [PASS] HTTP=200 ct=image/jpeg JPEG=True av=limpo :: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] HTTP=200 ct=image/jpeg JPEG=True av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg
+  [PASS] HTTP=200 ct=image/jpeg JPEG=True av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg
+  [PASS] HTTP=200 ct=image/jpeg JPEG=True av=limpo :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg
+
+[6] EPG - fontes, atualizacao, e programacao D0/D1/D2 por tvg-id
+  [PASS] HTTP 200 last-modified=Wed, 30 Dec 2026 17:40:34 GMT bytes=6573356 gzip_valido=True xml_valido=True av=limpo :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+  [PASS] HTTP 200 last-modified=Wed, 30 Dec 2026 00:08:56 GMT bytes=20443353 gzip_valido=True xml_valido=True av=limpo :: https://epg.pw/xmltv/epg_US.xml.gz
+  Fonte primaria epgshare01 US2 (tvg-id gravados no M3U):
+    [PASS] ABC.News.Live.us2            ABC News Live      D0/D1/D2=[35, 20, 29] no_ar_agora='ABC News Live Reports' hoje_ex='Live: ABCNL Prime With Linsey Davis'
+    [PASS] Fox.News.Channel.HD.us2      Fox News Channel   D0/D1/D2=[20, 20, 18] no_ar_agora='Live: The Will Cain Show' hoje_ex='Live: The Ingraham Angle'
+    [PASS] Fox.Business.HD.us2          Fox Business       D0/D1/D2=[22, 30, 34] no_ar_agora='Live: Kudlow' hoje_ex='Legends & Lies: The Real West'
+    [PASS] CBS.News.National.Stream.us2 CBS News 24/7      D0/D1/D2=[30, 28, 24] no_ar_agora='Live: CBS News 24/7' hoje_ex='48 Hours'
+  Fonte secundaria epg.pw US (reserva nacional e afiliadas):
+    [PASS] 465150  ABC News Live      D0/D1/D2=[35, 26, 9]  no_ar_agora='ABC News Live First'
+    [PASS] 465372  Fox News Channel   D0/D1/D2=[20, 20, 13] no_ar_agora='Live: FOX and Friends'
+    [PASS] 464766  Fox Business       D0/D1/D2=[22, 29, 19] no_ar_agora='Live: Big Money in the Morning'
+    [PASS] 464941  CBS News 24/7      D0/D1/D2=[30, 29, 12] no_ar_agora='CBS Mornings'
+  AFILIADAS (verificacao de reserva mesmo sem sinais de afiliada local no arquivo):
+    [PASS] WJZ-DT(466108)=[33,37,12] WFLD-DT(466751)=[21,20,10] WPVI-DT(467172)=[30,29,17]
+    [PASS] WTXF-DT(467556)=[32,31,22] WABC-DT(467679)=[27,26,16] WCBS-DT(468311)=[35,39,12]
+    [PASS] KDKA-DT(468623)=[32,36,12] WBBM-DT(468836)=[32,36,12] WNYW-DT(468913)=[37,36,20]
+    [PASS] WFOX-DT(469143)=[39,41,20] KCBS-DT(469378)=[33,36,13] KABC-DT(470185)=[29,28,13]
+  Afiliadas aprovadas: 12/12
+  EPGs selecionados para o cabecalho: 2 (url-tvg e x-tvg-url)
+    - https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    - https://epg.pw/xmltv/epg_US.xml.gz
+
+[7] REPUTACAO (OpenPhish + StevenBlack + Spamhaus DBL + SURBL)
+  feeds: OpenPhish=18136 chars, StevenBlack=2582389 chars
+  [CLEAN] 247preview.foxbusiness.com, 247preview.foxnews.com, a57.foxnews.com,
+          abcnews-livestreams.akamaized.net, assets2.cbsnewsstatic.com,
+          cbsn-us.cbsnstream.cbsnews.com, epg.pw, epgshare01.online, keyframe-cdn.abcnews.com
+  Total hosts consultados: 9 | Todos limpos: True
+
+[8] MONTAGEM E VALIDACAO FINAL
+  [OK] ABC News Live      tvg-id=ABC.News.Live.us2            tvg-logo=.jpg OK stream=abcnews-livestreams.akamaized.net
+  [OK] Fox News Channel   tvg-id=Fox.News.Channel.HD.us2      tvg-logo=.jpg OK stream=247preview.foxnews.com
+  [OK] Fox Business       tvg-id=Fox.Business.HD.us2          tvg-logo=.jpg OK stream=247preview.foxbusiness.com
+  [OK] CBS News 24/7      tvg-id=CBS.News.National.Stream.us2 tvg-logo=.jpg OK stream=cbsn-us.cbsnstream.cbsnews.com
+  Canais gravados: 4 | URLs orfaas: 0 | #EXTINF sem URL: 0 | duplicadas: 0
+  EPGs no cabecalho: 2 unicos | Estrutura OK: True | sem imgur.com: True
+  STATUS: TODAS AS VALIDACOES PASSARAM
