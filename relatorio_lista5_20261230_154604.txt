@@ -1,0 +1,81 @@
+==========================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2026-12-30T15:46:04.344307+00:00
+Datas alvo: hoje=20261230 amanha=20261231 depois-de-amanha=20270101
+==========================================================================================
+
+[1] ARQUIVO ORIGINAL / ESTRUTURA
+  Total de linhas: 73 | #EXTINF/URL: 36 | URLs orfaas (sem # acima): 0
+  URLs totais: 36 | URLs unicas: 17 | duplicadas: 19
+  tvg-id presentes: 0 | url-tvg no cabecalho: False
+  imgur.com: NAO
+  tvg-logo fora de .jpg: 0 | tvg-logo ausente: 0
+  Backup do original (fora do repo): /tmp/opencode/l5_20261230/lista5.m3u.bak.pre_correcao_20261230_154604
+  Familias detectadas: ABC News Live (19), CBS News 24/7 (17)
+
+[2] ANTI-VIRUS
+  ClamAV 1.5.5/28226/Wed Dec 30 06:25:04 2026 | controle positivo EICAR detectado: True
+
+[3] TESTE DOS LINKS ORIGINAIS (todos)
+  HTTP dos 36 links: 200=19, 410=17
+  Aprovados no teste profundo (M3U8 + segmentos + ClamAV): 12/36
+    ABC News Live: 19 entradas, HTTP {200: 19}, aprovadas=12
+    CBS News 24/7: 17 entradas, HTTP {410: 17}, aprovadas=0
+
+[4] STREAMS FINAIS (master -> variante -> segmentos + assinatura + ClamAV)
+  [PASS] ABC News Live      HTTP=200 variantes=3 melhor=1920x1080 seg=2/2 magic=['unknown', 'unknown'] av=limpo :: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+  [PASS] ABC News Live      HTTP=200 variantes=3 melhor=1920x1080 seg=2/2 magic=['unknown', 'unknown'] av=limpo :: https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
+  [PASS] CBS News 24/7      HTTP=200 variantes=6 melhor=1280x720 seg=2/2 magic=['MPEG-TS', 'MPEG-TS'] av=limpo :: https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+  [PASS] CBS News 24/7      HTTP=200 variantes=4 melhor=1280x720 seg=2/2 magic=['MPEG-TS', 'MPEG-TS'] av=limpo :: https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
+
+[5] LOGOS (tvg-logo em todos os canais, terminando em .jpg, sem imgur.com)
+  [PASS] HTTP=200 ct=image/jpeg JPEG=True size=640x360 termina_.jpg=True imgur=False av=limpo
+         https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] HTTP=200 ct=image/jpeg JPEG=True size=1280x720 termina_.jpg=True imgur=False av=limpo
+         https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg
+  Controle negativo (imgur .png) reprovado: True
+
+[6] EPG - fontes, atualizacao, e programacao D0/D1/D2
+  [PASS] HTTP 200 last-modified= bytes=3330157 gzip_valido=True xml_valido=True av=limpo :: https://i.mjh.nz/SamsungTVPlus/us.xml.gz
+  [PASS] HTTP 200 last-modified=Wed, 30 Dec 2026 00:08:56 GMT bytes=20443353 gzip_valido=True xml_valido=True av=limpo :: https://epg.pw/xmltv/epg_US.xml.gz
+  [PASS] HTTP 200 last-modified=Wed, 30 Dec 2026 11:39:04 GMT bytes=6573356 gzip_valido=True xml_valido=True av=limpo :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    [PASS] epg.pw             465150                           'ABC News Live'                  D0/D1/D2=[35, 26, 9] no_ar_agora=True hoje_ex='ABC World News Now'
+    [PASS] epgshare01.online  ABC.News.Live.us2                'ABC News Live'                  D0/D1/D2=[35, 20, 29] no_ar_agora=True hoje_ex='ABC News Live First'
+    [PASS] epg.pw             464941                           'CBS News National Stream'       D0/D1/D2=[30, 29, 12] no_ar_agora=True hoje_ex='CBS News Roundup'
+    [PASS] epgshare01.online  CBS.News.National.Stream.us2     'CBS News National Stream'       D0/D1/D2=[30, 28, 24] no_ar_agora=True hoje_ex='CBS News Latest Headlines'
+  AFILIADAS (verificacao de reserva mesmo sem sinais de afiliada local no arquivo):
+    [PASS] WJZ-DT     (466108) D0/D1/D2=[33, 37, 12] channel='WJZ-DT'
+    [PASS] WFLD-DT    (466751) D0/D1/D2=[21, 20, 10] channel='WFLD-DT'
+    [PASS] WPVI-DT    (467172) D0/D1/D2=[30, 29, 17] channel='WPVI-DT'
+    [PASS] WTXF-DT    (467556) D0/D1/D2=[32, 31, 22] channel='WTXF-DT'
+    [PASS] WABC-DT    (467679) D0/D1/D2=[27, 26, 16] channel='WABC-DT'
+    [PASS] WCBS-DT    (468311) D0/D1/D2=[35, 39, 12] channel='WCBS-DT'
+    [PASS] KDKA-DT    (468623) D0/D1/D2=[32, 36, 12] channel='KDKA-DT'
+    [PASS] WBBM-DT    (468836) D0/D1/D2=[32, 36, 12] channel='WBBM-DT'
+    [PASS] WNYW-DT    (468913) D0/D1/D2=[37, 36, 20] channel='WNYW-DT'
+    [PASS] WFOX-DT    (469143) D0/D1/D2=[39, 41, 20] channel='WFOX-DT'
+    [PASS] KCBS-DT    (469378) D0/D1/D2=[33, 36, 13] channel='KCBS-DT'
+    [PASS] KABC-DT    (470185) D0/D1/D2=[29, 28, 13] channel='KABC-DT'
+  Afiliadas aprovadas: 12/12
+  EPGs selecionados para o cabecalho: 3
+    - https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    - https://epg.pw/xmltv/epg_US.xml.gz
+    - https://i.mjh.nz/SamsungTVPlus/us.xml.gz
+
+[7] REPUTACAO (OpenPhish + StevenBlack + Spamhaus DBL + SURBL)
+  feeds: OpenPhish=18136 chars, StevenBlack=2582389 chars
+    [CLEAN] abcnews-livestreams.akamaized.net             url_bl=False host_bl=False dbl=False surbl=False
+    [CLEAN] assets2.cbsnewsstatic.com                     url_bl=False host_bl=False dbl=False surbl=False
+    [CLEAN] cbsn-us.cbsnstream.cbsnews.com                url_bl=False host_bl=False dbl=False surbl=False
+    [CLEAN] epg.pw                                        url_bl=False host_bl=False dbl=False surbl=False
+    [CLEAN] epgshare01.online                             url_bl=False host_bl=False dbl=False surbl=False
+    [CLEAN] i.mjh.nz                                      url_bl=False host_bl=False dbl=False surbl=False
+    [CLEAN] keyframe-cdn.abcnews.com                      url_bl=False host_bl=False dbl=False surbl=False
+  Total hosts consultados: 7 | Todos limpos: True
+
+[8] MONTAGEM E VALIDACAO FINAL
+  [OK] ABC News Live      tvg-id=ABC.News.Live.us2                tvg-logo=.jpg OK stream=abcnews-livestreams.akamaized.net
+  [OK] CBS News 24/7      tvg-id=CBS.News.National.Stream.us2     tvg-logo=.jpg OK stream=cbsn-us.cbsnstream.cbsnews.com
+  Canais gravados: 2 | URLs orfaas: 0 | duplicadas: 0
+  EPGs no cabecalho: 3 | Estrutura OK: True | sem imgur.com: True
+  STATUS: TODAS AS VALIDACOES PASSARAM
+  [EXTRA] Init fMP4 segmento ABC News Live: HTTP=200 bytes=754 ftyp=True ClamAV=limpo; CBS News 24/7 = MPEG-TS (sem init map)
