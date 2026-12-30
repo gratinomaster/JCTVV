@@ -1,4 +1,4 @@
-lista1.m3u - correcao de url-tvg e tvg-ids (20261230_140839)
+lista1.m3u - correcao de url-tvg e tvg-ids (20261230_205816)
 Fontes: https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/globo.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/claro.xml, https://github.com/limaalef/BrazilTVEPG/raw/refs/heads/main/vivoplay.xml
 
 Estado do header: OK
@@ -13,8 +13,8 @@ G1 Espírito Santo | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 ama
 G1 Triângulo Mineiro | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=13 depois=8
 G1 Triângulo Mineiro - Uberaba | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=13 depois=8
 G1 Pará | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=13 depois=8
-ge HD | GE TV HD -> GE TV HD | ok (claro) | programas hoje=10 amanha=12 depois=12
-ge | GE TV HD -> GE TV HD | ok (claro) | programas hoje=10 amanha=12 depois=12
+ge HD | GE TV HD -> GE TV HD | ok (claro) | programas hoje=11 amanha=14 depois=11
+ge | GE TV HD -> GE TV HD | ok (claro) | programas hoje=11 amanha=14 depois=11
 G1 Rio Grande do Sul | GLOBONEWS -> GLOBONEWS | ok (claro) | programas hoje=14 amanha=13 depois=8
 CBN São Paulo | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
 CBN Rio de Janeiro | (sem id) -> (sem id) | sem id (nao existe nas 3 fontes)
