@@ -1,0 +1,114 @@
+==========================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2026-12-31T16:04:16.858889+00:00
+Datas alvo: hoje=20261231 amanha=20270101 depois-de-amanha=20270102
+==========================================================================================
+
+[1] ARQUIVO ORIGINAL / ESTRUTURA
+  Total de linhas: 49 | #EXTINF/URL: 24 | URLs orfaas: 0
+  URLs totais: 24 | unicas: 8 | duplicadas: 16
+  tvg-id presentes: 0 | url-tvg no cabecalho: False
+  imgur.com: NAO | tvg-logo fora de .jpg: 0 | tvg-logo ausente: 0 | com query string: 2
+  Familias detectadas: ABC News Live (5), Fox Business (1), Fox News Channel (1), CBS News 24/7 (17)
+  Backup do original (fora do repo): /tmp/opencode/l5_20261231/lista5.m3u.bak.pre_correcao
+
+[2] ANTI-VIRUS (ClamAV com assinaturas de hoje)
+  ClamAV 1.5.5/28227/Thu Dec 31 06:28:21 2026 | controle positivo EICAR detectado: True
+
+[3] TESTE DOS LINKS ORIGINAIS (24 entradas)
+  HTTP dos 24 links: 200=24
+  URLs unicas testadas: 8
+  [PASS] fragmentos iniciais escaneados=24 infectados=0
+
+[4] STREAMS FINAIS (master -> variante -> segmentos + assinatura + ClamAV + ffmpeg)
+  [PASS] ABC News Live        HTTP=200 variantes=3 melhor=5978kbps seg=3/3 ffmpeg=0 :: https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+         -> init:fMP4-init(ftyp):754B
+         -> media:fMP4-fragmento(moof/mdat):458752B
+         -> media:fMP4-fragmento(moof/mdat):458752B
+         (alternativa: OK :: https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/a)
+  [PASS] Fox News Channel     HTTP=200 variantes=2 melhor=415kbps seg=3/3 ffmpeg=0 :: https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+         -> media:MPEG-TS(sync=2/2):458752B
+         -> media:MPEG-TS(sync=2/2):458752B
+         -> media:MPEG-TS(sync=2/2):458752B
+         (alternativa: OK :: https://247preview.foxnews.com/hls/live/2020027/fncv3preview/index.m3u8)
+  [PASS] Fox Business         HTTP=200 variantes=2 melhor=415kbps seg=3/3 ffmpeg=0 :: https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+         -> media:MPEG-TS(sync=2/2):458752B
+         -> media:MPEG-TS(sync=2/2):458752B
+         -> media:MPEG-TS(sync=2/2):458752B
+         (alternativa: OK :: https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/index.m3u8)
+  [PASS] CBS News 24/7        HTTP=200 variantes=6 melhor=3016kbps seg=3/3 ffmpeg=0 :: https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+         -> media:MPEG-TS(sync=2/2):458752B
+         -> media:MPEG-TS(sync=2/2):458752B
+         -> media:MPEG-TS(sync=2/2):458752B
+         (alternativa: OK :: https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8)
+         (alternativa: OK :: https://dai.google.com/linear/hls/pa/event/Sid4xiTQTkCT1SLu6rjUSQ/stream/cffd8e5e-9c8e-40da-a47d-66666ba9e1b0:)
+  ClamAV em manifests/segmentos: 20 arquivos | infectados: 0 []
+
+[5] LOGOS (tvg-logo em todos os canais, terminando em .jpg, sem query, sem imgur.com)
+  [PASS] ABC News Live        HTTP=200 ct=image/jpeg JPEG=True .jpg=True av=limpo :: https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  [PASS] Fox News Channel     HTTP=200 ct=image/jpeg JPEG=True .jpg=True av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/15de0523-3be4-4a9a-8159-7020114e7036/b6ff623a-26d6-4fd9-8bb8-0856adbf38ce/1280x720/match/676/380/image.jpg
+  [PASS] Fox Business         HTTP=200 ct=image/jpeg JPEG=True .jpg=True av=limpo :: https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/c9b2e2eb-7b87-435c-9510-eab2650ff944/8b584585-acf2-4c37-aa07-aaf2d077bb20/1280x720/match/676/380/image.jpg
+  [PASS] CBS News 24/7        HTTP=200 ct=image/jpeg JPEG=True .jpg=True av=limpo :: https://assets2.cbsnewsstatic.com/hub/i/r/2024/04/16/0fb75ad2-a909-44bb-87dc-86b9d51cbeb2/thumbnail/1280x720/949f3d3fef16f9c113e3048c6aef229f/247-key-channelthumbnail-1920x1080.jpg
+  Controle negativo (imgur.com .png) reprovado: True
+  ClamAV em logos: 4 arquivos | infectados: 0
+
+[6] EPG - fontes, atualizacao, e programacao D0/D1/D2 por tvg-id
+  [PASS] HTTP=200 last-modified=Thu, 31 Dec 2026 11:39:47 GMT bytes=6690134 gzip=True xml=OK av=limpo fresco=True :: https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+  [PASS] HTTP=200 last-modified=Thu, 31 Dec 2026 00:09:49 GMT bytes=29292919 gzip=True xml=OK av=limpo fresco=True :: https://epg.pw/xmltv/epg_US.xml.gz
+  [FAIL] HTTP=200 last-modified=- bytes=3234830 gzip=True xml=OK av=limpo fresco=False :: https://i.mjh.nz/SamsungTVPlus/us.xml.gz
+  [FAIL] HTTP=200 last-modified=- bytes=998900 gzip=True xml=OK av=limpo fresco=False :: https://i.mjh.nz/PlutoTV/us.xml.gz
+
+  Fonte primaria epgshare01 US2 (tvg-id gravados no M3U):
+  [PASS] ABC.News.Live.us2                ABC News Live        D0/D1/D2=[20, 32, 30] no_ar_agora='ABC News Live: New Year's Eve Around the World 2027'
+         hoje_ex='Live: ABC World News Now'
+  [PASS] Fox.News.Channel.HD.us2          Fox News Channel     D0/D1/D2=[20, 18, 17] no_ar_agora='Live: The Faulkner Focus'
+         hoje_ex='Live: FOX & Friends First'
+  [PASS] Fox.Business.HD.us2              Fox Business         D0/D1/D2=[30, 34, 40] no_ar_agora='Live: Varney & Company'
+         hoje_ex='1776 - 2026 250th Anniversary Quarter Celebration Program'
+  [PASS] CBS.News.National.Stream.us2     CBS News 24/7        D0/D1/D2=[28, 24, 30] no_ar_agora='CBS Mornings'
+         hoje_ex='CBS News Mornings'
+  Fonte secundaria epg.pw US (reserva nacional):
+  [PASS] 465150                           ABC News Live        D0/D1/D2=[26, 27, 16] no_ar_agora='Live: ABC World News Now'
+  [PASS] 465372                           Fox News Channel     D0/D1/D2=[20, 20, 11] no_ar_agora='Gutfeld!'
+  [PASS] 464766                           Fox Business         D0/D1/D2=[29, 33, 19] no_ar_agora='Paid Programming'
+  [PASS] 464941                           CBS News 24/7        D0/D1/D2=[29, 25, 13] no_ar_agora='CBS News Roundup'
+  AFILIADAS (verificacao de reserva mesmo sem sinais de afiliada local no arquivo):
+  [PASS] WJZ-DT     (466108) D0/D1/D2=[37, 23, 32] channel='WJZ-DT'
+  [PASS] WFLD-DT    (466751) D0/D1/D2=[20, 16, 33] channel='WFLD-DT'
+  [PASS] WPVI-DT    (467172) D0/D1/D2=[29, 26, 27] channel='WPVI-DT'
+  [PASS] WTXF-DT    (467556) D0/D1/D2=[31, 34, 40] channel='WTXF-DT'
+  [PASS] WABC-DT    (467679) D0/D1/D2=[26, 23, 24] channel='WABC-DT'
+  [PASS] WCBS-DT    (468311) D0/D1/D2=[39, 25, 37] channel='WCBS-DT'
+  [PASS] KDKA-DT    (468623) D0/D1/D2=[36, 25, 32] channel='KDKA-DT'
+  [PASS] WBBM-DT    (468836) D0/D1/D2=[36, 25, 34] channel='WBBM-DT'
+  [PASS] WNYW-DT    (468913) D0/D1/D2=[36, 34, 43] channel='WNYW-DT'
+  [PASS] WFOX-DT    (469143) D0/D1/D2=[41, 35, 40] channel='WFOX-DT'
+  [PASS] KCBS-DT    (469378) D0/D1/D2=[36, 25, 35] channel='KCBS-DT'
+  [PASS] KABC-DT    (470185) D0/D1/D2=[28, 21, 26] channel='KABC-DT'
+  Afiliadas aprovadas: 12/12
+  EPGs selecionados para o cabecalho: 2
+    - https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+    - https://epg.pw/xmltv/epg_US.xml.gz
+
+[7] REPUTACAO (OpenPhish + StevenBlack + Spamhaus DBL + SURBL)
+  OpenPhish: 15240 chars
+  StevenBlack: 2597835 chars
+  [CLEAN] 247preview.foxbusiness.com                    phish_url=False phish_host=False stevenblack=False dbl=False surbl=False
+  [CLEAN] 247preview.foxnews.com                        phish_url=False phish_host=False stevenblack=False dbl=False surbl=False
+  [CLEAN] a57.foxnews.com                               phish_url=False phish_host=False stevenblack=False dbl=False surbl=False
+  [CLEAN] abcnews-livestreams.akamaized.net             phish_url=False phish_host=False stevenblack=False dbl=False surbl=False
+  [CLEAN] assets2.cbsnewsstatic.com                     phish_url=False phish_host=False stevenblack=False dbl=False surbl=False
+  [CLEAN] cbsn-us.cbsnstream.cbsnews.com                phish_url=False phish_host=False stevenblack=False dbl=False surbl=False
+  [CLEAN] epg.pw                                        phish_url=False phish_host=False stevenblack=False dbl=False surbl=False
+  [CLEAN] epgshare01.online                             phish_url=False phish_host=False stevenblack=False dbl=False surbl=False
+  [CLEAN] keyframe-cdn.abcnews.com                      phish_url=False phish_host=False stevenblack=False dbl=False surbl=False
+  Total hosts consultados: 9 | Todos limpos: True
+  ClamAV em EPGs (.gz + .xml): 8 arquivos | infectados: 0
+
+[8] MONTAGEM E VALIDACAO FINAL
+  [OK] ABC News Live        tvg-id=ABC.News.Live.us2                tvg-logo=.jpg=True stream=abcnews-livestreams.akamaized.net
+  [OK] Fox News Channel     tvg-id=Fox.News.Channel.HD.us2          tvg-logo=.jpg=True stream=247preview.foxnews.com
+  [OK] Fox Business         tvg-id=Fox.Business.HD.us2              tvg-logo=.jpg=True stream=247preview.foxbusiness.com
+  [OK] CBS News 24/7        tvg-id=CBS.News.National.Stream.us2     tvg-logo=.jpg=True stream=cbsn-us.cbsnstream.cbsnews.com
+  Canais gravados: 4 | URLs orfaas: 0 | duplicadas: 0
+  EPGs no cabecalho: 2 unicos | Estrutura OK: True | sem imgur.com: True
+  STATUS: TODAS AS VALIDACOES PASSARAM
