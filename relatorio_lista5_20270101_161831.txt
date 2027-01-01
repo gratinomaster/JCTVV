@@ -1,0 +1,74 @@
+==========================================================================================
+CORRECAO E VALIDACAO lista5.m3u - 2027-01-01 (UTC)
+Datas alvo: hoje=20270101 (D0) | amanha=20270102 (D1) | depois-de-amanha=20270103 (D2)
+==========================================================================================
+
+[1] ESTADO INICIAL E ESTRUTURA FINAL
+- Original: 41 linhas, 20 entradas #EXTINF/URL, 0 tvg-id, sem url-tvg no cabecalho,
+  20 URLs unicas, varias variantes repetidas, playlists somente de audio (64K/128K) e query strings nos logos da Fox.
+- Links originais testados individualmente (HTTP):
+  - ABC News Live (akamaized.net): 3/3 HTTP 200 (1 master + 2 variantes); (dssott.com): 10/10 HTTP 200,
+    porem URLs temporarias com token exp (~16h), incluindo 4 playlists apenas de audio e sub-playlists duplicadas.
+  - Fox Business (247.foxbusiness.com): HTTP 403 (token hdnea exp=1798801446 ja expirado).
+  - Fox News (247.foxnews.com): HTTP 403 (token hdnea exp=1798801446 ja expirado).
+  - CBS News 24/7 (dai.google.com): 5/5 HTTP 410 (evento DAI encerrado/expirado).
+- Resultado final: 4 canais (1 master HLS estavel por canal real), 4 URLs unicas, 0 duplicadas,
+  0 links orfaos (toda linha de URL tem #EXTINF imediatamente acima), #EXTM3U com url-tvg e x-tvg-url.
+- Backup do original (fora do repo): /tmp/opencode/l5_20270101/lista5.m3u.bak.pre_correcao
+
+[2] ANTI-VIRUS (ClamAV 1.5.5, base de assinaturas 28228 de 01/01/2027, 3.628.201 assinaturas)
+- Controle positivo EICAR: detectado (Eicar-Test-Signature FOUND) -> antivirus funcionando.
+- Controle negativo conceitual (imgur.com / logo .png / URL quebrada): reprovado nos filtros.
+- Amostras dos 20 links originais + candidatos + streams finais (masters, variantes, init fMP4,
+  segmentos MPEG-TS/fMP4, logos .jpg, EPGs .xml.gz e .xml descompactado e o proprio lista5.m3u):
+  - Amostras originais/candidatos nao-EICAR: 62 arquivos | Infectados: 0
+  - Verificacao final (baixado de novo das URLs gravadas no lista5.m3u): 25 arquivos AV + 5 EPG/M3U | Infectados: 0
+- Reputacao de dominio (OpenPhish, StevenBlack, Spamhaus DBL, SURBL): todos os hosts limpos (0 listagens).
+
+[3] STREAMS FINAIS (HTTP 200, master -> variante -> segmentos + ffmpeg decode + sem tela preta)
+- ABC News Live: HTTP 200 | 1920x1080 h264 + aac | 4 arquivos (init+segs) OK | ffmpeg rc=0 | sem blackdetect | audio -21.7 dB
+  https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+- Fox Business: HTTP 200 | 426x240 h264 | 3 segmentos MPEG-TS OK | ffmpeg rc=0 | sem blackdetect
+  https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+  (substitui o link 247.foxbusiness.com com token expirado/HTTP 403 por master oficial sem token)
+- Fox News Channel: HTTP 200 | 426x240 h264 | 3 segmentos MPEG-TS OK | ffmpeg rc=0 | sem blackdetect
+  https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+  (substitui o link 247.foxnews.com com token expirado/HTTP 403 por master oficial sem token)
+- CBS News 24/7: HTTP 200 | 1280x720 h264 + aac | 3 segmentos MPEG-TS OK | ffmpeg rc=0 | sem blackdetect | audio -22.8 dB
+  https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+  (substitui os links dai.google.com HTTP 410 por master oficial cbsn-us)
+
+[4] LOGOS (tvg-logo em todos os canais, URL terminando em .jpg, sem query, sem imgur.com, testados e escaneados)
+- Todos HTTP 200, Content-Type: image/jpeg, magic bytes JPEG (FF D8 FF), ffprobe codec=mjpeg, ClamAV limpo:
+  - ABC News Live      640x360   https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+  - Fox Business       676x380   https://a57.foxnews.com/.../image.jpg (sem ?ve=1&tl=1)
+  - Fox News Channel   676x380   https://a57.foxnews.com/.../image.jpg (sem ?ve=1&tl=1)
+  - CBS News 24/7      1280x720  https://assets2.cbsnewsstatic.com/.../247-key-channelthumbnail-1920x1080.jpg
+- imgur.com: NAO | logos sem .jpg: 0 | logos com query: 0
+
+[5] EPG - 2 FONTES HTTPS NO CABECALHO (url-tvg e x-tvg-url), ATUALIZADAS HOJE E TESTADAS
+URLs inseridas no cabecalho:
+  1) https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+     HTTP 200 | Last-Modified: Fri, 01 Jan 2027 11:40:01 GMT (~4,6h antes do teste) | gzip OK | XML valido (81.861 programas)
+     Cobertura: 2026-12-31 00:00 UTC ate 2027-01-05 05:04 UTC | ClamAV .gz + .xml: 0 infectados
+     tvg-id gravados no M3U (todos existem no XML e batem com <display-name>):
+       [PASS] ABC.News.Live.us2            -> 'ABC News Live'            D0/D1/D2 (fuso NY) = [38, 27, 28] | no ar: 'ABC News Live First'
+       [PASS] Fox.Business.HD.us2          -> 'Fox Business HD'          D0/D1/D2 (fuso NY) = [33, 36, 36] | no ar: 'Who Can Forget?'
+       [PASS] Fox.News.Channel.HD.us2      -> 'Fox News Channel HD'       D0/D1/D2 (fuso NY) = [18, 16, 17] | no ar: 'Fox News Live'
+       [PASS] CBS.News.National.Stream.us2 -> 'CBS News National Stream' D0/D1/D2 (fuso NY) = [27, 30, 28] | no ar: 'CBS Mornings'
+       (Verificado tambem em datas UTC: todas as 4 IDs com >15 programas em D0, D1 e D2.)
+
+  2) https://epg.pw/xmltv/epg_US.xml.gz
+     HTTP 200 | Last-Modified: Fri, 01 Jan 2027 00:08:43 GMT (de hoje) | gzip OK | XML valido (411.367 programas)
+     Cobertura: 2027-01-01 00:00 UTC ate 2027-01-09 00:00 UTC | ClamAV .gz + .xml: 0 infectados
+     Reserva nacional verificada (mesmos 4 canais, IDs do epg.pw), D0/D1/D2 em fuso NY:
+       465150 (ABC News Live)=[35, 29, 6] | 464766 (Fox Business HD)=[35, 38, 11]
+       465372 (Fox News Channel HD)=[18, 19, 7] | 464941 (CBS News National Stream)=[24, 30, 11]
+
+AFILIADAS:
+- Analise dos nomes/links originais e finais: 0 sinais de afiliadas locais (sem callsigns Wxxx/Kxxx-DT, sem cidades/DMA).
+  Sao todos feeds nacionais; por isso receberam os tvg-ids nacionais corretos (nao se usa ID de afiliada local em canal nacional).
+- Ainda assim, o EPG secundario (epg.pw) foi testado para afiliadas locais e cobre 12/12 com programacao D0/D1/D2:
+  WJZ-DT, WFLD-DT, WPVI-DT, WTXF-DT, WABC-DT, WCBS-DT, KDKA-DT, WBBM-DT, WNYW-DT, WFOX-DT, KCBS-DT, KABC-DT.
+
+STATUS FINAL: TODAS AS VALIDACOES PASSARAM (EPG D0/D1/D2 OK, anti-virus OK, logos .jpg OK, estrutura OK, streams OK).
