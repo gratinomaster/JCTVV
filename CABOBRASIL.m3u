@@ -1,89 +1,85 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-br.xml.gz,https://epg.pw/xmltv/epg_BR.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-br.xml.gz,https://epg.pw/xmltv/epg_BR.xml.gz"
-#EXTINF:-1 tvg-id="BandBrasil.br" tvg-name="Band" tvg-logo="https://iptv-epg.org/images/r8TJn3roHVpdnzdCytiUuP4uyNMv13_NgMUnHV875XL_BHU6ZdZ3gzoUuCslReBXVu2l-z_jwGfl1rzOL0m4e7qOSrADOUEB14gp3tUD7lbphsc" group-title="TV ABERTA",Band
+#EXTINF:-1 tvg-id="BandBrasil.br" tvg-name="Band" tvg-logo="https://iptv-epg.org/images/r8TJn3roHVpdnzdC-EB31KId1W43JayR2iDZ6hWdnMNsYVS04T8TLcw1kVzDcITX9yHnIGoklzf5a7cp4p8cNGwh7Xey9x0Mq2ocXvahL-casrE" group-title="TV ABERTA",Band
 https://streaming.gruporba.com.br/rba.m3u8
-#EXTINF:-1 tvg-id="591969" tvg-name="Canal do Boi" tvg-logo="https://iptv-epg.org/images/F5A7RKIA8gvKw1xl5Y7o7QoaCjDC5v9qsZg5YNSP4L5HZ8Njevx2STt0iL0dfL4k65Ve3Pa21NCQ-crbIxoqNxxpzjQAxRFHq4dq-sIay9cA9-c" group-title="TV ABERTA",Canal do Boi
+#EXTINF:-1 tvg-id="591969" tvg-name="Canal do Boi" tvg-logo="https://iptv-epg.org/images/d82c8d1619ad8176d665453cfb2e55f0/F5A7RKIA8gvKw1xl5Y7o7QoaCjDC5v9qsZg5YNSP4L5HZ8Njevx2STt0iL0dfL4k65Ve3Pa21NCQ-crbIxoqNxxpzjQAxRFHq4dq-sIay9cA9-c" group-title="TV ABERTA",Canal do Boi
 https://cdn.live.br1.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
-#EXTINF:-1 tvg-id="591900" tvg-name="Canal Rural" tvg-logo="https://iptv-epg.org/images/1Wtk2bC1wNHHu5aq541hGsmue-iySL59k8KuiNipvS0rM_BBLK1it9KFZ-SRrn4aDp2BuPqfoKKUdOiveBP3XdhfKIrypueOsa6GJvSB0fJkiB8" group-title="TV ABERTA",Canal Rural
+#EXTINF:-1 tvg-id="591900" tvg-name="Canal Rural" tvg-logo="https://iptv-epg.org/images/d82c8d1619ad8176d665453cfb2e55f0/1Wtk2bC1wNHHu5aq541hGsmue-iySL59k8KuiNipvS0rM_BBLK1it9KFZ-SRrn4aDp2BuPqfoKKUdOiveBP3XdhfKIrypueOsa6GJvSB0fJkiB8" group-title="TV ABERTA",Canal Rural
 https://isaocorp.cloudecast.com/canalrural/index.m3u8
-#EXTINF:-1 tvg-id="CancaoNova.br" tvg-name="Canção Nova" tvg-logo="https://iptv-epg.org/images/fzsM6MecCSJ0TzROxcSAJlthFY0LDJU6fElndl55LJl4-aJT64Z3BYokjiCT_JDr-EBScY94uzDoTJk7YfOTqnOVEYiqTJHSxVHDnHssH-Z3wN8" group-title="TV ABERTA",Canção Nova
+#EXTINF:-1 tvg-id="CancaoNova.br" tvg-name="Canção Nova" tvg-logo="https://iptv-epg.org/images/fzsM6MecCSJ0TzRO1AD9xzIT00ayNJVARH378ZvYsIA0lCwal-A7vt9tzdQwr7h6sBoKxt_i5p-2GQ_HqWmeWHQWwO9EXfbJbhdsp8hqfwkjWmU" group-title="TV ABERTA",Canção Nova
 http://186.219.52.187/cancao_nova/index.m3u8
-#EXTINF:-1 tvg-id="UOL.br" tvg-name="Canal UOL" tvg-logo="https://iptv-epg.org/images/LYWORdKXYxofqLtK_BXg_y7NJhsJ6_-jvbvmfmX-bjxg_ewEm1vhS9Byb4iLXjxF7bK6nXVanIXev_lDLHTinP6IbPbNvCilHNOqYA" group-title="NOTÍCIAS",Canal UOL
+#EXTINF:-1 tvg-id="UOL.br" tvg-name="Canal UOL" tvg-logo="https://iptv-epg.org/images/LYWORdKXYxofqLtK04d9neQ5pN6ep4jrZftzMT8VC89VZfWu7uE7lrC7FFLjsMOMU4kUk4wLLTRbQPuE_hh8NH_ySrIOWRf5Y1OpOA" group-title="NOTÍCIAS",Canal UOL
 https://video24.mais.uol.com.br/live/6146.m3u8
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" tvg-logo="https://iptv-epg.org/images/tBVpwfYcZK2qy8NBFMQX46Z6CN7sAi2HRHwTABmHCS24NTsLxOihM88JSWb7_wyEtPvghbZcQ3fdPMjNC_qbd3ZVcDaQkM_aRqdrqf7u5rI4qA" group-title="TV ABERTA",CNN Brasil
+#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" tvg-logo="https://iptv-epg.org/images/tBVpwfYcZK2qy8NBvw1nDYUvsgAWSkfLGknG832v05TJ2_rZEGlywzvqYbcCFygaTgJqKE-B9Lu0iYXW9f0PaR8DVoZYA5u2qVuKXYagljYQhg" group-title="TV ABERTA",CNN Brasil
 https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnbrasil-lgbr/playlist.m3u8
-#EXTINF:-1 tvg-id="CNN.br" tvg-name="CNN International" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cnn-international-int.png" group-title="NOTÍCIAS",CNN International
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" tvg-logo="https://iptv-epg.org/images/_e7pA5MlQkdV6BgkqiypgqHthjyC3Fv63Tkk_mIY_B9dnSHxRT5hxfzBklmXGxUQlKEN1EoNpezElZbrW03DiA19nV6sD8xDcx64tu9CMmiI" group-title="TV ABERTA",BandNews
+#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" tvg-logo="https://iptv-epg.org/images/_e7pA5MlQkdV6BgknDIaatOKR6KnrFZHsEWP5N9LyB9ub2SktX5zbf-c3qS5q7r48oSWxBUc1AyHiGHcp5LO_LfivIvx0OXIDsoIy2QlMa3t" group-title="TV ABERTA",BandNews
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-#EXTINF:-1 tvg-id="CNT.br" tvg-name="CNT" tvg-logo="https://iptv-epg.org/images/feqInxaght-F0p6nunazoT_FEJdoaHfd_3Wby9iWwq8SCGWM-ScwUcl8cn-ai3mSJIvPkw0F1VXK2eRz5wn8J13T32FiyLKwio9W4A" group-title="TV ABERTA",CNT
+#EXTINF:-1 tvg-id="CNT.br" tvg-name="CNT" tvg-logo="https://iptv-epg.org/images/feqInxaght-F0p6nmWzBgcbuSlYOSbqwkj8FRZbSYYAtENwWsAWHaeau0kk3xfLe9QW8JI9h-7QaOG1ur0cYUbUONebAgNselATSvw" group-title="TV ABERTA",CNT
 http://186.219.52.187/cnt/index.m3u8
-#EXTINF:-1 tvg-id="GETV.br" tvg-name="GE TV" tvg-logo="https://iptv-epg.org/images/780XH3jl2Z7XFvw4J5yUatI55adXe0H-GaG3DT_sDsb92nene2X4GLiA7oxtHYbvtgUISye5d9EPDa53Thytw6tLHDiY6eOMhyN7BoQ" group-title="TV ABERTA",GE TV
+#EXTINF:-1 tvg-id="GETV.br" tvg-name="GE TV" tvg-logo="https://iptv-epg.org/images/780XH3jl2Z7XFvw4gCPfUOBlHpbQEHbOPTXVvTTBPQ44cXCzUa2OFAjzbugqexwu0vanCuz6Qi2LXbNkOrG3icLTbddJlOPbM9xihdI" group-title="TV ABERTA",GE TV
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="GloboRJ.br" tvg-name="Globo RJ" tvg-logo="https://iptv-epg.org/images/yhlQR-JexZmMl01lpndH3Hw_gD_7d-oJVvMz3bHuaeWf6IeJ-JdR2mfBLYzu5B_mT_p1SE3wAUlUCrHhaGK5wWSqFIpTKTuPAq4dNY7P9w8" group-title="TV ABERTA",Globo RJ
+#EXTINF:-1 tvg-id="GloboRJ.br" tvg-name="Globo RJ" tvg-logo="https://iptv-epg.org/images/yhlQR-JexZmMl01lYrY-i6mvCnbqwrgP-SmsWLpkd-Jm9RiCuwToRgoTZKzoXkVAC0CiuboUt3pUUWvvH9rFU5cEXazj2ENNSHp7kgQzcfE" group-title="TV ABERTA",Globo RJ
 https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
-#EXTINF:-1 tvg-id="GloboBrasil.br" tvg-name="Globo Brasil" tvg-logo="https://iptv-epg.org/images/chPC0al374ZMvPrbvU0_d_NK2mEQ76lHLnC5fSuAXU11aDqBf6pW6ZOhOYLv6OuIPlswKle3bw38E4-lGMYUUXLNT75465vKeTQRv8tQsaOaNW4X" group-title="TV ABERTA",Globo Brasil
+#EXTINF:-1 tvg-id="GloboBrasil.br" tvg-name="Globo Brasil" tvg-logo="https://iptv-epg.org/images/chPC0al374ZMvPrbmwypECNATu1r4015_48l_r030ZPI-Z8wziVQEh8lSRdnSgaNNQpKkiZ-YzSpZot2QyfdKyAoE6Eb8AuJ1LnGwBZ41-KbF6N8" group-title="TV ABERTA",Globo Brasil
 https://gvtelecom.satlabscloud.com.br/GLOBO_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-id="GloboSP.br" tvg-name="Globo SP" tvg-logo="https://iptv-epg.org/images/01rjJoLdzu5R2q7G59AXz3Zs8JGtCDJHabPPPUbB0HeV_Du_5efYc-6ikeblWxI6HLefQpkWzA8b9j9DG9S80PeB_DaLt3GG4EpGR7RdiMc" group-title="TV ABERTA",Globo SP
-https://gvtelecom.satlabscloud.com.br/GLOBO_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GloboNews" tvg-logo="https://iptv-epg.org/images/6VmLGSQLTCoNcHsEV9hO5y_2jgkPaNsomn7Mlt6qJ2_PTMb3e_ORoF2PoTyyDxnuIy0m69CyPpiWzLcyQ0unVrRsIRPMFLsCq1YTXJOHxMCyFg" group-title="TV ABERTA",GloboNews
+#EXTINF:-1 tvg-id="GloboSP.br" tvg-name="Globo SP" tvg-logo="https://iptv-epg.org/images/01rjJoLdzu5R2q7G1UrxNMPBpNtpSuXcTcdXEvP40wnFqPmgetLTgi3ae2dama-d11datPUa8CjoA0IWAagZT-edDvtJouHhiltg6IPXn1s" group-title="TV ABERTA",Globo SP
+https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
+#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GloboNews" tvg-logo="https://iptv-epg.org/images/6VmLGSQLTCoNcHsEfPLG5Mtj_oVAsNopgX354HtR9vz4IplrDw3cOSE_wdJe0dOAJe1iqQ4tkiQDZshtcgfImsKVopNcE3FWbCbUgbDgI76RlQ" group-title="TV ABERTA",GloboNews
 http://79.127.238.228:14093
-#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" tvg-logo="https://iptv-epg.org/images/v4bwhmiP-BUI5JWSqroZL3YWVUwHyakv6q5z4B6ElOI_9H2XMQVJfsdIYiJGGkoU4wO5_m1EBH5HxeESqfr02w1BFZmDdgAgyVv53iCtuLNTq3BbgQ" group-title="TV ABERTA",Jovem Pan News
+#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" tvg-logo="https://iptv-epg.org/images/v4bwhmiP-BUI5JWSYDbXm193cO4X3zTS0jbXBgvGRFYHgmQHNMMpTb7gGzjzJtfIzmDV6K0dPz1iqM35hr5fxcZQ7kdhnlOzFJfuW26Fsv57LYAXJA" group-title="TV ABERTA",Jovem Pan News
 http://186.219.52.187/jp_news/index.m3u8
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://iptv-epg.org/images/OzF7kxJ7GDpi4gIS5jhY7rTNJ6XaXw8QqUxazuN_pboR6a3cWUD3DShshABx9-O3nDbygJZiI898whmS57M4ijfaTLpLlYbaehnMSBQWsi0wirU" group-title="TV ABERTA",Record News
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://iptv-epg.org/images/OzF7kxJ7GDpi4gISarBBlQ8zk1BEAJsDAV5_8q_Kse_Qj9bG3NF_AykILG7u2pbl21mCmPBSAkM7oGZAv6xFJICy2cu2sjlZnyHdnvzVZbcn8pc" group-title="TV ABERTA",Record News
 http://186.219.52.187/record_news/index.m3u8
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="TV ABERTA",Rede Brasil
-https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="591868" tvg-name="Rede Gospel" tvg-logo="https://iptv-epg.org/images/-1tNpn9mF3bytrIqXi_yZe_PLFbw48MS_pZWlcmXyYtR1LaPLSVO948YG0uB5RLLOAtSvaKxLHWdxgltqKH9iBHHtqZbqrTe7Rdt6FQXhBViwZU" group-title="TV ABERTA",Rede Gospel
+https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="591868" tvg-name="Rede Gospel" tvg-logo="https://iptv-epg.org/images/d82c8d1619ad8176d665453cfb2e55f0/-1tNpn9mF3bytrIqXi_yZe_PLFbw48MS_pZWlcmXyYtR1LaPLSVO948YG0uB5RLLOAtSvaKxLHWdxgltqKH9iBHHtqZbqrTe7Rdt6FQXhBViwZU" group-title="TV ABERTA",Rede Gospel
 https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://iptv-epg.org/images/eybTqefOZEvlGk8wuoRgjr0nUyPMxv-wih3hbS44trGsuopRjfInFg83cUjzNy7nhoPAuM-SlWVLo426kJKrQslkk22OwXBynrep3eBVfCjA" group-title="TV ABERTA",Rede Vida
+#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://iptv-epg.org/images/eybTqefOZEvlGk8wxA8teZEVl4aYzyJl0WJO5Z_iVLIhjhSVUnJ-NI73nj8OoZIwkyEnBsxDGhwYcdbRwStz2xlIJSYaynlflX_3yDaeaO91" group-title="TV ABERTA",Rede Vida
 https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/index.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!" tvg-logo="https://iptv-epg.org/images/wHL4M3uHZOQLY2wg1RpWKz-uBP4D6IYRk0c4rkZQhO5xQof_qrSdO5JsHPuiklEopUqodef7dLJtFebtwdOR8_Zk7LYVyXS84H6QzdIWsw" group-title="TV ABERTA",RedeTV!
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!" tvg-logo="https://iptv-epg.org/images/wHL4M3uHZOQLY2wgU3gGrm8ukvyrepc0zz1O8BnUqrYeTg8ZqNpirXIScz7Ayb9wCFr8LEjJ5MNOHBUp1QT39HMbmTjCfufGZlmAdN0tGw" group-title="TV ABERTA",RedeTV!
 http://186.219.52.187/rede_tv/index.m3u8
-#EXTINF:-1 tvg-id="RedeTVSP.br" tvg-name="RedeTV! SP" tvg-logo="https://iptv-epg.org/images/Xrnc3_HBczyG9F8jWlsgDZ0n6T4bkfMmAoy0zr4YhPYMM4SyHTNylSdjGP-TE1QeHcFua3V0AEm_C2h2KYc1rOIuUU6pVa8FFU2d7PFrhZI9" group-title="TV ABERTA",RedeTV! SP
+#EXTINF:-1 tvg-id="RedeTVSP.br" tvg-name="RedeTV! SP" tvg-logo="https://iptv-epg.org/images/Xrnc3_HBczyG9F8jskzYeIcPaDccVE_zpXJZvL7-VduP_lIS2Iy-Yck7F6ggZVezRPSQrDerb2ZC6SSx2oDVved05aR-Nq50dVies5sGoq26" group-title="TV ABERTA",RedeTV! SP
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
-#EXTINF:-1 tvg-id="SBTBrasil.br" tvg-name="SBT" tvg-logo="https://iptv-epg.org/images/IhBKr6if2CmQWb4O9DngapOUoo7bGtlqM3TsFCSexSMCbstvFdICum_7n2UKzhZdD6CnMQrcQb0iQ1AWgiwT8OX_FDjp31cTGaG4WolTB2wVHw" group-title="TV ABERTA",SBT
+#EXTINF:-1 tvg-id="SBTBrasil.br" tvg-name="SBT" tvg-logo="https://iptv-epg.org/images/IhBKr6if2CmQWb4OKmL_ah3Mz5nUsIA2esowE8IsW7iO4vn-Gmdetv66lfDjtFq9HYyKyMD2syTvXQPIf9MyuXEnAGZXoqvFp-ew6SpX689kZQ" group-title="TV ABERTA",SBT
 https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
-#EXTINF:-1 tvg-id="SBTSP.br" tvg-name="SBT SP" tvg-logo="https://iptv-epg.org/images/A0kYAfxRpwrbJAB92vhNd_vmyYXG4IEbk_01SdKSJ5LQ6OMgX6AEBiyn4Xfy1SCFPvfcNhBQ8HMuZXgEzfzgqPOFPWqb2-SfUR8Fa-s-" group-title="TV ABERTA",SBT SP
+#EXTINF:-1 tvg-id="SBTSP.br" tvg-name="SBT SP" tvg-logo="https://iptv-epg.org/images/A0kYAfxRpwrbJAB9zc86x2uKXWu2_u5QV1DzTMfmCPGgc9PP-nLyItUQBvOdmozernVxqBGcaju8xs9uEmNWQh7tOXK4Row_Y5Tw5iUW" group-title="TV ABERTA",SBT SP
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Crítica" tvg-logo="https://i.imgur.com/j51rBro.png" group-title="TV ABERTA",TV A Crítica
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Rede Minas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Rede_Minas_logo.png/330px-Rede_Minas_logo.png" group-title="TV ABERTA",Rede Minas
-https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://iptv-epg.org/images/nkMmDpfmwLfPJafOYbhSCCwe05CiXYdKMJtcO2oCwM62oBkKr1pv-bZoe8BoQ-vutfd6_UDx-sfoBUe2FYJyo_Q5nRhZR-JIOgm3Ey1jthrI" group-title="TV ABERTA",TV Brasil
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://iptv-epg.org/images/nkMmDpfmwLfPJafO_b7oMFzzmjaia0tYcChwoGrYkeZ96XxqZJmYsrBH7_Hb2n68GKuqUQkYo-GpIYphL3olmKbUYU-fcNg-Pa-6_WIcPbdp" group-title="TV ABERTA",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Canal Gov" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Canal_Gov_Logo.png?width=320" group-title="TV ABERTA",Canal Gov
-https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="Futura.br" tvg-name="Canal Futura" tvg-logo="https://iptv-epg.org/images/FKN4lgD56Xso6jJkAEGJ2p4qtCwk9mcU9olZ2jZHYhVNrVKaVl5Zp8ezZsRpyZ1YxXMBNZykVhSI7vifmNsOsk_Px7WyFy7GlZw6LnzsGA" group-title="TV ABERTA",Canal Futura
+#EXTINF:-1 tvg-id="Futura.br" tvg-name="Canal Futura" tvg-logo="https://iptv-epg.org/images/FKN4lgD56Xso6jJkX_ZmCniTXA20ibU-rz4rtsUQWMZ1niDUxy9yUFawVD60sEKYQg8arpYr33YZYGLdWaQPNjkm5RNQf_Z0HuuBo4KGyA" group-title="TV ABERTA",Canal Futura
 http://186.219.52.187/futura/index.m3u8
-#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" tvg-logo="https://iptv-epg.org/images/V-Sm0BsB8HA2rAZAH4I_FIG68eVlxXGILiaXyQKN93ug1b5h6RJVPBrExhENupUq9OgLj1YG2nZgm0pxdzbOHsuxbyTajpZjPqSwFKYOerF-" group-title="TV ABERTA",TV Senado
+#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" tvg-logo="https://iptv-epg.org/images/V-Sm0BsB8HA2rAZAkKJca59wgiLAdBV1Ppianv9mksSOfBZ8wkGkgLPCMRtdxyDdz7miRo4w8IjmPFMGzx1srIEO_6mXgPQoEaYiq8JK1t0P" group-title="TV ABERTA",TV Senado
 http://186.219.52.187/tv_senado/index.m3u8
-#EXTINF:-1 tvg-id="Cultura.br" tvg-name="TV Cultura" tvg-logo="https://iptv-epg.org/images/967qTR_xsZZK1d658iBmm-NIXKXfhZENRfZzGbI4iIlTLc4bF83bjJPY8R-DkB9OdrEuYM8QN1JDet-Xhp0RvRNmcBmpFrm8rkikjn-2LNs" group-title="TV ABERTA",TV Cultura
+#EXTINF:-1 tvg-id="Cultura.br" tvg-name="TV Cultura" tvg-logo="https://iptv-epg.org/images/967qTR_xsZZK1d65bUM3oaWy1TPlyHhQppn97ibrFxYsFb6l7meTRy_bV0H-TA3ScTWdqa1NjLqG3iRHfBYYUsGaQRnk49V6wnbEZGGe-Jc" group-title="TV ABERTA",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
-#EXTINF:-1 tvg-id="RecordTVBrasil.br" tvg-name="RecordTV" tvg-logo="https://iptv-epg.org/images/f43hW01Gq8qBhpM2lenZ8LXIxg7ygUOKz96zS0XXRUjO15nQzl3U75CRhpRQrfYvjSaIycUfPaX26QkIZfN3RENIAMavVgmMrLclwYVrz9mCIoHS9qjS" group-title="TV ABERTA",RecordTV
+#EXTINF:-1 tvg-id="RecordTVBrasil.br" tvg-name="RecordTV" tvg-logo="https://iptv-epg.org/images/f43hW01Gq8qBhpM2MkliJVww8Jrpx4aBwkgZhLq9G461ma_4rccu6ELiAopRyVtkPsE9PSo6yBs1tXwNQGm5tAEEMIAdpRwERhZ9vQAbX92vMEVeDbOA" group-title="TV ABERTA",RecordTV
 https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
-#EXTINF:-1 tvg-id="RecordTVSP.br" tvg-name="RecordTV SP" tvg-logo="https://iptv-epg.org/images/n2pgXBRANnF8sb4oIvRG4brt_-kKiARdAV4YgIGXOI3VgROPwv44xTj7UJM2mLt0BYG3m3EKAaSwCRm0xRmOorwM7gO1sjsSBhXC0x02OMSoVfw" group-title="TV ABERTA",RecordTV SP
+#EXTINF:-1 tvg-id="RecordTVSP.br" tvg-name="RecordTV SP" tvg-logo="https://iptv-epg.org/images/n2pgXBRANnF8sb4oZdcmbCnrJCatmgAk0QqxEcNwbF51XlhUJV2bVIMFIcPxYx-DYHXawoB7XPaOzDyqNF2TgGjtAT3dzChNJL8lc1jDYy-uT0w" group-title="TV ABERTA",RecordTV SP
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
-#EXTINF:-1 tvg-id="591878" tvg-name="TV Aparecida" tvg-logo="https://iptv-epg.org/images/kYT6RRrdTnnihZU7AYqoa8_cAQifZoENzKSNOLu5Qv3KCEj1B81PY2H6xvBNFNLh-U6SDlao72P8bBF44ZWNegXukBye4Deo67Mcy8h3mnaBtQ3B" group-title="TV ABERTA",TV Aparecida
+#EXTINF:-1 tvg-id="591878" tvg-name="TV Aparecida" tvg-logo="https://iptv-epg.org/images/d82c8d1619ad8176d665453cfb2e55f0/kYT6RRrdTnnihZU7AYqoa8_cAQifZoENzKSNOLu5Qv3KCEj1B81PY2H6xvBNFNLh-U6SDlao72P8bBF44ZWNegXukBye4Deo67Mcy8h3mnaBtQ3B" group-title="TV ABERTA",TV Aparecida
 https://cdn.live.br1.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
-#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" tvg-logo="https://iptv-epg.org/images/Bet2Q6EqVR25j4cO8IfWzX5VpFMwhO0mHL4MIjuhPQiN7W02L6U5emv9zXcU8Bhz7qGkN3TQHx7Fa3S0l-CnG24Q7aqrvUpI7VZttC_bi2v7" group-title="TV ABERTA",TV Gazeta
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" tvg-logo="https://iptv-epg.org/images/Bet2Q6EqVR25j4cOA987PVr9QJJlSPvI2HqZ8N4E3s6S7YmcR03PyqM6Y5-6C7SvqWydm6kaBPdsPd_9bAb1dWTtAtA_AVk82v-S2FGdTP3z" group-title="TV ABERTA",TV Gazeta
 http://186.219.52.187/gazeta/index.m3u8
-#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça" tvg-logo="https://iptv-epg.org/images/T262A2ppr393PJK_33HOEvngW3ZjDQOWwzhHWTV8q8ZYwRPw9bAPjt7paKftvsWmrVr0yEqnJfnzhW132sNSUsNUylIEK0GDNESHOKMZlHSAGg" group-title="TV ABERTA",TV Justiça
+#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça" tvg-logo="https://iptv-epg.org/images/T262A2ppr393PJK_8I009OOaI1DYnX2zEZ04rU9-bPVNhBGPe4dp6TMMgCZTMw9uBaPZw-_PceZb7Oc90he2AT4clb3S8YDMCHEIClj-UeLffw" group-title="TV ABERTA",TV Justiça
 http://186.219.52.187/tv_justica/index.m3u8
-#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" tvg-logo="https://iptv-epg.org/images/lzuLmPHfYV9Lb1Jx3ZMYHJtxhUMTWxo2thwvb1u_cNXTdkaSDwuUoDuYdypdRjM3rgGst2WjjgfrVBEszM8mZTRGKkOyvlKqXMUcrSvPVWxy" group-title="TV ABERTA",TV Câmara
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" tvg-logo="https://iptv-epg.org/images/lzuLmPHfYV9Lb1JxVbl9LjNnEJXhFyR1wcNmgobUWSxxcRU-6S7fGrLkPc4szPVkV-L4cWnuDzKGwy8Oh15iRyoec8MBDmnRx0wx5YHFSNO8" group-title="TV ABERTA",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" tvg-logo="https://iptv-epg.org/images/Oiw2RJ2VWDRZtSvtBkPTZdFKiLxPJYjRvtsM7hgz0GQa1xv7g3g2pqOyHRrluPaftjGYqj3iTrR_9lGCDt8hz8ZZzuSuvCYbSNdBgz8xu-cHsk0" group-title="TV ABERTA",TV Ra Tim Bum
+#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" tvg-logo="https://iptv-epg.org/images/Oiw2RJ2VWDRZtSvtXcgJuoUJyzTjMAknu5_4vqtzIWtDntJlwasbiAo9LjJXYu7KNDirdGbIMDdfjK8h_TTPM7m4H-sHbL7bOB9fPYIiZn7x8fU" group-title="TV ABERTA",TV Ra Tim Bum
 http://186.219.52.187/ratimbum/index.m3u8
-#EXTINF:-1 tvg-id="591850" tvg-name="ZooMoo" tvg-logo="https://iptv-epg.org/images/EwG7ahwdLl6nk1Po1PHl8JQ44doOXkojDzcr8PM0n-z1fT5lZa9bfx0tQN6uSqdx92nbvLWbzw4N3U9RqlHPIcMjfQEvhkkHBtuqY87maA" group-title="INFANTIL",ZooMoo
+#EXTINF:-1 tvg-id="591850" tvg-name="ZooMoo" tvg-logo="https://iptv-epg.org/images/d82c8d1619ad8176d665453cfb2e55f0/EwG7ahwdLl6nk1Po1PHl8JQ44doOXkojDzcr8PM0n-z1fT5lZa9bfx0tQN6uSqdx92nbvLWbzw4N3U9RqlHPIcMjfQEvhkkHBtuqY87maA" group-title="INFANTIL",ZooMoo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SporTV.br" tvg-name="SporTV" tvg-logo="https://iptv-epg.org/images/gpm1t_05FTVqBrttey9zTiEXctNjAqgNDl1-fSa0_8632QLBI9HKrVVab8Vqxl3Z-I8ODH1jAlGqHEJox1NzXnxi20olgcdNFQUpvK2j8g" group-title="ESPORTES",SporTV
+#EXTINF:-1 tvg-id="SporTV.br" tvg-name="SporTV" tvg-logo="https://iptv-epg.org/images/gpm1t_05FTVqBrttuGVvPvST61VL9E2b43lL_rXFjwRd2zUPsa3XgEDyqVcvBXGSf6c1R5UpyOeZv06FIaMUGOTRGrq-HuzIwiVyQ_9k2w" group-title="ESPORTES",SporTV
 https://media.cdntvms.com.br/sportv_sat/index.m3u8
-#EXTINF:-1 tvg-id="SporTV2.br" tvg-name="SporTV 2" tvg-logo="https://iptv-epg.org/images/O0vl3DDlxIW_ZYHRAQeQEA0UFAy8D4HoqkbHNhEFb5df_9Vojx3LID2PS8fDtLdTforfr384Oej4hCMQ9H2Az0UkPHWJPMQg1nbLu7cNnmQ" group-title="ESPORTES",SporTV 2
+#EXTINF:-1 tvg-id="SporTV2.br" tvg-name="SporTV 2" tvg-logo="https://iptv-epg.org/images/O0vl3DDlxIW_ZYHRcyOcP_ie_eivQ8ogcIO4hfY73lcWSQZegZCDxn0rc1mQ8e8MlotQt-AF2DwkvFIIb2S-rvXfpsgsL3roxtdAFfvO5gw" group-title="ESPORTES",SporTV 2
 http://38.68.134.81:14041
-#EXTINF:-1 tvg-id="BandSports.br" tvg-name="BandSports" tvg-logo="https://iptv-epg.org/images/aKjFji2hePSWEkx2Jz5ZI06xBzgYSTzJYz64wKp4GDCHuWBm6dfFhAPYBy9NNRavTyfhwCS-wM9H7-QpNU4qZV7dE3KqCwyF3zwXqCpT_1U4vNQ" group-title="ESPORTES",BandSports
+#EXTINF:-1 tvg-id="BandSports.br" tvg-name="BandSports" tvg-logo="https://iptv-epg.org/images/aKjFji2hePSWEkx2ZqkbSJr-eo3uy6MjI3C2sEyym6z2n5HIXdolNcC-z3M2jwupmnzmR14cVyszweYVmWoQrC4g0iM0pn_9g7-qfwbTiwujtQE" group-title="ESPORTES",BandSports
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-#EXTINF:-1 tvg-id="SaborandArte.br" tvg-name="Sabor & Arte" tvg-logo="https://iptv-epg.org/images/r-QUeqCuuSo5zNquqvtxcIwgeaLyqZ-mRsuKevV_ZAi26MBI-5ZAtnF4HnmVci2B6vDkpVt0akoG4Fwexo6-E9BA2asYQu8Wj-c59a-Fta77ff-sGw" group-title="TV ABERTA",Sabor & Arte
+#EXTINF:-1 tvg-id="SaborandArte.br" tvg-name="Sabor & Arte" tvg-logo="https://iptv-epg.org/images/r-QUeqCuuSo5zNqux3DDaAnB9VBU7mBqkZy4OhtBxOHitFUDj_OW4-OL7Scz5rPWGbQqSPAUFo4gscCV2LOokIbjunhCruhJc51v_-Lqpnv8eLOjQw" group-title="TV ABERTA",Sabor & Arte
 https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 #EXTINF:-1 tvg-id="592288" tvg-name="RIT TV" tvg-logo="https://i.imgur.com/Unjs1wi.png" group-title="TV ABERTA",RIT TV
 https://acesso.ecast.site:3648/live/ritlive.m3u8
 #EXTINF:-1 tvg-id="591915" tvg-name="Play TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/play-tv-br.png" group-title="TV ABERTA",Play TV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-id="592287" tvg-name="TV Pai Eterno" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-pai-eterno-br.png" group-title="TV ABERTA",TV Pai Eterno
+http://186.219.52.187/pai_eterno/index.m3u8
