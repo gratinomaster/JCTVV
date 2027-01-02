@@ -1,0 +1,62 @@
+==========================================================================================
+REVALIDACAO lista5.m3u - 2027-01-02 20:25 UTC
+Datas alvo: hoje=20270102 (D0) | amanha=20270103 (D1) | depois-de-amanha=20270104 (D2)
+==========================================================================================
+
+[1] ESTRUTURA E CONTEUDO FINAL
+- 9 linhas | #EXTM3U com url-tvg e x-tvg-url (2 fontes EPG) | 4 entradas #EXTINF/URL.
+- 0 links orfaos (toda URL tem #EXTINF na linha imediatamente acima), 0 duplicatas.
+- tvg-id e tvg-logo presentes em 4/4 canais; nenhum imgur.com; nenhum logo sem .jpg;
+  nenhum logo com query string.
+- Backup da lista antes da revalidacao: /tmp/opencode/l5_20270102_2025/lista5.m3u.bak.pre_correcao
+
+[2] ANTI-VIRUS (ClamAV 1.5.5/28229 de 02/01/2027)
+- Controle positivo EICAR: detectado (rc=1) -> antivirus operacional.
+- 64 arquivos baixados novamente (masters HLS, variantes, segmentos fMP4/MPEG-TS,
+  logos .jpg, EPGs .xml.gz + XML descompactados) + o proprio lista5.m3u: 0 infectados (rc=0).
+- Reputacao de dominio (StevenBlack hosts, Spamhaus DBL): 9/9 hosts limpos.
+
+[3] STREAMS (GET master -> variantes -> segmentos + ffmpeg decode + blackdetect)
+- ABC News Live: HTTP 200 | 1920x1080 h264 + aac | segmentos fMP4 OK | ffmpeg rc=0 | sem tela preta
+  https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+- Fox News Channel: HTTP 200 | 426x240 h264 | segmentos MPEG-TS OK | ffmpeg rc=0 | sem tela preta
+  https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
+- Fox Business: HTTP 200 | 426x240 h264 | segmentos MPEG-TS OK | ffmpeg rc=0 | sem tela preta
+  https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+- CBS News 24/7: HTTP 200 | 320x180 h264 + aac | segmentos MPEG-TS OK | ffmpeg rc=0 | sem tela preta
+  https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+
+[4] LOGOS (4/4 HTTP 200, image/jpeg, magic FF D8 FF, .jpg, sem query, sem imgur.com, ClamAV limpo)
+- ABC News Live       https://keyframe-cdn.abcnews.com/streamprovider11.jpg
+- Fox News Channel    https://a57.foxnews.com/.../15de0523.../image.jpg
+- Fox Business        https://a57.foxnews.com/.../c9b2e2eb.../image.jpg
+- CBS News 24/7       https://assets2.cbsnewsstatic.com/.../247-key-channelthumbnail-1920x1080.jpg
+
+[5] EPG - 2 FONTES HTTPS NO CABECALHO (url-tvg e x-tvg-url), AMBAS ATUALIZADAS E TESTADAS
+1) https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz  [FONTE PRINCIPAL - IDs do M3U]
+   HTTP 200 | Last-Modified: Sat, 02 Jan 2027 17:40:15 GMT | gzip OK | XML valido
+   793 canais, 82.199 programas | cobertura 2027-01-01 .. 2027-01-05 | ClamAV limpo
+   Programas por dia (UTC / America-New_York) e emissao no ar no momento do teste:
+     [PASS] ABC.News.Live.us2            -> 'ABC News Live'            D0=[30/29] D1=[29/28] D2=[36/38] | 'ABC News Live Weekend: Saturday'
+     [PASS] Fox.News.Channel.HD.us2      -> 'Fox News Channel HD'      D0=[17/16] D1=[17/17] D2=[19/20] | 'Live: Fox Report With Jon Scott'
+     [PASS] Fox.Business.HD.us2          -> 'Fox Business HD'          D0=[40/36] D1=[31/36] D2=[29/24] | "Rare 1920's Silver"
+     [PASS] CBS.News.National.Stream.us2 -> 'CBS News National Stream' D0=[30/30] D1=[28/28] D2=[26/26] | 'The Uplift'
+
+2) https://epg.pw/xmltv/epg_US.xml.gz  [FONTE RESERVA / AFILIADAS - IDs numericos proprios]
+   HTTP 200 | Last-Modified: Sat, 02 Jan 2027 00:08:36 GMT | gzip OK | XML valido
+   5.547 canais, 413.940 programas | cobertura 2027-01-02 .. 2027-01-09 | ClamAV limpo
+   Equivalentes verificados em D0/D1/D2 (UTC/NY):
+     465150 (ABC News Live)           = [27/29, 29/27, 15/7]
+     464766 (Fox Business HD)         = [34/38, 30/30, 27/18]
+     465372 (Fox News Channel HD)     = [18/19, 16/17, 10/6]
+     464941 (CBS News National Stream)= [28/30, 29/28, 14/10]
+
+AFILIADAS:
+- Nenhum sinal de afiliada local nos 4 canais (feeds nacionais; sem callsigns Wxxx/Kxxx ou DMA).
+- A fonte reserva epg.pw foi confirmada tambem para afiliadas locais de referencia em D0/D1/D2:
+  WABC-DT (467679), WJZ-DT (466108), WBBM-DT (468836), WPVI-DT (467172),
+  WTXF-DT (467556), KABC-DT (470185) — todas com programacao nos 3 dias.
+
+STATUS FINAL: TODAS AS VALIDACOES PASSARAM (EPG D0/D1/D2 OK nas 2 fontes, anti-virus OK,
+logos .jpg OK, streams OK, estrutura OK, sem imgur.com, sem links orfaos).
+Nenhuma alteracao foi necessaria em lista5.m3u nesta revalidacao.
